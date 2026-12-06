@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stock Intelligence: live progress</title>
+<style>
+  :root { --bg:#f6f7f9; --card:#fff; --ink:#1b1f24; --muted:#667085; --line:#e3e6ea;
+          --done:#1a7f4b; --doing:#b26a00; --blocked:#b42318; --todo:#98a2b3; --accent:#2456c9; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#12151a; --card:#1b2027; --ink:#e8ebef; --muted:#98a2b3; --line:#2b323c;
+            --done:#4cc38a; --doing:#f0b34a; --blocked:#f97066; --todo:#667085; --accent:#7aa2ff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+         font:15px/1.5 "Segoe UI", system-ui, sans-serif; }
+  main { max-width:1100px; margin:0 auto; padding:24px 16px 48px; }
+  h1 { font-size:22px; margin:0 0 4px; }
+  h2 { font-size:15px; margin:0 0 10px; }
+  .meta { color:var(--muted); font-size:13px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:16px; margin-top:16px; }
+  .now { border-left:4px solid var(--accent); }
+  .now p { margin:4px 0 0; font-size:17px; }
+  .bar { height:10px; background:var(--line); border-radius:5px; overflow:hidden; margin:10px 0 4px; }
+  .bar div { height:100%; background:var(--done); }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(300px, 1fr)); gap:16px; }
+  .grid .card { margin-top:0; }
+  ul { list-style:none; margin:0; padding:0; }
+  li { display:flex; gap:8px; padding:5px 0; border-top:1px solid var(--line); }
+  li:first-child { border-top:0; }
+  .dot { flex:none; width:10px; height:10px; border-radius:50%; margin-top:7px; background:var(--todo); }
+  .done .dot { background:var(--done); } .doing .dot { background:var(--doing); } .blocked .dot { background:var(--blocked); }
+  .done span.t { color:var(--muted); text-decoration:line-through; }
+  .note { display:block; font-size:12.5px; color:var(--blocked); }
+  .doing .note { color:var(--doing); }
+  .legend { display:flex; flex-wrap:wrap; gap:14px; font-size:13px; color:var(--muted); margin-top:8px; }
+  .legend i { display:inline-block; width:10px; height:10px; border-radius:50%; margin-right:5px; }
+  .log time { flex:none; width:110px; color:var(--muted); font-size:13px; }
+  .section { margin-top:16px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Stock Intelligence: live progress</h1>
+  <div class="meta" id="meta"></div>
+
+  <div class="card now">
+    <h2>Happening now</h2>
+    <p id="now"></p>
+  </div>
+
+  <div class="card">
+    <h2>Overall</h2>
+    <div class="bar"><div id="bar"></div></div>
+    <div class="meta" id="count"></div>
+    <div class="legend">
+      <span><i style="background:var(--done)"></i>Done</span>
+      <span><i style="background:var(--doing)"></i>In progress</span>
+      <span><i style="background:var(--blocked)"></i>Blocked</span>
+      <span><i style="background:var(--todo)"></i>Not started</span>
+    </div>
+  </div>
+
+  <div class="grid section" id="stages"></div>
+
+  <div class="card log">
+    <h2>Activity log (newest first)</h2>
+    <ul id="log"></ul>
+  </div>
+</main>
+
+<script src="progress-data.js"></script>
+<script>
+  (function () {
+    var p = window.PROGRESS;
+    function el(tag, cls, text) {
+      var e = document.createElement(tag);
+      if (cls) e.className = cls;
+      if (text != null) e.textContent = text;
+      return e;
+    }
+    if (!p) { document.getElementById('now').textContent = 'progress-data.js could not be read.'; return; }
+
+    document.getElementById('meta').textContent =
+      'Last update: ' + p.updated + '  |  ' + p.machine + '  |  page refreshes every 5 seconds';
+    document.getElementById('now').textContent = p.now;
+
+    var total = 0, done = 0;
+    var stages = document.getElementById('stages');
+    p.stages.forEach(function (st) {
+      var card = el('div', 'card');
+      var d = st.tasks.filter(function (x) { return x.s === 'done'; }).length;
+      card.appendChild(el('h2', null, st.name + '  (' + d + '/' + st.tasks.length + ')'));
+      var ul = el('ul');
+      st.tasks.forEach(function (task) {
+        total++; if (task.s === 'done') done++;
+        var li = el('li', task.s);
+        li.appendChild(el('span', 'dot'));
+        var body = el('div');
+        body.appendChild(el('span', 't', task.t));
+        if (task.note) body.appendChild(el('span', 'note', task.note));
+        li.appendChild(body);
+        ul.appendChild(li);
+      });
+      card.appendChild(ul);
+      stages.appendChild(card);
+    });
+    document.getElementById('bar').style.width = (total ? 100 * done / total : 0) + '%';
+    document.getElementById('count').textContent = done + ' of ' + total + ' tasks done';
+
+    var log = document.getElementById('log');
+    p.log.slice().reverse().forEach(function (entry) {
+      var li = el('li');
+      li.appendChild(el('time', null, entry.time));
+      li.appendChild(el('span', null, entry.text));
+      log.appendChild(li);
+    });
+
+    setTimeout(function () { location.reload(); }, 5000);
+  })();
+</script>
+</body>
+</html>
