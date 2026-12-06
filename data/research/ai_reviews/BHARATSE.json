@@ -1,0 +1,113 @@
+{
+ "symbol": "BHARATSE",
+ "company_name": "Bharat Seats Limited",
+ "stock_id": "INE415D01024",
+ "reviewed_on": "2026-12-06",
+ "price_date": "2026-12-04",
+ "close_at_review": 219.68,
+ "status": "ok",
+ "action": "HOLD",
+ "confidence": "Medium",
+ "summary": "Bharat Seats is growing fast: Q2 FY27 revenue rose about 54% and net profit about 53.5% year on year, driven by Maruti Suzuki volumes and its newer Kharkhoda plant. But margins are thin and slipped a little, about 80% of revenue comes from one customer, and the stock trades near 27 times earnings, above its own three-year history. Keep the holding at its current 5.2% weight; the evidence supports neither adding at this price nor selling.",
+ "thesis": "The reason to own it is that it is a seat supplier embedded in Maruti Suzuki's supply chain, and Maruti and Suzuki are shareholders. It has a plant in Maruti's Kharkhoda supplier park and board-approved capex for new Maruti programmes, so revenue should follow Maruti's capacity ramp. The reason for restraint is that it is a low-margin, pass-through business (operating margin about 4.5%, net margin about 2%) dependent on a single customer. Revenue growth is not translating into margin expansion, so at about 27 times earnings much of the growth is already paid for.",
+ "reasons_for": [
+  "Q2 FY27 revenue from operations was Rs 709.22 crore against Rs 458.60 crore (up about 54%), and net profit was Rs 15.20 crore (up about 53.5%).",
+  "H1 FY27 revenue was Rs 1,287.05 crore (up 45%) and net profit Rs 28.42 crore (up 49%); profit also rose about 15% over Q1.",
+  "Maruti Suzuki's April-November FY27 total sales are up 23.7% and domestic sales up 26.5%, which supports seat volumes.",
+  "The board approved about Rs 49.33 crore of capex in August 2026 for new Maruti Suzuki programmes at Kharkhoda and Navyani, pointing to future business.",
+  "A search summary of the exchange filing says ICRA upgraded the long-term rating to [ICRA]A+ (Stable) in September 2026 and expects 30-35% revenue growth in FY2027; I could not open the document itself.",
+  "Promoter holding is about 74.66% with no significant pledge and no promoter selling in the last 90 days, per Tijori.",
+  "The price trend is healthy: the stock is above its 50 and 200 DMA, RSI is about 62 (not overbought), and it sits about 17% below the 52-week high."
+ ],
+ "reasons_against": [
+  "Margins are thin and slipping: operating margin was about 4.5% against 4.9% a year ago, and raw material cost rose 62% against revenue growth of about 54%.",
+  "About 80% of revenue comes from Maruti Suzuki, so any production cut, pricing pressure or loss of share of business there hits directly.",
+  "Valuation is full for a roughly 2% net margin business: P/E is about 26.7, and Tijori flags it as a premium to the 3-year historical valuation.",
+  "The Rs 130-140 crore expansion is large against about Rs 249 crore of equity; the borrowing limit is proposed to double to Rs 400 crore and Rs 65 crore of expansion debt is still awaiting sanction.",
+  "Tijori flags a current ratio below one, thin cash and rising receivables.",
+  "Tax disputes are open: income tax and penalty demands of about Rs 5.2 crore are under appeal, and Tijori cites a two-wheeler seat classification appeal with Rs 33.8 crore already deposited.",
+  "Maruti's November 2026 exports fell 23.3% and it had fewer production days (20-21 against 25), a possible near-term volume soft patch.",
+  "Institutional holding is only about 0.28% and no concall or transcript was found, so management visibility is low; Tijori notes retail buying as a possible sign of exuberance."
+ ],
+ "what_would_change_this_view": [
+  "More positive: operating margin recovering to 5% or above while growth holds, which would show operating leverage from Kharkhoda.",
+  "More positive: meaningful business from customers other than Maruti Suzuki, or a confirmed higher share of business on new Maruti models.",
+  "More positive: a pullback toward the 200 DMA (about 200) with the business trend intact would improve the valuation for adding.",
+  "More negative: a further margin decline in Q3 FY27 or profit growth lagging revenue growth by a widening gap.",
+  "More negative: debt rising sharply for the expansion without matching volumes, or working capital stress showing in results.",
+  "More negative: Maruti Suzuki production cuts, or an adverse order in the tax appeals.",
+  "Trim trigger: if the price runs up so the weight goes well beyond the current 5.2% without earnings support, trimming would be reasonable for a single-customer small cap."
+ ],
+ "sector_view": "Passenger vehicle demand at the key customer is strong: Maruti Suzuki's April-November FY27 domestic sales are up 26.5% and total sales up 23.7%. That is a clear tailwind for its seat suppliers. However, November showed slower momentum, with total sales up only 2.8%, exports down 23.3% and fewer production days. Seating is a low-margin component segment where costs pass through with a lag and the carmaker holds pricing power, so volume growth does not automatically become margin growth.",
+ "data_gaps": [
+  "No earnings conference call, transcript or written call summary was found for Q2 FY27 or Q1 FY27; Tijori's concall section is blank and Arthneeti says none was published. There is therefore no management commentary or guidance to report.",
+  "The original exchange filing of the Q2 FY27 results was not opened; figures come from Autocar Professional's report of the filing.",
+  "The ICRA rating rationale could not be opened (BSE returned 403, NSE timed out, the ICRA link was for another company). The upgrade, the 30-35% growth estimate and the Rs 130-140 crore capex come from a search summary only.",
+  "EBITDA and operating margin come only from a secondary aggregator (Arthneeti) whose page has contradictory sections; treat the 4.5% against 4.9% figures as indicative.",
+  "No reason was found for the 5.6x volume surge on 2026-12-01. It was the day Maruti's November sales were published, but no source links the two.",
+  "No order book is disclosed; the business runs on carmaker programme schedules rather than announced orders.",
+  "The latest quarter's shareholding pattern was not verified from the exchange filing; promoter holding and pledge status are from Tijori. Trendlyne's listed promoter stakes (NDR Auto 28.66%, Suzuki 14.81%, Maruti 14.81%) do not add up to the 74.66% total on their own, so the full break-up is unverified.",
+  "The FY26 dividend (reported as Rs 1.50 per share) and AGM approvals appeared only in search summaries; the source page returned 403.",
+  "The outcome of the postal ballot on the Rs 400 crore borrowing limit and the status of the Rs 65 crore debt sanction were not found.",
+  "The total amount and status of the income-tax and two-wheeler seat classification appeals were not verified from primary filings."
+ ],
+ "latest_results": {
+  "period": "Q2 FY27 (quarter ended 30 September 2026), standalone, announced 27 October 2026",
+  "headline": "Revenue from operations Rs 709.22 crore, PBT Rs 20.62 crore, net profit Rs 15.20 crore; H1 FY27 revenue Rs 1,287.05 crore and net profit Rs 28.42 crore.",
+  "revenue_growth_yoy": "About +54% (Rs 709.22 crore against Rs 458.60 crore)",
+  "profit_growth_yoy": "About +53.5% (Rs 15.20 crore against about Rs 9.9 crore); PBT up about 55%",
+  "margin_comment": "Raw material cost rose 62.15% to Rs 618.06 crore, faster than revenue. Net margin works out to about 2.1% and PBT margin about 2.9% from the reported figures. A secondary aggregator (Arthneeti) shows operating margin of 4.5% against 4.9% a year ago and in Q1, but that page contains internal contradictions, so treat the exact margin as unverified.",
+  "source_url": "https://www.autocarpro.in/news/bharat-seats-q2-net-profit-up-54-percent-to-rs-152-crore-as-operational-revenue-reaches-rs-709-crore-135499"
+ },
+ "concall": null,
+ "news": [
+  {
+   "date": "2026-12-01",
+   "type": "Customer volumes",
+   "headline": "Maruti Suzuki November 2026 sales up 2.8% to 235,478 units; domestic up 9.4%, exports down 23.3%; April-November sales up 23.7%",
+   "impact": "Neutral to Positive: year-to-date growth at the main customer supports seat demand, but November had fewer production days and weak exports.",
+   "source_name": "Autocar Professional",
+   "source_url": "https://www.autocarpro.in/news/maruti-suzuki-sales-rise-28-percent-to-235478-units-in-november-2026-136266"
+  },
+  {
+   "date": "2026-10-27",
+   "type": "Quarterly results",
+   "headline": "Bharat Seats Q2 net profit up 54% to Rs 15.2 crore as operational revenue reaches Rs 709 crore",
+   "impact": "Positive: strong growth in revenue and profit, though input costs grew faster than sales.",
+   "source_name": "Autocar Professional",
+   "source_url": "https://www.autocarpro.in/news/bharat-seats-q2-net-profit-up-54-percent-to-rs-152-crore-as-operational-revenue-reaches-rs-709-crore-135499"
+  },
+  {
+   "date": "2026-10-27",
+   "type": "Investment",
+   "headline": "Board approves up to Rs 99 lakh for a 26% stake in a proposed SPV for captive solar power for its Haryana plants; completion expected in Q1 FY28",
+   "impact": "Neutral: very small outlay aimed at power cost and renewable sourcing, not material to earnings.",
+   "source_name": "Autocar Professional",
+   "source_url": "https://www.autocarpro.in/news/bharat-seats-q2-net-profit-up-54-percent-to-rs-152-crore-as-operational-revenue-reaches-rs-709-crore-135499"
+  },
+  {
+   "date": "2026-10-27",
+   "type": "Valuation, shareholding and risk snapshot",
+   "headline": "Tijori page (updated 27 Oct 2026): promoter holding 74.66% with no significant pledge, P/E 26.67, about 80% of revenue from Maruti Suzuki, Rs 130-140 crore expansion with Rs 65 crore debt pending sanction",
+   "impact": "Neutral: clean promoter position, but valuation is above its history and concentration and funding risks are real.",
+   "source_name": "Tijori Finance",
+   "source_url": "https://www.tijorifinance.com/company/bharat-seats-limited/"
+  },
+  {
+   "date": "2026-09-24",
+   "type": "Credit rating",
+   "headline": "ICRA reportedly upgrades long-term rating to [ICRA]A+ (Stable) from [ICRA]A (Stable); expects FY2027 revenue growth of 30-35% and capex of Rs 130-140 crore at Kharkhoda and Naviyani",
+   "impact": "Positive: an upgrade signals a stronger balance sheet and scale. Caveat: read only as a search summary of the exchange filing; the PDF returned an error when opened.",
+   "source_name": "BSE corporate filing (ICRA rationale)",
+   "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/daa12a50-0ec8-4449-bf62-ede8a366a66e.pdf"
+  },
+  {
+   "date": "2026-08-04",
+   "type": "Capacity expansion, borrowing and board changes",
+   "headline": "Board approves about Rs 49.33 crore capex for new Maruti Suzuki programmes at Kharkhoda and Navyani, proposes raising borrowing limit from Rs 200 crore to Rs 400 crore, appoints Maruti nominee director Vipin Garg; Q1 FY27 revenue up about 35% and net profit Rs 13.21 crore against Rs 9.18 crore",
+   "impact": "Positive for growth visibility as capex is tied to new customer programmes; slightly negative for leverage as borrowing headroom doubles. The same report notes tax and penalty demands of about Rs 5.2 crore under appeal.",
+   "source_name": "Kalkine",
+   "source_url": "https://www.kalkine.co.in/article/announcements/bharat-seats-nsebharatse-what-did-the-board-decide-on-4-august-2026"
+  }
+ ]
+}

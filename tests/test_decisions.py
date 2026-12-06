@@ -13,9 +13,26 @@ def s(v):
     return {"fundamental_score": v}
 
 
-def test_no_fundamentals_means_wait_never_a_guess():
-    out = d.decide(UP, None, [], None)
-    assert out["action"] == "WAIT" and "not loaded" in out["reasons"][0]
+def test_no_fundamentals_gives_a_price_only_view_that_says_so():
+    out = d.decide({**UP, "ma_50_above_200": True, "ma_cross": "50 DMA above 200 DMA"}, None, [], None)
+    assert out["action"] == "ADD" and out["basis"] == "Price only"
+    assert any("financial statements are not loaded" in r for r in out["reasons"])
+    assert d.decide({"close": 100}, None, [], None)["action"] == "WAIT"           # no price history: no view
+
+
+def test_price_only_rules():
+    up = {**UP, "ma_50_above_200": True}
+    assert d.price_only({**up, "close": 112})["action"] == "ADD ON CORRECTION"     # uptrend, away from the 50 DMA
+    assert d.price_only({**up, "close": 130, "rsi_14": 82})["action"] == "HOLD"    # stretched
+    assert d.price_only({**up, "volume_bias": "Selling", "volume_signal": "Selling surge"})["action"] == "ADD ON CORRECTION"
+    assert d.price_only(DOWN)["action"] == "HOLD WITH CAUTION"
+    assert d.price_only({**DOWN, "recent_death_cross": True})["action"] == "REDUCE"
+    assert d.price_only({**DOWN, "volume_bias": "Selling", "volume_signal": "x"})["action"] == "REDUCE"
+    mixed = {**UP, "close": 95, "trend": "Above 200 DMA, mixed"}
+    assert d.price_only(mixed)["action"] == "HOLD"
+    assert d.price_only({**mixed, "recent_death_cross": True})["action"] == "HOLD WITH CAUTION"
+    assert d.price_only(up, weight_pct=20, max_stock_weight_pct=10)["action"] == "PARTIAL PROFIT BOOKING"
+    assert d.price_only(DOWN)["action"] != "EXIT"                                  # price alone never says exit
 
 
 def test_strong_business_paths():

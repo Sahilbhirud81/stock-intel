@@ -1,0 +1,113 @@
+{
+ "symbol": "MAHABANK",
+ "company_name": "Bank of Maharashtra",
+ "stock_id": "INE457A01014",
+ "reviewed_on": "2026-12-06",
+ "price_date": "2026-12-04",
+ "close_at_review": 99.99,
+ "status": "ok",
+ "action": "ACCUMULATE ON DIPS",
+ "confidence": "Medium",
+ "summary": "The business is in very good shape: Q2 FY27 profit rose 41%, return on assets is about 2% and net bad loans are only 0.12%. The share price has jumped about 25% in a month to an all-time high in a sector-wide PSU bank rally, so the stock is worth holding but not chasing here. Add only on a meaningful correction, and watch whether profit holds up once one-off recoveries and provision reversals fade.",
+ "thesis": "Bank of Maharashtra is currently among the most profitable and cleanest PSU banks on reported numbers: RoA 2.02%, RoE about 27%, NIM 3.97%, GNPA 1.25%, NNPA 0.12%, provision cover 98.5%, CET1 15.61%. Growth is well above management's 18% guidance, and the government's stake was already cut to about 73.6% by the December 2025 OFS. The reason for caution is earnings quality and price. Part of the profit comes from recoveries on written-off loans, farm debt-waiver receipts and a COVID provision reversal. The 30% loan growth is flattered by a new GIFT City (IBU) book of about Rs 18,000 crore at undisclosed, probably lower, yields. The price is about 15% above its 50-day average. By my calculation it is roughly 2.5x the March 2026 book value of Rs 39.36 and about 9x annualised H1 profit, which is reasonable for a 27% RoE but no longer cheap for a PSU bank. At about 1% of the portfolio the position is small, so there is no need to trim; the sensible course is to hold and add only on dips.",
+ "reasons_for": [
+  "Q2 FY27 net profit was Rs 2,310 crore, up 41.4% YoY and 14.3% QoQ; NII rose 21.8% and operating profit 30.9%.",
+  "Asset quality is strong: GNPA 1.25% (1.72% a year ago), NNPA 0.12%, provision coverage 98.53%, and SMA-1 plus SMA-2 down 50 bps to 1.37%.",
+  "Profitability is high: RoA 2.02%, RoE 26.98%, NIM 3.97% (up 12 bps), cost-to-income 33.73%.",
+  "Capital is comfortable (CRAR 18.51%, CET1 15.61%), so there is no visible near-term need for dilution to fund growth.",
+  "Management said it sees no challenge in staying above its 18% credit growth guidance; domestic credit grew 23%, and it cited a Rs 23,000 crore corporate pipeline with about Rs 10,000 crore to be disbursed by March 2027.",
+  "The bank has already provided Rs 750 crore toward the ECL transition (total assessed at about Rs 2,500 crore over four years) and says it holds Rs 1,600-1,800 crore of surplus provisions.",
+  "The price trend is supportive: uptrend, 50 DMA above 200 DMA, heavier volume on up days, and an all-time high in late November 2026."
+ ],
+ "reasons_against": [
+  "The stock is up about 25% in one month and 73% in a year, trades near its 52-week high of 101.42 and sits about 15% above its 50 DMA, so fresh buying here has a poor margin of safety.",
+  "A market analyst quoted on 19 November 2026 cautioned against buying PSU stocks on momentum alone because some valuations look stretched, and suggested staggered buying.",
+  "Earnings include items that may not repeat: Rs 1,023 crore of recoveries from written-off accounts in H1 FY27, a Rs 250 crore COVID provision reversal in Q2, and farm debt-waiver receipts (about Rs 1,500 crore still due from the state, which may slip beyond March 2027).",
+  "Headline 30% advances growth includes about Rs 18,000 crore of GIFT City IBU loans funded largely by FCNR(B) deposits fixed at 6.51% for five years. Management did not disclose the IBU yield on the call, and analysts flagged possible pressure on NIM.",
+  "CASA grew only 12% against 22% deposit growth, and cost of deposits rose quarter-on-quarter.",
+  "Drought in Maharashtra: management expects 10-15% of crop-loan borrowers to opt for restructuring (about 5% provisioning), with applications open until February 2027.",
+  "Standard asset provisions jumped to Rs 603 crore from about Rs 158 crore because of ECL, and further ECL provisions are still to come.",
+  "A March 2026 rating note mentioned plans to raise up to Rs 7,500 crore of capital through various routes, so equity dilution or further government stake sales remain possible."
+ ],
+ "what_would_change_this_view": [
+  "More positive: a 10-15% correction toward the 50 DMA without any deterioration in results, or Q3 FY27 showing NIM holding near 3.9% and RoA near 2% without large one-off recoveries.",
+  "More positive: disclosure showing IBU yields and spreads are healthy, and CASA growth picking up.",
+  "More cautious: NIM falling well below the 3.75% guidance, or cost of deposits rising for more quarters.",
+  "More cautious: agri restructuring or slippages materially above the 10-15% of crop loans that management expects, or SMA balances rising.",
+  "More cautious: a large discounted QIP or OFS, or an adverse regulatory action.",
+  "More cautious: the PSU bank rally reversing with the stock breaking below its 50 DMA on heavy volume; that would argue for waiting rather than adding."
+ ],
+ "sector_view": "PSU banks are in a strong phase. Finance Ministry data for H1 FY27, as reported by Business Today, show aggregate PSB profit up 16.9% to Rs 1.10 lakh crore, advances up 18.8%, deposits up 13.1%, GNPA 1.69%, NNPA 0.33% and CRAR 16.89%. Search summaries say the Nifty PSU Bank index gained about 17% in the month to mid-November 2026 amid FPI inflows. The sector risks are deposit growth lagging loan growth (which pressures margins), ECL transition provisions, and valuations that some analysts already call stretched after the rally. Bank of Maharashtra's reported metrics are clearly better than the PSB aggregate, but it is also priced at a premium to typical PSU bank valuations.",
+ "data_gaps": [
+  "I did not open the bank's own exchange filing, press release or official concall transcript; results and call details come from financial media and written summaries (Elets BFSI, GuruFocus, Investing.com, Investywise).",
+  "Slippages, credit cost, the CASA ratio and RAM share for Q2 FY27 were not found in the pages read.",
+  "Agri stress is reported inconsistently: 3.1% in the GuruFocus summary versus 3.51% in the Investing.com transcript summary.",
+  "The basis for the 23% adjusted credit growth differs between sources ('excluding IPO-related flows' versus excluding the IBU branch); I could not verify it against the official transcript.",
+  "The final ~7,500 characters of the Investing.com transcript page were not read.",
+  "Current promoter holding and pledging: the only figure found was a search summary of a filing showing 73.60% government holding with no encumbrance as of 31 March 2026 (after the December 2025 OFS). I found no shareholding data for September 2026.",
+  "No 2026 news was found on a fresh QIP or OFS, an RBI penalty or a leadership change; that reflects my searches and is not confirmation that none occurred. The 'up to Rs 7,500 crore' capital plan comes from a search summary of a March 2026 rating note and is older than six months.",
+  "No dated, verifiable brokerage target from the last two months was found; aggregator figures conflicted, so I have not used them.",
+  "Current book value per share was not found. The roughly 2.5x price-to-book and roughly 9x earnings figures are my own estimates, using March 2026 book value of Rs 39.36 and a 30 November 2026 market cap of about Rs 76,069 crore, both from search summaries.",
+  "The MCLR revision effective 18 November 2026 and the CRISIL A1+ reaffirmation on certificates of deposit appeared only in search summaries and are not listed as news items."
+ ],
+ "latest_results": {
+  "period": "Q2 FY27 (quarter ended 30 September 2026), announced 26 October 2026",
+  "headline": "Net profit Rs 2,310 crore, up 41.42% YoY; total business up 25.16% to Rs 7.06 lakh crore; GNPA 1.25%, NNPA 0.12%; RoA 2.02%.",
+  "revenue_growth_yoy": "Net interest income up 21.76% to Rs 3,954 crore; operating profit up 30.86% to Rs 3,369 crore. Total income growth was not in the page read.",
+  "profit_growth_yoy": "Up 41.42% (Rs 2,310 crore vs Rs 1,633 crore); up 14.33% QoQ. H1 FY27 net profit about Rs 4,330 crore, up 34.22% (H1 figure from a search summary).",
+  "margin_comment": "NIM was 3.97%, up 12 bps (from the concall summary), and cost-to-income improved to 33.73% from 37.10%. Profit was helped by a Rs 250 crore COVID provision reversal; Rs 510 crore of that buffer is still held.",
+  "source_url": "https://bfsi.eletsonline.com/bank-of-maharashtra-q2-fy27-profit-41-percent-gnpa-1-25/"
+ },
+ "concall": {
+  "quarter": "Q2 FY27",
+  "date": "2026-10-26 (per GuruFocus written summary; Investing.com transcript page is also dated 26 October 2026)",
+  "highlights": [
+   "Advances grew 30% YoY; the GuruFocus summary gives 23% 'excluding IPO-related flows', while the Investing.com transcript gives 23% as domestic credit excluding the international (IBU) branch. Deposits grew 22%, or 19% excluding FCNR(B).",
+   "Large credit grew 38% (about Rs 36,000 crore), of which about Rs 18,000 crore came from the GIFT City IBU; domestic large credit grew 19%. Retail, agri and MSME each grew over 20%.",
+   "CASA grew 12% YoY; cost of deposits was 4.38% (down 4 bps YoY but up QoQ) and cost of funds 4.07%.",
+   "GNPA 1.25%, NNPA 0.12%, PCR 98.53%; overall loan book stress fell from 4.93% to 3.26%.",
+   "Global loan yield was 8.86% and domestic 9.02%; management said debt-waiver recovery added only 2-3 bps to NIM.",
+   "ECL: Rs 750 crore provided so far (Rs 500 crore this quarter) against a total assessment of about Rs 2,500 crore over four years, which management said may come down; surplus provisions are Rs 1,600-1,800 crore.",
+   "The written-off book is about Rs 21,500 crore (Rs 8,000 crore in NCLT); the recovery target is Rs 1,300-1,500 crore a year for the next four to five years.",
+   "Gold loans total about Rs 33,000 crore; agri gold loans rose from Rs 6,500 crore to Rs 18,600 crore YoY, partly due to reclassification."
+  ],
+  "guidance": "FY27 credit growth guidance of 18% was reiterated, with the MD saying he sees no challenge in staying above it. He also said the bank aims to keep NIM above guidance, without giving a number on the call (a search summary of the April 2026 call put FY27 NIM guidance at 3.75%). No explicit FY27 guidance on deposits, RoA, credit cost or slippages was found.",
+  "order_book": "Not applicable to a bank. Sanctioned corporate pipeline is about Rs 23,000 crore, with about Rs 10,000 crore expected to be disbursed by March 2027, mainly in infra, power, roads, renewables and metals.",
+  "risks_mentioned": "Drought-related agri restructuring (10-15% of crop borrowers expected, about 5% provisioning, window open until February 2027); about Rs 1,500 crore of debt-waiver receivables that may slip beyond March 2027; written-off recoveries (Rs 1,023 crore in H1) may not continue at the same pace; undisclosed and possibly lower IBU yields weighing on NIM; cost of deposits up QoQ; ECL provisions still to be made.",
+  "source_url": "https://www.gurufocus.com/news/9143926/bank-of-maharashtra-bom532525-q2-2027-earnings-call-highlights-25-business-growth-41-profit-surge-and-asset-quality-at-record-highs"
+ },
+ "news": [
+  {
+   "date": "2026-10-26",
+   "type": "Results",
+   "headline": "Bank of Maharashtra Q2 FY27 profit jumps 41% to Rs 2,310 crore; GNPA falls to 1.25%",
+   "impact": "Positive: strong growth in profit and NII with better asset quality and capital ratios.",
+   "source_name": "Elets BFSI",
+   "source_url": "https://bfsi.eletsonline.com/bank-of-maharashtra-q2-fy27-profit-41-percent-gnpa-1-25/"
+  },
+  {
+   "date": "2026-10-26",
+   "type": "Concall",
+   "headline": "Q2 FY27 earnings call: management reiterates 18% credit growth guidance, details ECL provisioning and drought restructuring",
+   "impact": "Positive overall, because guidance is being exceeded and buffers were disclosed; the drought, IBU yield and recovery-dependence risks are negatives.",
+   "source_name": "Investing.com",
+   "source_url": "https://in.investing.com/news/stock-market-news/earnings-call-transcript-bank-of-maharashtra-posts-strong-q2-2026-growth-93CH-5654169"
+  },
+  {
+   "date": "2026-11-19",
+   "type": "Sector / price move",
+   "headline": "PNB, BoB, Canara Bank, BoM and other PSU bank stocks rise after Finance Ministry data on H1 FY27 PSB performance",
+   "impact": "Positive for sentiment: PSB aggregate profit rose 16.9%, advances 18.8%, and GNPA was 1.69%. The same article carries an analyst warning that some PSU valuations are stretched.",
+   "source_name": "Business Today",
+   "source_url": "https://www.businesstoday.in/markets/stocks/story/pnb-bob-canara-bank-bom-boi-other-psu-bank-stocks-rise-heres-what-is-driving-the-gains-568371-2026-11-19"
+  },
+  {
+   "date": "2026-11-19",
+   "type": "Price milestone",
+   "headline": "Bank of Maharashtra hits all-time high of Rs 97.11",
+   "impact": "Neutral: it confirms strong momentum but also that the stock is extended. This item was read only as a search summary, not on the page itself.",
+   "source_name": "MarketsMojo",
+   "source_url": "https://www.marketsmojo.com/news/stocks-in-action/bank-of-maharashtra-stock-hits-all-time-high-at-rs9711-on-19-nov-2026-4267801"
+  }
+ ]
+}

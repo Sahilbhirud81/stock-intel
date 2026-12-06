@@ -1,0 +1,129 @@
+{
+ "symbol": "THEJO",
+ "company_name": "Thejo Engineering Limited",
+ "stock_id": "INE121N01019",
+ "reviewed_on": "2026-12-06",
+ "price_date": "2026-12-04",
+ "close_at_review": 2009.3,
+ "status": "ok",
+ "action": "HOLD",
+ "confidence": "Medium",
+ "summary": "Thejo's business is improving: September-quarter revenue rose about 30% year on year to a record and operating margin recovered to about 15% after a weak FY26. But the stock already trades at roughly 35-39 times trailing earnings, the order book slipped in the quarter, and services profit and cash flow lagged the sales growth. At about 1% of the portfolio, holding is reasonable; the evidence supports neither adding at this price nor exiting.",
+ "thesis": "Thejo is a niche maker and servicer of bulk material handling products (conveyor care, wear linings, mill liners) for mines, steel plants and ports, with recurring service contracts. Manufacturing is growing fast (H1 FY27 segment revenue up 42%), promoters hold about 54% with no pledge, and debt is low. The reason to own it is that growth with recovering margins continues as new capacity and export mill-liner orders build. The reason for caution is that margins fell for two years to FY26, services profit is flat to down, working capital is absorbing cash, and the valuation leaves little room for a miss.",
+ "reasons_for": [
+  "Q2 FY27 consolidated revenue was Rs 198.34 crore, up 29.5% year on year and 11.7% on the previous quarter; one source calls it the highest quarterly revenue in the company's history.",
+  "Operating margin recovered to about 15.3%, from 13.75% a year earlier and 14.2% in Q1 FY27; profit attributable to owners rose 25% to Rs 18.89 crore.",
+  "H1 FY27 revenue rose 30.2% to Rs 375.95 crore and profit after tax rose about 39% to Rs 33.12 crore.",
+  "Manufacturing, the higher-margin segment, grew H1 revenue 42% with segment profit up from Rs 23.30 crore to Rs 34.67 crore.",
+  "Promoter holding edged up to 53.79% in September 2026 from 53.61% in June, with zero pledging reported.",
+  "Leverage is low: one source shows net debt-to-equity of -0.07 (net cash) and interest cover of about 12 times.",
+  "A three-year supply agreement with a Latin American miner has produced initial mill-liner orders of USD 0.89 million and USD 0.44 million. These are small, but they open an export product line.",
+  "The price is above the 200-day average, the 50-day has been above the 200-day since July 2026, and volume has been heavier on rising days."
+ ],
+ "reasons_against": [
+  "Valuation is rich: trailing P/E is about 35x on Screener and 38.85x on MarketsMojo, with EV/EBITDA near 25x. MarketsMojo's own fair value estimate is about Rs 1,700, below the current price.",
+  "The order book fell about 8% in the quarter. Secondary sources put it at Rs 347 crore for H1 FY27, against about Rs 380 crore at June 2026, with Middle East order deferrals cited as a cause.",
+  "Services segment profit fell in H1 FY27 (Rs 23.26 crore against Rs 23.67 crore) despite 20% higher revenue, and manufacturing EBIT margin reportedly fell about 300 bps in Q2.",
+  "Cash conversion is weak: H1 operating cash flow fell to Rs 24.81 crore from Rs 28.21 crore even as profit rose, and receivables stand at Rs 191 crore. FY26 operating cash flow fell to Rs 38 crore from Rs 72 crore.",
+  "The longer record is less flattering: operating margin fell from 17.9% in FY24 to 12.7% in FY26, and five-year sales growth is only about 10.7% a year.",
+  "Founder promoter K.J. Joseph died in July 2026, which one analyst flags as a key-person risk. Institutional ownership is very low (FII plus mutual funds about 1.3%), which limits liquidity.",
+  "The price has been flat to down over three months and sits right at the 50-day average, so near-term momentum is neutral.",
+  "I found no written management guidance or concall commentary for this quarter, so the durability of 30% growth is unconfirmed."
+ ],
+ "what_would_change_this_view": [
+  "More positive: the order book returns to growth, and management confirms in writing that the 2,600 tonnes per year capacity expansion is commissioned and filling up.",
+  "More positive: services margins recover and operating cash flow starts tracking profit, with receivables falling relative to sales.",
+  "More positive: a meaningfully lower valuation with the business trend intact would justify accumulating.",
+  "More negative: a second straight quarter of order book decline, or Middle East deferrals turning into cancellations.",
+  "More negative: operating margin slipping back toward the FY26 level of 12-13%, or working capital continuing to absorb cash.",
+  "More negative: any promoter selling or pledging after the founder's death.",
+  "More negative: a sustained price break below the 200-day average (about Rs 1,867) together with weaker results would call for caution."
+ ],
+ "sector_view": "I found little sourced sector commentary. The sources I read describe industrial manufacturing as cyclical and sensitive to raw material costs. Thejo's demand comes from mining, steel, ports and other bulk-handling customers in India and overseas (Australia, Brazil, the Middle East). Its replacement and maintenance services make it less lumpy than a pure capital-goods supplier, but the Middle East is a current soft spot, with supply chain disruption and deferred orders. Treat this as a limited view, not a full sector assessment.",
+ "data_gaps": [
+  "No Q2 FY27 concall transcript, summary or written management guidance was found. Arthneeti and Sovrenn search listings indicate none had been published, and the Trendlyne earnings-call page showed no entries. Screener's latest listed transcript is February 2026.",
+  "I could not open any of the company's own NSE filings (the 10 August 2026 board outcome, the 28 May 2026 press release, the February 2026 presentation); the NSE archive timed out each time. All result figures come from secondary media, not the filing.",
+  "The roughly Rs 380 crore June 2026 order book (against about Rs 200 crore a year earlier) and the company's Middle East comment come only from a search snippet of the 10 August 2026 NSE filing, not from a page I read.",
+  "The Rs 347 crore order book figure is from a secondary summary; I could not confirm its exact date or basis against the primary filing.",
+  "Capacity expansion status is unknown. The plan to add about 2,600 tonnes per year to the existing 3,600 tonnes for about Rs 40 crore over 10-12 months was announced in November 2025 (search snippet only); I found no confirmation of commissioning.",
+  "Debt figures conflict: Screener shows consolidated borrowings of Rs 46 crore at September 2026 (possibly including lease liabilities), while MarketsMojo describes the company as net cash. I could not reconcile them.",
+  "The ScanX news pages (Vale order, K.J. Joseph's death, July 2026 director re-appointments) returned HTTP 403 and could not be read directly.",
+  "No exchange filing or news on insider trades, bulk or block deals or regulatory actions in the last six months was found. This is absence of evidence, not confirmation that none occurred.",
+  "No broker research coverage or consensus estimates were found. The only forward EPS figure seen (Rs 57 for FY27) is a MarketsMojo estimate."
+ ],
+ "latest_results": {
+  "period": "Q2 FY27 (quarter ended 30 September 2026), consolidated, unaudited; announced 11 November 2026",
+  "headline": "Record quarterly revenue of Rs 198.34 crore; profit attributable to owners Rs 18.89 crore; EPS Rs 17.41. H1 FY27 revenue Rs 375.95 crore and profit after tax Rs 33.12 crore.",
+  "revenue_growth_yoy": "+29.5% (Rs 198.34 crore vs Rs 153.11 crore); +11.7% on the previous quarter",
+  "profit_growth_yoy": "+25.1% profit attributable to owners (Rs 18.89 crore vs Rs 15.10 crore); +26.7% consolidated profit after tax (Rs 17.88 crore vs Rs 14.11 crore). The gap is a Rs 1.00 crore loss borne by minority shareholders.",
+  "margin_comment": "EBITDA margin (derived by the article) was about 15.33%, against 13.75% a year earlier and 14.23% in Q1 FY27. Employee cost fell to about 29.6% of revenue from about 33.4%. Other expenses rose 36%, depreciation more than doubled year on year to Rs 4.97 crore, and other income fell to Rs 1.22 crore from Rs 2.21 crore. PAT margin of 9.01% is slightly below the 9.22% of a year ago.",
+  "source_url": "https://businessupturn.com/business/thejo-engineering-q2-results-net-profit-rises-25-to-rs18-9-crore-as-revenue-climbs-30/"
+ },
+ "concall": null,
+ "news": [
+  {
+   "date": "2026-11-11",
+   "type": "Quarterly results",
+   "headline": "Q2 FY27 net profit rises 25% to Rs 18.9 crore as revenue climbs 30%",
+   "impact": "Positive: record revenue and a margin recovery after a weak FY26.",
+   "source_name": "Business Upturn",
+   "source_url": "https://businessupturn.com/business/thejo-engineering-q2-results-net-profit-rises-25-to-rs18-9-crore-as-revenue-climbs-30/"
+  },
+  {
+   "date": "2026-11-11",
+   "type": "Order book",
+   "headline": "H1 FY27 order book reported at Rs 347 crore",
+   "impact": "Neutral to negative: the figure is healthy against quarterly revenue of about Rs 198 crore, but it appears lower than the roughly Rs 380 crore reported for June 2026. No project-wise break-up or conversion timeline is given.",
+   "source_name": "Multibagg",
+   "source_url": "https://www.multibagg.ai/market-pulse/articles/thejo-q2-fy27-revenue-growth-cmwcoi3px00ih2rpbak1stzmm"
+  },
+  {
+   "date": "2026-11-11",
+   "type": "Segment results and cash flow",
+   "headline": "H1 FY27: manufacturing revenue up 42%, services profit down, operating cash flow lower",
+   "impact": "Mixed: manufacturing is driving growth and capex is rising (Rs 22.02 crore of asset purchases), but services profit fell, receivables rose to Rs 191.17 crore and operating cash flow fell to Rs 24.81 crore.",
+   "source_name": "Multibagg",
+   "source_url": "https://www.multibagg.ai/market-pulse/articles/thejo-h1-revenue-profit-ppt-cmwcoiw6900ii2rpb4g57grj4"
+  },
+  {
+   "date": "2026-11-11",
+   "type": "Shareholding and valuation",
+   "headline": "Promoter holding 53.79% in September 2026 with zero pledge; valuation graded 'Expensive' at 38.85x P/E",
+   "impact": "Mixed: the promoter stake edged up and is unpledged, which is positive. The source's fair value of about Rs 1,700 is below the market price, which is negative.",
+   "source_name": "MarketsMojo",
+   "source_url": "https://www.marketsmojo.com/news/result-analysis/thejo-engineering-q2-fy27-robust-revenue-growth-powers-profit-surge-despite-margin-pressures-4258683"
+  },
+  {
+   "date": "2026-11-14",
+   "type": "Price reaction and rating change",
+   "headline": "Stock gains 7.45% in results week; MarketsMojo grade upgraded from Sell to Hold on 12 November",
+   "impact": "Neutral: a positive reaction to results, but the upgrade is only to Hold, with margin sustainability and the order book flagged as items to monitor.",
+   "source_name": "MarketsMojo",
+   "source_url": "https://www.marketsmojo.com/news/stocks-in-action/thejo-engineering-gains-745-quarterly-results-and-upgraded-outlook-drive-momentum-4261831"
+  },
+  {
+   "date": "2026-11-20",
+   "type": "Independent analysis",
+   "headline": "Order book slipped 8% in the quarter on Middle East deferrals from a government client; manufacturing EBIT margin down about 300 bps in Q2",
+   "impact": "Negative: this points to softer forward visibility and questions capital allocation between manufacturing and services. It is one analyst's reading, not a company statement.",
+   "source_name": "Tanay Suthar (Substack)",
+   "source_url": "https://tanaysuthar.substack.com/p/where-the-mines-meet-the-ports"
+  },
+  {
+   "date": "2026-07-22",
+   "type": "Promoter",
+   "headline": "Founder promoter and Chairman Emeritus K.J. Joseph dies",
+   "impact": "Neutral to slightly negative: he had stepped back from the chairmanship in 2021, so the operational impact should be limited, but the analyst source flags key-person risk. I found nothing on how his holding passes on.",
+   "source_name": "Tanay Suthar (Substack)",
+   "source_url": "https://tanaysuthar.substack.com/p/where-the-mines-meet-the-ports"
+  },
+  {
+   "date": "2026-07-03",
+   "type": "Order win",
+   "headline": "Three-year master supply agreement with a Latin American miner: initial mill-liner order of USD 0.89 million, then a USD 0.44 million follow-on in July",
+   "impact": "Positive but small: about Rs 12.7 crore in total, though it opens an export mill-liner relationship. The 3 July date and the Vale name come from a search summary of a ScanX report I could not open; the page I read does not name the customer.",
+   "source_name": "Tanay Suthar (Substack)",
+   "source_url": "https://tanaysuthar.substack.com/p/where-the-mines-meet-the-ports"
+  }
+ ]
+}

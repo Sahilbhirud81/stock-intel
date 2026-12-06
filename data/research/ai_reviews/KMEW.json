@@ -1,0 +1,126 @@
+{
+ "symbol": "KMEW",
+ "company_name": "Knowledge Marine & Engineering Works Limited",
+ "stock_id": "INE0CJD01037",
+ "reviewed_on": "2026-12-06",
+ "price_date": "2026-12-04",
+ "close_at_review": 725.3,
+ "status": "ok",
+ "action": "HOLD",
+ "confidence": "Medium",
+ "summary": "The business is growing fast: H1 FY27 revenue rose 89% and management raised FY27 growth guidance to about 80%, backed by a record order book of about ₹1,732 crore. But the stock has run 143% in a year and trades at roughly 65-70 times trailing earnings, and the September quarter was sharply weaker than June. At 8.4% of the portfolio, the position is large enough; hold it, but do not add at this price.",
+ "thesis": "KMEW is a small, high-margin marine services company (dredging, long-term vessel charters to ports, and now shipbuilding and green tugs). It benefits from Indian port and inland-waterway spending and has multi-year contracts with port authorities. The reason to own it is order-book visibility and margins that are running well above management's own earlier guidance. The reasons for caution are that earnings are lumpy and seasonal, a ₹1,000 crore capex plan and a new shipyard add execution risk, the company has raised equity repeatedly, and the valuation already assumes several years of strong growth. The business trend supports staying invested; the price does not support buying more.",
+ "reasons_for": [
+  "H1 FY27 revenue was ₹186.21 crore, up 89% YoY; EBITDA was ₹101.71 crore, up 155%; PAT was ₹84.27 crore, up 267% (as reported from the call).",
+  "FY27 revenue growth guidance was raised to about 80% (from 60%, and originally 30-40%), with about 60% indicated for later years.",
+  "The confirmed order book is about ₹1,732.55 crore (charter and hire ₹1,100 crore, dredging ₹467.75 crore, shipbuilding ₹164 crore), several times H1 revenue. Management wants to keep it above ₹2,000 crore.",
+  "The company won its largest-ever dredging order: three years of maintenance dredging at New Mangalore Port, worth ₹303.17 crore including taxes (₹256.92 crore excluding GST), with work starting 15 November 2026.",
+  "H1 EBITDA margin was about 50-55% against earlier guidance of 35-40%; management expects margins to stay above 45%.",
+  "Chartered vessels are reported at 100% utilisation on long-term contracts.",
+  "Promoter pledging is reported as zero, and promoter holding is 50.30% (September 2026).",
+  "Institutional investors took part in 2025-26 fundraises (Convergent-advised funds in 2025; a ₹150 crore preferential issue to non-promoters in 2026)."
+ ],
+ "reasons_against": [
+  "Valuation is very rich: MarketsMojo put TTM P/E at 64.5x, P/BV at 14.66x and EV/EBITDA at 56.5x at ₹655.45 on 6 November 2026, and graded it 'Very Expensive' with a fair value of ₹580-620. The stock is now ₹725.3, so the multiples are higher.",
+  "Q2 FY27 was sharply weaker than Q1: sales fell 38.6% QoQ to ₹70.81 crore, PAT fell about 69% QoQ to ₹19.22 crore, and operating margin dropped from 63.6% to about 40%. Management attributes this to monsoon seasonality.",
+  "Earnings quality needs watching: other income of ₹10.45 crore was about 36% of Q2 profit before tax, and the tax rate swung from about 4% in Q1 to about 27% in Q2.",
+  "Meeting the 80% guidance depends on a strong H2 and on tender awards that were still pending on 6 November.",
+  "A ₹1,000 crore capex plan over two years, a new shipyard whose commissioning may slip beyond Q4 FY27, and a ₹55 crore outflow in vendor advances all add execution and working-capital risk.",
+  "Overseas work is stalled: Myanmar operations are suspended and Bahrain is paused, with revenue from both almost nil.",
+  "Repeated equity raises have diluted holders (₹284.81 crore in 2025, about ₹150 crore in 2026), and promoter holding has slipped from 53.63% (December 2025) to 50.30%.",
+  "The position is 8.4% of the portfolio in a small-cap with lumpy earnings, after an 89% rise in six months. That is meaningful concentration risk."
+ ],
+ "what_would_change_this_view": [
+  "More positive: Q3 and Q4 FY27 results that confirm the 80% growth guidance with EBITDA margin above 45%, the order book moving above ₹2,000 crore, and the shipyard commissioned on time. A price correction toward the 50 DMA or lower with the business intact would then make adding reasonable.",
+  "More negative (reduce): an H2 FY27 miss on guidance, margins falling back toward 35-40%, shipyard or capex delays, or stretched receivables and vendor advances.",
+  "More negative (reduce): another large dilutive fundraise, promoter selling or pledging, or loss or non-renewal of key port contracts.",
+  "If the stock runs much further without earnings catching up and the weight rises well above the current 8.4%, booking partial profit would be sensible purely for position-size discipline."
+ ],
+ "sector_view": "From the call summary, Indian dredging demand is roughly ₹2,000 crore a year for maintenance, about ₹3,000 crore for capital dredging and nearly ₹2,000 crore for inland waterways and dams. Port authorities are also tendering green tugs and long-term craft charters, with about 600 craft operating around Indian ports. Demand is supportive for domestic operators with their own fleet, but work is tender-driven, government-dependent, seasonal and competitive. I did not find an independent sector report, so this view rests largely on management commentary.",
+ "data_gaps": [
+  "I did not open the exchange filing or official transcript for Q2 FY27; all results and concall details come from secondary summaries (MarketsMojo, GuruFocus, Multibagg.ai).",
+  "Q2 FY27 PAT differs across sources: ₹19.22 crore (MarketsMojo, Kotak Neo), ₹21.53 crore (Tickertape, StockWatch) and ₹17.03 crore (ICICI Direct). The reported H1 PAT of ₹84.27 crore does not exactly equal Q1 plus Q2 on any of them. These may be consolidated versus attributable or standalone differences; not verified.",
+  "The stock split and the ₹150 crore preferential issue are taken from search-result summaries only; the Zee Business split article returned an error. Whether the preferential allotment was completed, and the details of the ₹100 crore secondary sale (who sold), are not confirmed.",
+  "The NCLT first-motion order on amalgamation of subsidiaries appeared in search results, but the page could not be opened (HTTP 403); no details verified.",
+  "The third Mumbai Port Authority green tug contract is mentioned only in the call summary; I found no standalone article or filing.",
+  "Debt, cash flow and receivables for September 2026 were not found.",
+  "The latest shareholding pattern was not read from an exchange filing; the promoter holding and zero-pledge figures are from MarketsMojo.",
+  "The DredgingToday article on the New Mangalore order could not be opened (HTTP 429); the order details are from Angel One. The ₹256.92 crore versus ₹303.17 crore difference appears to be ex-GST versus tax-inclusive, but this is not confirmed from the filing."
+ ],
+ "latest_results": {
+  "period": "Q2 FY27 (quarter ended September 2026), consolidated",
+  "headline": "Net sales were ₹70.81 crore and PAT was ₹19.22 crore: strong YoY growth but a steep fall from Q1 (sales ₹115.41 crore, PAT ₹61.73 crore). Some data sites show Q2 PAT as ₹21.53 crore instead.",
+  "revenue_growth_yoy": "+41.14% (₹70.81 crore vs ₹50.17 crore); H1 FY27 +89% to ₹186.21 crore",
+  "profit_growth_yoy": "+71.61% (₹19.22 crore vs ₹11.20 crore); H1 FY27 PAT +267% to ₹84.27 crore",
+  "margin_comment": "Operating margin excluding other income was 39.97%, flat YoY (39.80%) but down from 63.61% in Q1. PAT margin was 30.41%. Other income was ₹10.45 crore (about 36% of PBT), and the tax rate was 26.64% against 3.96% in Q1.",
+  "source_url": "https://www.marketsmojo.com/news/result-analysis/knowledge-marine-q2-fy27-sharp-profit-decline-raises-sustainability-concerns-4256008"
+ },
+ "concall": {
+  "quarter": "Q2 FY27",
+  "date": "2026-11-06",
+  "highlights": [
+   "H1 FY27 revenue was ₹186.21 crore (+89% YoY), EBITDA was up 155% and PAT was up 267%.",
+   "H1 EBITDA margin was about 50-55% against the earlier 35-40% projection.",
+   "Q2 is seasonally weak for dredging because of the monsoon; dredgers are fully used from October to May.",
+   "Shipbuilding contributed about ₹40 crore of revenue in the quarter. Management expects it to be 3-4x last year's level in FY27 and about 40% of revenue in FY28-FY29.",
+   "The green tug order book is about ₹928 crore after a third Mumbai Port Authority contract.",
+   "A newly bought dredger is said to be capable of 8-10 million cubic metres a year and more than ₹150 crore of annual revenue. The company is also buying a large trailing suction hopper dredger and building three green tugs and one conventional tug.",
+   "The capex plan is ₹1,000 crore over two years (earlier described as one and a half years).",
+   "The tax rate was about 23% in the quarter; management guided to about 15% for FY27."
+  ],
+  "guidance": "FY27 revenue growth guidance was raised to about 80% (from 60%; originally 30-40%), with about 60% for later years. EBITDA margin is expected to stay above the earlier 40% assumption (another summary says above 45%). The FY27 effective tax rate is guided at about 15%.",
+  "order_book": "The confirmed order book is about ₹1,732.55 crore: charter and hire ₹1,100 crore, dredging ₹467.75 crore and shipbuilding ₹164 crore, excluding ₹275 crore of captive shipbuilding. The bid pipeline was cited as ₹2,500-3,000 crore in one place and ₹3,500 crore in another. Management aims to keep the order book above ₹2,000 crore.",
+  "risks_mentioned": "Monsoon seasonality makes results dependent on Q3 and Q4. Myanmar operations are suspended and Bahrain is paused, with near-nil revenue from both. Commissioning of the new shipyard may slip beyond Q4 FY27. There was a ₹55 crore outflow in vendor advances. Competition exists in all three segments, and some tender results were still pending.",
+  "source_url": "https://www.gurufocus.com/news/9198333/knowledge-marine-engineering-works-ltd-bom543273-q2-2027-earnings-call-highlights-record-order-book-of-rs-1732-crores-and-upgraded-80-growth-guidance-signal-strong-momentum"
+ },
+ "news": [
+  {
+   "date": "2026-11-13",
+   "type": "Guidance / concall",
+   "headline": "Q2 FY27 call: record order book of about ₹1,732 crore and FY27 growth guidance raised to 80%",
+   "impact": "Positive: better growth visibility and margins well above earlier guidance, though delivery depends on H2 execution.",
+   "source_name": "GuruFocus",
+   "source_url": "https://www.gurufocus.com/news/9198333/knowledge-marine-engineering-works-ltd-bom543273-q2-2027-earnings-call-highlights-record-order-book-of-rs-1732-crores-and-upgraded-80-growth-guidance-signal-strong-momentum"
+  },
+  {
+   "date": "2026-11-07",
+   "type": "Results",
+   "headline": "Q2 FY27: sales ₹70.81 crore (+41% YoY, -39% QoQ), PAT ₹19.22 crore (+72% YoY, -69% QoQ); valuation flagged as very expensive",
+   "impact": "Neutral: YoY growth is strong, but the sequential drop, high share of other income and rich valuation are cautions.",
+   "source_name": "MarketsMojo",
+   "source_url": "https://www.marketsmojo.com/news/result-analysis/knowledge-marine-q2-fy27-sharp-profit-decline-raises-sustainability-concerns-4256008"
+  },
+  {
+   "date": "2026-11-06",
+   "type": "Results / concall summary",
+   "headline": "H1 FY27 revenue up 89% to ₹186.21 crore, EBITDA ₹101.71 crore, PAT up 267% to ₹84.27 crore; Phase I yard targeted for February 2027",
+   "impact": "Positive: strong half-year numbers, with a flagged risk that shipyard commissioning slips.",
+   "source_name": "Multibagg.ai",
+   "source_url": "https://www.multibagg.ai/market-pulse/articles/knowledge-marine-h1-profit-growth-cmwjdd69c009b2ntkumseant0"
+  },
+  {
+   "date": "2026-11-06",
+   "type": "Corporate action",
+   "headline": "1:5 stock split (face value ₹5 to ₹1), record date 6 November 2026",
+   "impact": "Neutral: no change in value, but pre-split prices in older reports (for example about ₹3,186 on 30 October) are not comparable with the current ₹725.",
+   "source_name": "EarningsPulse (search summary; page not opened)",
+   "source_url": "https://earningspulse.ai/article/announcement/2026-10-12/KMEW/1791806446/record-date"
+  },
+  {
+   "date": "2026-10-30",
+   "type": "Order win",
+   "headline": "Largest-ever dredging order: ₹303.17 crore, three-year maintenance dredging contract from New Mangalore Port Authority, starting 15 November 2026",
+   "impact": "Positive: about ₹101 crore a year including taxes for three years, and the company's first whole-port dredging mandate.",
+   "source_name": "Angel One",
+   "source_url": "https://www.angelone.in/news/stocks/knowledge-marine-engineering-works-share-price-in-focus-wins-303-17-crore-new-mangalore-port-order"
+  },
+  {
+   "date": "2026-07-19",
+   "type": "Fundraise",
+   "headline": "EOGM to approve about ₹150 crore preferential issue at ₹1,962.53 a share (pre-split) to four non-promoter investors",
+   "impact": "Neutral: it funds capex and brings in institutions, but dilutes existing holders and follows a ₹284.81 crore raise in 2025.",
+   "source_name": "Multibagg.ai (search summary; page not opened)",
+   "source_url": "https://www.multibagg.ai/market-pulse/articles/knowledge-marine-july-19-eogm-cmqx3sh4y000fo20j879ck351"
+  }
+ ]
+}

@@ -1,0 +1,131 @@
+{
+ "symbol": "FINCABLES",
+ "company_name": "Finolex Cables Limited",
+ "stock_id": "INE235A01022",
+ "reviewed_on": "2026-12-06",
+ "price_date": "2026-12-04",
+ "close_at_review": 1174.2,
+ "status": "ok",
+ "action": "HOLD",
+ "confidence": "Medium",
+ "summary": "Q2 FY27 was the strongest quarter found in the sources: revenue rose about 65% and consolidated profit about 68%, with a debt-free balance sheet and roughly ₹2,000 crore of cash. Management itself says the roughly 30% margin in communication cables will not last, core building-wire volumes grew only in low single digits, and UltraTech has just entered the wires market. At a 2.2% weight and about 20% below the 50-day average, the evidence supports keeping the position but not adding to it yet.",
+ "thesis": "Finolex Cables is a debt-free, branded wires and cables maker that is expanding optical fibre, preform and solar cable capacity while fibre prices are unusually high. The case for owning it is a strong balance sheet, a valuation below peers and new capacity arriving over the next 7-8 months. The case against is that current earnings are flattered by a fibre price spike and other income, the core building-wire business is barely growing in volume, return on equity is below Polycab and KEI, and the promoter family litigation is unresolved. The 65% revenue growth against low single-digit building-wire volume growth suggests a large pricing (commodity) contribution; that is my inference, not something management stated.",
+ "reasons_for": [
+  "Q2 FY27 revenue was ₹2,269 crore, up 65% YoY and 13% QoQ; consolidated net profit was ₹273 crore, up 68% YoY.",
+  "EBITDA margin excluding other income rose about 320 bps YoY to 13.6-13.7%, described by MarketsMojo as a company record.",
+  "Communication cables revenue rose 116% YoY to ₹230 crore; management put fibre and fibre-cable volume growth at about 25% YoY.",
+  "Agri and solar cable volumes more than doubled, auto rose about 70% and industrial about 25%.",
+  "The balance sheet has no net debt and about ₹2,000 crore of cash and liquid investments; no promoter pledging is reported.",
+  "Capacity is being added: optical fibre to 8 million km a year, cabling to 12-15 million km within 7-8 months, and solar cable doubling to 10,000 km a month from April; most of the capex is already spent.",
+  "Valuation was about 21x trailing earnings against a sector average of about 36x (MarketsMojo, 7 Nov 2026, at ₹1,091.60; the price is now higher).",
+  "Mutual fund holding rose to 12.44% in the September 2026 quarter from 11.10% in June."
+ ],
+ "reasons_against": [
+  "Management said the roughly 30% EBIT margin in communication cables is tied to an unusual fibre price spike and should fall to the mid-teens, with timing unknown; standard fibre prices have already eased from about ₹1,200 to about ₹1,150 per km.",
+  "Building wires, about 60% of the electrical segment, grew volumes only in low single digits.",
+  "UltraTech launched its Ultravolt wires business in September 2026 with ₹1,800 crore committed and an aim to be a top-two player in five years; management said the impact is too early to assess.",
+  "H1 FY27 operating cash flow was negative ₹106 crore because of a ₹460 crore inventory build; inventory exceeded 70 days against a usual 60-65.",
+  "Management said a 10-15% fall in commodity prices would force price cuts and a margin loss on inventory already held.",
+  "Other income was ₹89 crore in the quarter, a large share of the ₹375 crore standalone pre-tax profit, and it fell from ₹110 crore a year ago.",
+  "Five-year average return on equity is 12.89%, below Polycab (21.79%) and KEI (16.45%) per MarketsMojo.",
+  "The Chhabria family litigation continues: in July 2026 the NCLAT let Deepak Chhabria's amended petition go to a final NCLT hearing."
+ ],
+ "what_would_change_this_view": [
+  "More positive: building-wire volume growth picks up to high single digits or better while company EBITDA margin holds at or above the 11-11.5% management calls sustainable.",
+  "More positive: operating cash flow turns positive and inventory returns to 60-65 days in H2 FY27, as management has guided.",
+  "More positive: the fibre, preform and cabling expansions ramp on schedule with communication order visibility extending beyond the current quarter and a half.",
+  "More negative: communication margins fall towards the mid-teens before the new capacity adds volume, so that segment profit drops.",
+  "More negative: UltraTech's entry leads to visible price cuts or market share loss in building wires.",
+  "More negative: a sharp fall in copper prices causes inventory losses, or an adverse court order unsettles control or governance of the company.",
+  "More negative: a sustained close below the 200-day average (about ₹1,103) together with weaker Q3 numbers would justify moving to HOLD WITH CAUTION or REDUCE."
+ ],
+ "sector_view": "Demand for wires and cables looks healthy outside housing: the company reported strong volume growth in solar, agri, auto and industrial cables, and tight global fibre supply (global fibre majors reportedly booked to the end of 2027) is lifting optical fibre prices. The sector's risks are rising competition in building wires after UltraTech's September 2026 entry, elevated and volatile copper prices, and slow building-wire volume growth. Management noted hyperscaler data-centre customers have not yet begun large-volume cable orders, so that demand is not yet in the numbers.",
+ "data_gaps": [
+  "I did not open the BSE/NSE results filing or the company's official transcript; results and concall details come from financial media and third-party transcript summaries (GuruFocus, gloom.sh), one of which is auto-generated.",
+  "Sources conflict on consolidated net worth (₹6,284 crore vs ₹6,484 crore) and on the electrical segment's share of revenue (68% vs 86%; ₹1,960 crore of ₹2,269 crore is about 86%).",
+  "The prior-year communication cables EBIT of ₹1.2 crore is flagged as a possible transcription error by the transcript source.",
+  "No numeric revenue, volume or margin guidance for FY27 was found.",
+  "No rupee order book figure was found; only the 'quarter and a half' visibility for communication cables.",
+  "No news dated December 2026 was found, and no source explains the recent price weakness beyond profit-booking.",
+  "No 2026 Supreme Court order or NCLT final hearing date in the promoter dispute was found; the latest item is the July 2026 NCLAT ruling.",
+  "The total capex figure for the fibre and preform expansion was not confirmed for this quarter; a ₹580 crore figure appeared only as an older, unopened headline.",
+  "No broker target prices or consensus estimates were verified.",
+  "Dividend for the period and insider or bulk-deal activity were not found."
+ ],
+ "latest_results": {
+  "period": "Q2 FY27 (quarter ended 30 September 2026), announced 7 November 2026",
+  "headline": "Consolidated revenue from operations ₹2,269.33 crore and net profit ₹272.92 crore; basic EPS ₹17.85 against ₹10.63 a year earlier.",
+  "revenue_growth_yoy": "About +65% (₹2,269.33 crore vs ₹1,375.79 crore)",
+  "profit_growth_yoy": "About +67.8% consolidated (₹272.92 crore vs ₹162.64 crore); consolidated profit before tax up 73% to ₹356.65 crore",
+  "margin_comment": "EBITDA margin excluding other income was about 13.6-13.7%, up roughly 320 bps YoY (margin figures are from the Kotak Neo and GuruFocus pages, not this article). Electrical cables EBIT margin was steady at about 11%; communication cables EBIT margin was about 30%, which management says is not sustainable.",
+  "source_url": "https://www.freepressjournal.in/business/finolex-cables-powers-ahead-with-blockbuster-q2-fy27-earnings-net-profit-skyrockets-68-to-27292-crore-as-revenue-surges-65-on-strong-cable-sales"
+ },
+ "concall": {
+  "quarter": "Q2 FY27",
+  "date": "2026-11-13",
+  "highlights": [
+   "Electrical cables revenue was ₹1,960 crore, up 65% YoY, with EBIT of ₹217 crore and a steady margin of about 11%.",
+   "Communication cables revenue was ₹230 crore, up 116% YoY and 30% QoQ, with EBIT of about ₹69 crore.",
+   "Volume growth: building wires low single digits; agri and solar more than doubled; auto about 70%; industrial about 25%; fibre and fibre cable about 25%.",
+   "H1 FY27 operating cash flow was negative ₹106 crore on a ₹460 crore inventory build; the CFO expects this to normalise in H2.",
+   "Cash and liquid investments are about ₹2,000 crore with no net debt.",
+   "Optical fibre capacity is reaching 8 million km a year, preform capacity is 4 million km equivalent, and cabling rises to 12-15 million km in 7-8 months.",
+   "Solar cable capacity doubles from 5,000 to 10,000 km a month, with installation due by April.",
+   "No acquisitions are planned in wires and cables; management is open to opportunities outside that category, which is one reason for holding cash."
+  ],
+  "guidance": "No numeric revenue or profit guidance was found. Management expects communication segment margins to fall from about 30% to the mid-teens over time, sees company-level sustainable margin at about 11-11.5%, and expects cash flow and inventory to normalise in H2 FY27. It estimated about ₹960 crore of annual fibre revenue from the 8 million km capacity at current prices, with cables adding 15-20%.",
+  "order_book": "No rupee order book was disclosed. Communication cables are booked for about another quarter and a half.",
+  "risks_mentioned": "Fibre prices and communication margins normalising; competition including UltraTech; margin loss on inventory if commodity prices fall 10-15%; preform plant at about 50% utilisation during stabilisation; input cost volatility from the Middle East (gases, helium, per a second transcript summary).",
+  "source_url": "https://www.gurufocus.com/news/9200895/finolex-cables-ltd-bom500144-q2-2027-earnings-call-highlights-revenue-surges-65-yoy-as-communication-cables-nearly-double"
+ },
+ "news": [
+  {
+   "date": "2026-11-13",
+   "type": "Concall",
+   "headline": "Q2 FY27 earnings call: revenue up 65% YoY, communication cables nearly double, management flags margin normalisation",
+   "impact": "Neutral: strong growth and capacity additions, offset by management's own warning that communication margins will fall and by negative H1 operating cash flow.",
+   "source_name": "GuruFocus",
+   "source_url": "https://www.gurufocus.com/news/9200895/finolex-cables-ltd-bom500144-q2-2027-earnings-call-highlights-revenue-surges-65-yoy-as-communication-cables-nearly-double"
+  },
+  {
+   "date": "2026-11-09",
+   "type": "Price action",
+   "headline": "Finolex Cables shares fall over 5% after a near-20% Muhurat trading jump; strong Q2 results fail to sustain the rally",
+   "impact": "Negative: selling into good results suggests the market doubts the current margins will last; the article gives no specific cause.",
+   "source_name": "Kotak Neo",
+   "source_url": "https://www.kotakneo.com/news/stocks/finolex-cables-share-price-falls-after-muhurat-trading-rally-q2-results/"
+  },
+  {
+   "date": "2026-11-07",
+   "type": "Results",
+   "headline": "Q2 FY27 consolidated net profit up 68% to ₹272.92 crore as revenue rises 65%",
+   "impact": "Positive: growth in both revenue and profit, with higher operating margin.",
+   "source_name": "Free Press Journal",
+   "source_url": "https://www.freepressjournal.in/business/finolex-cables-powers-ahead-with-blockbuster-q2-fy27-earnings-net-profit-skyrockets-68-to-27292-crore-as-revenue-surges-65-on-strong-cable-sales"
+  },
+  {
+   "date": "2026-11-07",
+   "type": "Results analysis and shareholding",
+   "headline": "Stellar quarter marred by sharp price correction; promoter holding 35.86% with zero pledging, mutual funds raise stake to 12.44%",
+   "impact": "Neutral: valuation below the sector and no pledging are positives, while below-peer return on equity and doubts on margin sustainability are negatives.",
+   "source_name": "MarketsMojo",
+   "source_url": "https://www.marketsmojo.com/news/result-analysis/finolex-cables-q2-fy27-stellar-quarter-marred-by-sharp-price-correction-4256034"
+  },
+  {
+   "date": "2026-09-04",
+   "type": "Competition",
+   "headline": "Cable stocks fall as UltraTech launches Ultravolt wires and cables business with ₹1,800 crore committed",
+   "impact": "Negative: a well-funded entrant with a large distribution network is targeting wires and low-tension cables, Finolex's core segment; the article says Finolex traded lower but gives no percentage.",
+   "source_name": "Kotak Neo",
+   "source_url": "https://www.kotakneo.com/news/stocks/cable-stocks-fall-ultratech-ultravolt-launch/"
+  },
+  {
+   "date": "2026-07-22",
+   "type": "Promoter litigation",
+   "headline": "NCLAT dismisses appeals by Prakash Chhabria and Orbit Electricals; Deepak Chhabria's amended 2016 petition goes to final NCLT hearing",
+   "impact": "Negative: the family dispute over shareholding and control stays open, with the limitation question and the challenge to the 2019 and 2021 Articles amendments still to be decided.",
+   "source_name": "LiveLaw Biz",
+   "source_url": "https://www.livelawbiz.com/company-law/nclat-dismisses-appeals-arising-out-of-finolex-share-transfer-dispute-allows-amendment-of-petition-filed-in-2016-542362"
+  }
+ ]
+}

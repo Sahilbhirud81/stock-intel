@@ -1,0 +1,128 @@
+{
+ "symbol": "RAJRATAN",
+ "company_name": "Rajratan Global Wire Limited",
+ "stock_id": "INE451D01029",
+ "reviewed_on": "2026-12-06",
+ "price_date": "2026-12-04",
+ "close_at_review": 399.35,
+ "status": "ok",
+ "action": "HOLD",
+ "confidence": "Medium",
+ "summary": "Rajratan's business is still growing: in Q2 FY27 volumes rose 17%, revenue 26% and profit 17% year on year, and promoters hold 65.2% with no pledge reported. But margins have compressed, profit reportedly missed estimates, the stock fell about 10.5% on the results, and it remains in a technical downtrend. Hold the existing 3.3% position, but do not add until margins or EBITDA per tonne visibly improve.",
+ "thesis": "Rajratan is a specialised tyre bead wire maker with plants in India (Pithampur, Chennai) and Thailand. It is gaining share through volume growth and new export approvals, and management guides to 15-20% volume growth a year. The case for owning it is that the new Chennai and Thailand capacity fills up and fixed costs get absorbed. The case against is that it is buying growth with a volume-led strategy at lower margins, in a commodity-like product with Chinese and large domestic competitors, while spending on three projects at once. The business is growing, not deteriorating, but earnings quality depends on margins stabilising. The price fall alone is not a reason to exit, and the weak trend plus margin pressure is a reason not to average down yet.",
+ "reasons_for": [
+  "Q2 FY27 consolidated revenue was Rs 370.83 crore (+26% YoY), PAT Rs 24.14 crore (+17.5% YoY) and sales volume 38,605 MT against 32,887 MT a year earlier.",
+  "H1 FY27 volumes were up 17%, revenue up 27% and profit up 38% year on year, per the investor presentation summary.",
+  "On the call, management guided to 15-20% consolidated volume growth and an FY27 volume of about 160,000 t against 133,000 t in FY26, per the written transcript.",
+  "The Chennai plant has turned profitable, and its expansion to 60,000 TPA was described as on track for Q3 FY27.",
+  "India export volumes grew roughly 38-40% YoY, and the combined India and Thailand export target is above 30,000 t this year.",
+  "Debt-to-equity is 0.6x, and operating cash flow turned positive in H1 FY27 (Rs 8.6 crore consolidated) from negative a year earlier.",
+  "Promoter holding is reported stable at 65.2% with 0% pledged (aggregator data, seen in a search summary only)."
+ ],
+ "reasons_against": [
+  "EBITDA margin fell to about 12.3% from 13.5% a year earlier; EBITDA grew 14% against 26% revenue growth.",
+  "An analyst on the call said EBITDA per tonne fell about 3% YoY, and management expects little EBITDA improvement in India over the next two quarters.",
+  "The company's own presentation notes continued near-term margin pressure from its volume-led market share strategy.",
+  "Input costs (gas, power, freight, packing) are rising, and management cited Middle East shipping disruption, European import quotas and higher US duties as headwinds.",
+  "Capex is heavy and simultaneous: a Thailand 50,000 TPA addition (about Rs 125 crore), the Chennai ramp-up, and a steel cord project with Rs 70-80 crore still in work-in-progress and approvals pending.",
+  "Competition comes from Tata Steel, Bansal Wire and Chinese suppliers; Thailand is open to Chinese competition.",
+  "PAT reportedly missed analyst estimates (Rs 25.4 crore, per a search summary) and the stock fell about 10.5% on the results.",
+  "Technicals are weak: the price is below both the 50- and 200-day averages, with a recent death cross and heavier volume on falling days."
+ ],
+ "what_would_change_this_view": [
+  "More positive: EBITDA per tonne and margin rising for two quarters in a row as Chennai and Thailand utilisation improves, with volume growth holding at 15% or more.",
+  "More positive: steel cord approvals and first commercial revenue, or Thailand premium customers reaching the targeted 40% or so of sales.",
+  "More negative (towards REDUCE): margin falling further below about 12% despite management calling current levels 'rock bottom'.",
+  "More negative: volume growth slipping well below the 15-20% guidance, or the FY27 target of about 160,000 t being cut.",
+  "More negative: debt-to-equity rising materially above 0.6x, or operating cash flow turning negative again.",
+  "More negative: any promoter selling or pledging, or adverse trade action in the US or Europe hitting exports."
+ ],
+ "sector_view": "Bead wire demand follows tyre production, and Rajratan is growing well ahead of that through share gains and exports, so volumes are not the worry. The pressure is on pricing and costs: Chinese and larger domestic competitors, higher energy and freight costs, and trade frictions (European import quotas, higher US duties, Middle East shipping disruption) cited in the company's own presentation. I did not find an independent source on tyre-industry demand or steel wire rod prices, so this view rests on company commentary.",
+ "data_gaps": [
+  "I did not open the original BSE/NSE results filing, investor presentation or the company's official transcript; figures come from financial media and third-party transcript pages.",
+  "The Investing.com transcript is partly garbled and I read only the first 100,000 of about 120,000 characters; its auto-generated header (revenue 2.22 billion, EPS 3.3) conflicts with the reported Rs 370.83 crore and EPS Rs 4.75, so I ignored the header.",
+  "EBITDA margin is quoted differently across sources (12.3%, 12.35%, and 12.7-13% on the call), as is the FY27 volume target (about 160,000 t on the call vs about 155,000 t earlier).",
+  "Promoter holding and pledge status, the MarketsMOJO downgrade and the Q1 FY27 figures were seen only in search summaries; the exchange shareholding filing was not checked.",
+  "No valuation data (P/E, EV/EBITDA) or analyst target prices were verified, so this view does not judge whether the stock is cheap or expensive.",
+  "The estimate miss (Rs 25.4 crore consensus) comes from a search summary and could not be traced to a page I read.",
+  "No company announcements were found for November or December 2026.",
+  "No sourced information was found on anti-dumping duties or other regulatory action specific to bead wire.",
+  "Absolute EBITDA per tonne, net debt in rupees and the Q1 FY27 volume were not found."
+ ],
+ "latest_results": {
+  "period": "Q2 FY27 (quarter ended 30 September 2026), consolidated; board approval 21 October 2026",
+  "headline": "Revenue Rs 370.83 crore and PAT Rs 24.14 crore; volume-led growth with a lower EBITDA margin",
+  "revenue_growth_yoy": "+26.1% (Rs 370.83 crore vs Rs 294.17 crore); +16.5% QoQ",
+  "profit_growth_yoy": "+17.5% (PAT Rs 24.14 crore vs Rs 20.55 crore); +5.1% QoQ; EPS Rs 4.75 vs Rs 4.05",
+  "margin_comment": "EBITDA was about Rs 45.6-45.8 crore (+14% YoY); margin was about 12.3% against 13.5% a year earlier. Revenue grew much faster than EBITDA because of higher costs and a volume-led pricing strategy.",
+  "source_url": "https://tradebrains.in/indian-markets/rajratan-global-wire-q2-fy27-revenue-reaches-37083-cr-while-ebitda-margin-contracts-to-123-yoy-12716454"
+ },
+ "concall": {
+  "quarter": "Q2 FY27",
+  "date": "2026-10-22 (date taken from the MarketScreener transcript title in search results; the Investing.com page I read was published 22 October 2026 but does not state the call date)",
+  "highlights": [
+   "EBITDA was Rs 45.79 crore against Rs 41.71 crore in Q1 FY27; consolidated EBITDA margin was put at about 12.7-13% on the call.",
+   "H1 FY27 volume growth: consolidated +17%, India +14%, Thailand +22% YoY.",
+   "Management said EBITDA per tonne was maintained despite higher gas, power, freight and packing costs; an analyst put it at about 3% lower YoY.",
+   "Chennai expansion to 60,000 t is on track for completion in Q3 FY27, with Chennai output of 37,000-38,000 t expected this year; nothing beyond 60,000 t is approved.",
+   "Thailand will add 50,000 t over 3-4 quarters, with operations expected in H2 FY28; capex is about Rs 125 crore in total, funded by internal accruals and low-cost bank loans.",
+   "Steel cord (about 10,000 t at Pithampur) is in trials, with full-scale production expected next fiscal year; about Rs 70-80 crore is still in capital work-in-progress and its revenue is not in projections.",
+   "Export target for India and Thailand combined is above 30,000 t this year (India about 14,000-15,000 t); Thailand premium customers are 30-32% of sales, targeted at about 40%.",
+   "Debt-to-equity is 0.6x; operating cash flow was positive in H1 on both a standalone and consolidated basis."
+  ],
+  "guidance": "Consolidated volume growth of 15-20% YoY over the next 10-15 quarters, and FY27 volume of about 160,000 t against 133,000 t in FY26. No margin guidance was given: management called current margins 'rock bottom' and expects little EBITDA improvement in India in the remaining two quarters, with improvement coming from Thailand. These figures come from a third-party written transcript that is partly garbled, so verify them against the company's official transcript.",
+  "order_book": "Not applicable in the usual sense: bead wire is sold on ongoing supply approvals with tyre makers, and no order book figure was disclosed.",
+  "risks_mentioned": "Margin pressure, input cost inflation (gas, power, freight, diesel, packing), freight volatility on delivered-duty-paid export sales, and higher working capital for exports. Also execution risk across three projects, pending steel cord certifications (ISO, BIS), and competition from Tata Steel, Bansal Wire and Chinese suppliers.",
+  "source_url": "https://www.investing.com/news/transcripts/earnings-call-transcript-rajratan-global-wire-falls-105-after-q2-2026-results-93CH-4965743"
+ },
+ "news": [
+  {
+   "date": "2026-10-22",
+   "type": "Results / price reaction",
+   "headline": "Stock fell about 10.5% to around Rs 384 after the Q2 FY27 results and call",
+   "impact": "Negative: the market focused on margin compression and muted near-term India EBITDA despite strong volume growth.",
+   "source_name": "Investing.com",
+   "source_url": "https://www.investing.com/news/transcripts/earnings-call-transcript-rajratan-global-wire-falls-105-after-q2-2026-results-93CH-4965743"
+  },
+  {
+   "date": "2026-10-22",
+   "type": "Capacity expansion",
+   "headline": "Investor presentation: Chennai to reach 60,000 TPA by Q3 FY27; Thailand to add 50,000 TPA (60,000 to 1,10,000 TPA) on new land in Ratchaburi",
+   "impact": "Positive for medium-term volume growth; Neutral to Negative near term because capex and ramp-up costs weigh on margins and cash flow.",
+   "source_name": "Kalkine",
+   "source_url": "https://www.kalkine.co.in/article/announcements/rajratan-global-wire-nserajratan-how-did-it-perform-in-q2-fy27-and-what-lies-ahead"
+  },
+  {
+   "date": "2026-10-22",
+   "type": "Results",
+   "headline": "Q2 FY27: revenue Rs 370.83 crore (+26% YoY), PAT Rs 24.14 crore (+17.5% YoY), EBITDA margin 12.3% vs 13.5%",
+   "impact": "Neutral: healthy top-line and profit growth, offset by a weaker margin.",
+   "source_name": "Trade Brains",
+   "source_url": "https://tradebrains.in/indian-markets/rajratan-global-wire-q2-fy27-revenue-reaches-37083-cr-while-ebitda-margin-contracts-to-123-yoy-12716454"
+  },
+  {
+   "date": "2026-11-18",
+   "type": "Rating change (third-party, algorithmic)",
+   "headline": "MarketsMOJO cut its grade from Hold to Sell, citing technical weakness (seen in a search summary only; page not opened)",
+   "impact": "Negative but minor: it reflects price momentum, not new business information.",
+   "source_name": "MarketsMojo",
+   "source_url": "https://www.marketsmojo.com/news/stock-recommendation/rajratan-global-wire-ltd-is-rated-sell-4278863"
+  },
+  {
+   "date": "2026-09-30",
+   "type": "Promoter holding / pledging",
+   "headline": "Promoter stake unchanged at 65.2% for the September 2026 quarter, with 0% pledged (seen in a search summary only; page not opened)",
+   "impact": "Positive: a stable, unpledged promoter holding and no reported stake sale.",
+   "source_name": "Equitymaster",
+   "source_url": "https://www.equitymaster.com/stock-research/shareholding-pattern/RJGU/RAJRATAN-GLOBAL-WIRE-Shareholding-Pattern"
+  },
+  {
+   "date": "2026-07-24",
+   "type": "Results",
+   "headline": "Q1 FY27: consolidated PAT Rs 22.96 crore (about +70% YoY) on revenue of Rs 318.35 crore (about +29% YoY); date approximate and figures seen in a search summary only",
+   "impact": "Positive: strong growth off a weak base, though margin softness was already flagged.",
+   "source_name": "ScanX",
+   "source_url": "https://scanx.trade/stock-market-news/companies/rajratan-global-wire-q1-results-net-profit-surges-70-yoy-to-22-96-crore/46686241"
+  }
+ ]
+}

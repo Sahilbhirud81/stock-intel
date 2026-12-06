@@ -1,0 +1,122 @@
+{
+ "symbol": "SJS",
+ "company_name": "S.J.S. Enterprises Limited",
+ "stock_id": "INE284S01014",
+ "reviewed_on": "2026-12-06",
+ "price_date": "2026-12-04",
+ "close_at_review": 2078.7,
+ "status": "ok",
+ "action": "HOLD",
+ "confidence": "Medium",
+ "summary": "SJS reported a strong Q2 FY27: revenue up 16.9%, PAT up 34.8% and a 31% EBITDA margin, with net cash of about Rs 332 crore. Management raised its margin guidance but cut FY27 revenue-growth guidance, and the stock has fallen about 13.5% in three months to sit near its 50- and 200-day averages. The business is not deteriorating, so holding the existing 4.4% position is reasonable, but slower growth, a mixed price trend and low promoter ownership do not make a case for adding now.",
+ "thesis": "SJS is a high-margin, net-cash supplier of decorative aesthetics that says it is growing faster than the two-wheeler and passenger-vehicle industry. It has three further growth levers: doubled chrome-plating capacity, rising exports, and an automotive display business due in FY28. The reasons to own it are profitability (EBITDA margin around 30%), expansion funded from internal cash, and rising institutional ownership. The reasons for caution are that management has just lowered its growth ambition for FY27, its consumer-appliance customers are weak, the display business is unproven and more than a year away, and promoters own only about 20%. This supports holding a quality business, but not chasing it.",
+ "reasons_for": [
+  "Q2 FY27 revenue rose 16.9% YoY to Rs 282.73 crore and PAT rose 34.8% to Rs 58.33 crore; H1 FY27 revenue rose 20.4% to Rs 543.73 crore.",
+  "EBITDA margin was 31.0% against 29.6% a year earlier, and FY27 margin guidance was raised to 29-30% from 27-28%.",
+  "Net cash was Rs 331.87 crore at September 2026 and H1 operating cash flow was Rs 107.05 crore; remaining capex is to be funded from internal accruals.",
+  "New capacity is arriving: the Pune chrome-plating plant started in August 2026 and doubled capacity, and the 20% Bengaluru expansion is due to start commercial production in Q3 FY27.",
+  "Management says chrome plating could grow from about Rs 240 crore to about Rs 500 crore in three to four years.",
+  "Q2 exports rose 23.1% to about 10% of revenue, with a target of 14-15% by FY28.",
+  "Institutional holding rose in the September 2026 quarter: FII/FPI from 14.67% to 16.12% and mutual funds from 27.90% to 28.95%.",
+  "The price is still above the 200 DMA, the 50 DMA is above the 200 DMA, and RSI is neutral at about 48, so there is no technical breakdown."
+ ],
+ "reasons_against": [
+  "FY27 revenue-growth guidance was cut to 1.2x-1.5x industry growth from 1.5x-2x; management cited high commodity prices, weak consumer sentiment, pricing pressure and lower consumer-OEM sales.",
+  "Capacity was near maximum, so SJS turned away a large consumer opportunity on margin grounds, and the replacement Middle East programme under-delivered because of regional conflict.",
+  "The company is exposed to motorcycles and has limited scooter exposure, which is a factor in the lower growth multiple.",
+  "Depreciation is expected to rise from Q3 FY27 as new plants are capitalised, which may slow profit growth relative to EBITDA.",
+  "The automotive display plant in Pune is not due until Q2 FY28 and has no disclosed customer programmes or revenue targets, so it carries execution risk.",
+  "Promoter holding is low at 19.99% (September 2026), with 4.50% of that holding (290,000 shares) pledged.",
+  "Valuation is not cheap: on my own rough arithmetic, a market cap of roughly Rs 6,700 crore is close to 29 times annualised Q2 PAT. This is a calculation, not a sourced figure.",
+  "Price momentum has weakened: down 13.5% in three months, about 20% below the 52-week high, and just under the 50 DMA with a technical score of 43."
+ ],
+ "what_would_change_this_view": [
+  "More positive: Q3/Q4 FY27 revenue growth re-accelerating as the Bengaluru and Pune chrome capacity ramps, with margins holding at 29-30%.",
+  "More positive: named customer wins or revenue visibility for the display business, or exports clearly tracking towards 14-15% of revenue.",
+  "More positive: a price fall that is not matched by weaker business numbers, which would make accumulating on dips reasonable.",
+  "More negative: a further cut to revenue guidance, or EBITDA margin slipping below the guided 29-30% range.",
+  "More negative: a delay in the WPI Ranjangaon consolidation (due May 2027) or the Pune display plant (due Q2 FY28).",
+  "More negative: a rise in the promoter pledge or a promoter stake sale.",
+  "More negative: a sustained close below the 200 DMA (about 2,058) together with weaker quarterly numbers; a price break alone is not enough."
+ ],
+ "sector_view": "The sources I read give only a company-level picture of auto components, and I did not find a sourced industry growth figure. SJS's own commentary points to passenger vehicles and exports driving growth, while motorcycles and consumer appliances are softer and high commodity prices are weighing on consumer sentiment. Premiumisation (more chrome, displays and decorative content per vehicle) is the structural tailwind the company is investing behind. Near-term sector demand is mixed rather than strong.",
+ "data_gaps": [
+  "The official Q2 FY27 results filing and the concall transcript PDF on BSE returned an access error, so results and concall details come from third-party written summaries, not the primary documents.",
+  "The EBITDA figure differs between sources (Rs 89.64 crore at 31.0% versus Rs 83 crore at 29.5%) and was not reconciled against the filing.",
+  "No segment-wise growth for two-wheelers, passenger vehicles and consumer was found for Q2 FY27.",
+  "No brokerage report or price target dated after the Q2 FY27 results was found; the latest consensus I saw was from June 2026 and is not used here.",
+  "No sourced current P/E or other valuation multiple was found; the valuation comment is my own rough arithmetic.",
+  "The promoter pledge filing (lender and purpose) could not be opened; the pledge figure is from Trendlyne only.",
+  "The location of the display facility is inconsistent across sources (Hosur in earlier reports, Pune in the November 2026 reports) and I could not confirm whether the plan changed.",
+  "No sourced industry-level data for the auto components sector was found.",
+  "No bulk or block deal data for the last six months was found; this is an absence of search results, not a confirmed absence of deals."
+ ],
+ "latest_results": {
+  "period": "Q2 FY27 (quarter ended 30 September 2026), consolidated",
+  "headline": "Record quarterly revenue of Rs 282.73 crore with a 31% EBITDA margin; PAT Rs 58.33 crore.",
+  "revenue_growth_yoy": "+16.9% (H1 FY27: +20.4% to Rs 543.73 crore)",
+  "profit_growth_yoy": "+34.8% PAT; EBITDA +23.1% to Rs 89.64 crore",
+  "margin_comment": "EBITDA margin was 31.0% against 29.6% in Q2 FY26, and 30.5% for H1 FY27. One aggregator article reports EBITDA of Rs 83 crore and a 29.5% operating margin, probably a different definition (e.g. excluding other income); I could not open the exchange filing to reconcile the two.",
+  "source_url": "https://www.multibagg.ai/market-pulse/articles/sjs-fy27-margin-guidance-pruning-concall-cmwah752m001k2imh6smlvoac"
+ },
+ "concall": {
+  "quarter": "Q2 FY27",
+  "date": "2026-11-05",
+  "highlights": [
+   "These points come from a written third-party summary of the call; the official transcript PDF on BSE could not be opened.",
+   "Management chose more profitable business over all available revenue because capacity was near maximum, and returned a large consumer opportunity that failed its margin requirement.",
+   "Q2 exports rose 23.1% to Rs 28.25 crore (10% of revenue) and H1 exports rose 45.8%; the target is 14-15% of revenue by FY28 through ASEAN, Europe and North America.",
+   "Chrome plating generated about Rs 240 crore last year and could reach about Rs 500 crore in three to four years; the pipeline includes chrome-plated parts for Toyota exports to the Middle East.",
+   "The Pune chrome-plating plant (SJS Decoplast) started in August 2026 and doubled capacity; the Bengaluru 20% expansion is due to start commercial production in Q3 FY27.",
+   "WPI is consolidating three Ranjangaon plants into one by May 2027; SJS bought the remaining 9.9% of WPI for Rs 19.92 crore, making it wholly owned.",
+   "The Pune automotive display plant (SJS Display) is scheduled for Q2 FY28, with display capex of about Rs 65 crore and asset turnover of about 3.5x.",
+   "The FY26-FY28 capex plan is Rs 270-285 crore, of which Rs 131.06 crore was spent by H1 FY27; net cash was Rs 331.87 crore at September 2026."
+  ],
+  "guidance": "FY27 revenue growth was cut to 1.2x-1.5x passenger-vehicle and motorcycle industry growth, from 1.5x-2x. FY27 EBITDA margin guidance was raised to 29-30% from 27-28%.",
+  "order_book": "No order book figure was disclosed in the sources I read. SJS supplies on OEM programmes rather than reporting a conventional order book.",
+  "risks_mentioned": "High commodity prices, weak consumer sentiment, pricing pressure, lower consumer-OEM sales, Middle East conflict affecting a consumer programme, motorcycle-heavy exposure, and higher depreciation from Q3 FY27.",
+  "source_url": "https://www.multibagg.ai/market-pulse/articles/sjs-fy27-margin-guidance-pruning-concall-cmwah752m001k2imh6smlvoac"
+ },
+ "news": [
+  {
+   "date": "2026-11-05",
+   "type": "Results / guidance",
+   "headline": "SJS Q2 revenue up 16.9%, PAT up 34.8%; EBITDA margin guidance raised to 29-30%",
+   "impact": "Positive: strong profit growth and higher margin guidance, though the article flags subdued global consumer-OEM demand.",
+   "source_name": "Whalesbook",
+   "source_url": "https://www.whalesbook.com/corporate-news/English/industrial-goodsservices/SJS-Enterprises-Q2-Revenue-Jumps-17percent-Raises-EBITDA-Margin-Guidance/6aeaf4eec6c6dccbb91226bc"
+  },
+  {
+   "date": "2026-11-10",
+   "type": "Concall / guidance",
+   "headline": "SJS raises FY27 margin guide after pruning low-margin work; revenue-growth guidance cut to 1.2x-1.5x industry",
+   "impact": "Neutral: better profitability, but slower FY27 growth than earlier guided, which probably explains part of the recent price weakness. The date is that of the transcript filing and the related article; the page's own date was not confirmed.",
+   "source_name": "Multibagg",
+   "source_url": "https://www.multibagg.ai/market-pulse/articles/sjs-fy27-margin-guidance-pruning-concall-cmwah752m001k2imh6smlvoac"
+  },
+  {
+   "date": "2026-11-05",
+   "type": "Capacity expansion",
+   "headline": "SJS sets Pune automotive display plant start for Q2 FY28",
+   "impact": "Neutral: a new growth leg with the BOE Varitronix technology partnership, but it is more than a year away and has no disclosed customers or revenue targets.",
+   "source_name": "Multibagg",
+   "source_url": "https://www.multibagg.ai/market-pulse/articles/sjs-pune-display-plant-q2fy28-announcement-cmw382jao001g2hmnk7111i83"
+  },
+  {
+   "date": "2026-10-08",
+   "type": "Capacity expansion",
+   "headline": "SJS announces Rs 45 crore, 20% capacity expansion at Bengaluru, funded from internal accruals",
+   "impact": "Positive: it relieves a capacity constraint (the plant ran at about 75% utilisation in FY26) without debt or dilution. The article also notes that Q1 FY27 profit of Rs 74.42 crore was helped by a one-time gain on selling the old Bengaluru facility.",
+   "source_name": "Trade Brains",
+   "source_url": "https://tradebrains.in/indian-markets/sjs-enterprises-in-focus-after-announcing-45-crore-capacity-expansion-at-bengaluru-facility-12636884"
+  },
+  {
+   "date": "2026-09-30",
+   "type": "Shareholding / pledge",
+   "headline": "September 2026 quarter: promoter holding 19.99% (20.15% in June) with 4.50% of it pledged; FII and mutual fund holdings up",
+   "impact": "Neutral: institutional buying is supportive, but promoter ownership is low and a small pledge remains. The promoter share count was unchanged, so the percentage dip looks like dilution rather than selling.",
+   "source_name": "Trendlyne",
+   "source_url": "https://trendlyne.com/equity/share-holding/710818/SJS/latest/sjs-enterprises-ltd/"
+  }
+ ]
+}

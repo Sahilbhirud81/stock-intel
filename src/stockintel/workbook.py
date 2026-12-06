@@ -139,9 +139,7 @@ ORDER = ["Dashboard", "Sector_Analysis", "Sector_Stock_Ranking", "NSE_BSE_Univer
          "Portfolio_Holdings", "Portfolio_Daily_Snapshot", "Portfolio_Action_Log", "Quarterly_Results_Review",
          "Concall_Analysis", "Market_Wide_Scan", "Market_Top_Rankings", "Portfolio_Peer_Comparison",
          "Market_Coverage_Log"]
-NOT_BUILT = {
-    "News_Announcements": "No announcements feed is connected, so this sheet is empty. Nothing is invented to fill it.",
-}
+NOT_BUILT: dict = {}            # sheets with no data source at all (none at present)
 SHEET_NOTES: dict = {}          # one-line note shown above a table; filled by build_frames
 BACKTEST_SHEET_ROWS = 5000
 
@@ -614,10 +612,14 @@ def build_frames() -> dict:
         "Peer_Company": "peer", "Technical_Score": "ts", "Comparison_Conclusion": "conclusion"})
 
     h = hold.copy()
-    h["thesis"] = ""
+    from . import ai as _ai
+    _rev = _ai.load_all()
+    h["thesis"] = h["supplied_symbol"].map(lambda s: (
+        f"AI view {_rev[s]['reviewed_on']}: {_rev[s]['action']} ({_rev[s]['confidence']} confidence). {_rev[s]['summary']}"
+        if s in _rev else ""))
     F["Portfolio_Holdings"] = fit(h, "Portfolio_Holdings", {
         "Stock_ID": "stock_id", "Company_Name": "company_name", "NSE_Symbol": "nse_symbol", "BSE_Code": "bse_code",
-        "ISIN": "isin", "Sector": "industry", "Quantity": "quantity", "Average_Cost": "average_cost",
+        "ISIN": "isin", "Sector": "sector", "Quantity": "quantity", "Average_Cost": "average_cost",
         "Initial_Invested_Value": "invested", "Latest_Price": "close", "Current_Market_Value": "market_value",
         "Unrealized_PL": "unrealized_pl", "Unrealized_Return_%": "unrealized_return_pct",
         "Portfolio_Weight_%": "weight_pct", "Fundamental_Score": "fundamental_score",
@@ -706,6 +708,45 @@ def build_frames() -> dict:
         F[name] = fit(None, name, {})
     F["Order_Book_Analysis"], F["Concall_Analysis"] = _document_frames(u, industry_of)
     F["Historical_Backtesting"] = _backtest_frame(u)
+
+    # AI reviews (web research with source links): news, concall summaries and the thesis text.
+    from . import ai
+    reviews = ai.load_all()
+    sector_of = hold.set_index("supplied_symbol")["sector"].to_dict()
+    news = ai.news_table(reviews)
+    if len(news):
+        news = news.sort_values("date", ascending=False, na_position="last").reset_index(drop=True)
+        news["id"] = [f"NEWS-{i:04d}" for i in range(1, len(news) + 1)]
+        news["sector"] = news["symbol"].map(sector_of)
+        news["verification"] = "Found by AI web search on " + news["found_on"].astype(str) + "; open the link to verify"
+    F["News_Announcements"] = fit(news, "News_Announcements", {
+        "News_ID": "id", "Stock_ID": "stock_id", "Company_Name": "company_name", "Sector": "sector",
+        "Publication_Date": "date", "Event_Date": "date", "Announcement_Type": "type", "Headline": "headline",
+        "Business_Impact": "impact", "Source_Name": "source_name", "Source_URL": "source_url",
+        "Verification_Status": "verification"})
+    SHEET_NOTES["News_Announcements"] = (
+        "Found by the AI review through web search (ai-review). Each row has its source link; items without a link "
+        "were dropped. Not an official feed, so it can miss things. Verify before relying on it." if len(news) else
+        "Empty: no AI review has been run yet. Run: python -m stockintel ai-review")
+    calls = pd.DataFrame([{
+        "stock_id": r.get("stock_id"), "company_name": r.get("company_name"), "quarter": r["concall"].get("quarter"),
+        "date": r["concall"].get("date"), "topic": "Call summary from written sources (AI web research)",
+        "statement": " | ".join(r["concall"].get("highlights") or []), "guidance": r["concall"].get("guidance"),
+        "orders": r["concall"].get("order_book"), "risks": r["concall"].get("risks_mentioned"),
+        "impact": f"AI view: {r['action']} ({r['confidence']} confidence)", "url": r["concall"].get("source_url")}
+        for r in reviews.values() if r.get("concall")])
+    if len(calls):
+        ai_calls = fit(calls, "Concall_Analysis", {
+            "Stock_ID": "stock_id", "Company_Name": "company_name", "Concall_Quarter": "quarter", "Call_Date": "date",
+            "Discussion_Topic": "topic", "Management_Statement": "statement", "Guidance": "guidance",
+            "Order_Book_Update": "orders", "Risk_Identified": "risks", "Investment_Impact": "impact",
+            "Transcript_URL": "url"})
+        F["Concall_Analysis"] = pd.concat([F["Concall_Analysis"], ai_calls], ignore_index=True) \
+            if len(F["Concall_Analysis"]) else ai_calls
+        SHEET_NOTES["Concall_Analysis"] = (
+            "Rows marked 'AI web research' summarise written reports of the call found on the web (link in "
+            "Transcript_URL); no recording was listened to and the full transcript may not have been read. Other "
+            "rows come from transcripts you supplied. Verify against the original.")
 
     refresh = {"Portfolio": "Each review", "Financial": "On import", "Sector": "Daily", "Configuration": "User edit"}
     F["Data_Dictionary"] = pd.DataFrame([

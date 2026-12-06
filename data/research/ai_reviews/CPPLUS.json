@@ -1,0 +1,121 @@
+{
+ "symbol": "CPPLUS",
+ "company_name": "Aditya Infotech Limited",
+ "stock_id": "INE819V01029",
+ "reviewed_on": "2026-12-06",
+ "price_date": "2026-12-04",
+ "close_at_review": 4194.0,
+ "status": "ok",
+ "action": "HOLD",
+ "confidence": "Medium",
+ "summary": "The business is doing very well: Q2 FY27 revenue rose about 90% and management raised full-year guidance, with the company now debt-free after a Rs 1,500 crore QIP. But the stock has almost tripled in a year and trades at roughly 83 times earnings, while management itself says margins and growth will cool in the second half. At a 2.2% weight, holding is sensible; adding at this price is not well supported, and nothing in the business justifies selling.",
+ "thesis": "Aditya Infotech (CP PLUS) is the dominant Indian video-surveillance brand, with about 42% market share against 30% at its IPO. Government certification rules (STQC, trusted supply chain) are keeping out border-country competitors, and the company has 10-15 times the scale of domestic peers, non-Chinese chip sourcing and a net-cash balance sheet. The case for owning it is this regulatory moat plus an underpenetrated market. The case against is price: a P/E of about 83 already assumes several years of high growth, and H1 was flattered by a certification-related supply backlog and by low-cost component inventory.",
+ "reasons_for": [
+  "Q2 FY27 revenue was Rs 1,746 crore, up 89.9% YoY; EBITDA was Rs 307 crore at a 17.6% margin; PAT before the exceptional item was about Rs 220 crore, up 214%.",
+  "FY27 revenue guidance was raised to Rs 6,500-6,800 crore from Rs 6,000-6,500 crore, and PAT margin guidance to 9-10% from 8.5-9.5%.",
+  "Market share was about 42% in the 12 months to September 2026, with a 43-45% target for FY27; management sees no meaningful traction from new entrants.",
+  "The Rs 1,500 crore QIP (September 2026, at Rs 3,467 a share) repaid all borrowings; cash was about Rs 1,434 crore at 30 September 2026.",
+  "Receivable days improved to 87 from 93 in Q1 and 105 a year earlier.",
+  "A capex plan of about Rs 650 crore aims to roughly double capacity by late FY29 to early FY30, alongside localisation of housings, cables and lenses.",
+  "No promoter pledge is shown (Trendlyne lists 0% for September 2026), and promoter holding is about 71.8%.",
+  "The price trend is healthy: the stock is above its 50 and 200 DMA, RSI is near 54 (not overbought), and it sits about 9% below the 52-week high."
+ ],
+ "reasons_against": [
+  "Valuation is demanding: Screener shows a P/E of about 83 and a market cap near Rs 51,450 crore after a roughly 176% one-year gain, which leaves little room for disappointment.",
+  "Management said Q2 should not be read as the run rate: H2 EBITDA margin is expected below 17.6%, and full-year guidance stays at 14-15%.",
+  "SoC, DDR and flash memory prices have risen sharply; price increases are being passed on only gradually to protect share, so margins will compress as low-cost inventory runs out.",
+  "H1 growth was helped by STQC-related supply backlogs from last year; management expects H2 growth to normalise.",
+  "Working capital is heavy: inventories rose to about Rs 1,908 crore from Rs 1,104 crore in March 2026, and H1 operating cash flow was negative (about Rs 67 crore used).",
+  "The Kadapa fire (9 September 2026) caused a Rs 34.4 crore exceptional loss; no insurance recovery had been recognised at 30 September 2026.",
+  "The QIP diluted existing holders, and promoter holding has fallen from 77.12% to 71.80% over a year.",
+  "The stock is about 34% above its 200 DMA, so a routine correction could be sharp even if the business stays on track."
+ ],
+ "what_would_change_this_view": [
+  "More positive (ACCUMULATE ON DIPS): a meaningful price correction toward the 200 DMA without business deterioration, or H2 EBITDA margins holding at or above 15% despite component costs.",
+  "More positive: operating cash flow turning positive as component inventory is consumed, and market share reaching the 43-45% target.",
+  "More negative (HOLD WITH CAUTION or REDUCE): EBITDA margin falling below the 14-15% guided band, or a cut to the Rs 6,500-6,800 crore revenue guidance.",
+  "More negative: any relaxation of STQC or trusted-supply-chain rules that lets border-country brands back in, or certified competitors gaining visible share.",
+  "More negative: inventory or receivables continuing to grow faster than sales, the fire insurance claim being rejected, or promoter selling or pledging appearing.",
+  "Position size: if the weight grows well beyond the current 2.2% through price appreciation alone, trimming would be reasonable at this valuation."
+ ],
+ "sector_view": "Indian video surveillance is being reshaped by regulation: STQC certification and trusted-supply-chain rules favour certified domestic manufacturers, and management says no company from land-border countries has received certification for a live model. Demand is described as structurally underpenetrated, and tight supply of SoCs, sensors and memory is hurting smaller rivals more than the scale player. The offsetting sector risks are rising memory and chip costs, more than 40 STQC-certified brands that could eventually compete on price, and dependence on policy staying strict. I found no independent sector report, so this view rests on company and brokerage commentary.",
+ "data_gaps": [
+  "The official transcript filed on BSE (13 November 2026) returned an access error; the concall details come from third-party written summaries (Gloom, Kalkine), and the Gloom page itself notes its automated summary should be checked against the call.",
+  "I did not open the company's results filing or press release; the results figures are from secondary sources that agree with each other.",
+  "Promoter holding (71.8%), pledge (0%) and valuation (P/E about 83, market cap about Rs 51,450 crore) come from search summaries of Screener, Trendlyne and Lemonn, not pages I opened. One source (Choice India) shows 74.71% promoter holding, which may be stale.",
+  "I could not establish how much of the fall in promoter holding from 77.12% to 71.80% is QIP dilution versus any promoter sale; no block deal or promoter sale was found.",
+  "Price-to-book figures conflicted across sources (14 times versus 30 times), so I have not relied on them.",
+  "No current brokerage target price was verified; a DSIJ target of Rs 5,390 and older consensus targets near Rs 3,100-3,300 appeared only in search summaries.",
+  "The scanx.trade article on the KGraph AI deal completion returned an access error.",
+  "Nothing was found on Dahua's current role or stake, and no regulatory or legal issues surfaced in the search.",
+  "No order book is disclosed, as is typical for a distribution-led product company."
+ ],
+ "latest_results": {
+  "period": "Q2 FY27 (quarter ended 30 September 2026), announced 5 November 2026",
+  "headline": "Revenue Rs 1,746 crore, up 89.9% YoY; EBITDA Rs 307 crore; reported PAT Rs 185.5 crore after a Rs 34.4 crore fire-related exceptional charge. H1 revenue Rs 3,148 crore, H1 reported PAT Rs 327.7 crore.",
+  "revenue_growth_yoy": "+89.9% (Q2); +89.7% (H1)",
+  "profit_growth_yoy": "Reported PAT about +165% (Rs 185.5 crore); PAT before exceptional item about +214% (about Rs 220 crore)",
+  "margin_comment": "EBITDA margin was 17.6% in Q2 and 16.3% in H1. Gross margin was 30.0% in Q2, flat YoY and below Q1's 30.8%. Management expects H2 margins to be lower as component costs rise.",
+  "source_url": "https://kalkinemedia.com/in/news/announcements/aditya-infotech-nsecpplus-q2-fy27-earnings-call-insights-revenue-growth-and-updated-guidance"
+ },
+ "concall": {
+  "quarter": "Q2 FY27",
+  "date": "2026-11-06",
+  "highlights": [
+   "Market share was about 42% in the 12 months to September 2026 versus 30% at IPO; the FY27 target is 43-45%.",
+   "Management said 'Q2 should not be read as the run rate' and expects H2 margins below Q2's level.",
+   "SoC and memory were bought early, which inflated inventory; price increases are being passed on gradually to protect share.",
+   "Capex of about Rs 650 crore covers Kadapa Phase 3 (22 acres added) and a Greater Noida facility; new capacity comes online in 18-24 months, against 2.5 million units a month at Kadapa today.",
+   "Localisation: the housing plant starts commercial production next quarter, the cable plant in Q4 FY27, and a lens plant is planned.",
+   "Receivable days were 87, against 93 in Q1 and 105 a year ago; at 90% growth, most operating cash is going into working capital.",
+   "The company is investing Rs 45.4 crore for a 30% stake in BLUE KGraph AI Solutions (video compression); management called it capability building, not a near-term revenue driver.",
+   "Exports and cloud/AI ('CP PLUS 2.0') are on an 18-24 month timeline, with no geographies or revenue targets given."
+  ],
+  "guidance": "FY27 revenue Rs 6,500-6,800 crore (raised from Rs 6,000-6,500 crore); EBITDA margin 14-15% (unchanged); PAT margin 9-10% (raised from 8.5-9.5%).",
+  "order_book": "Not applicable in the usual sense: this is a channel-led product business, and no order book was discussed on the call.",
+  "risks_mentioned": "Input-cost volatility in SoC and memory pressuring H2 margins; H2 growth normalising against a regular base; working-capital intensity from component stocking; unclear timing of the DVR/NVR recorder certification policy.",
+  "source_url": "https://gloom.sh/stocks/cpplus:nse/transcripts/q2-2027"
+ },
+ "news": [
+  {
+   "date": "2026-11-27",
+   "type": "Acquisition / investment",
+   "headline": "Aditya Infotech completes acquisition of a 30% stake in KGraph AI Solutions for Rs 45.39 crore",
+   "impact": "Neutral: small relative to the cash balance and adds video-compression/AI capability, but management expects no near-term revenue contribution. I read the deal terms in the Q2 call summary; the 27 November completion date comes from a search summary of a scanx.trade article I could not open.",
+   "source_name": "Gloom (Q2 FY27 call transcript summary)",
+   "source_url": "https://gloom.sh/stocks/cpplus:nse/transcripts/q2-2027"
+  },
+  {
+   "date": "2026-11-05",
+   "type": "Results / exceptional item",
+   "headline": "Rs 34.373 crore fire loss booked as an exceptional item at subsidiary AIL Dixon; no insurance recovery recognised at 30 September 2026",
+   "impact": "Negative but small: a one-time hit of roughly a sixth of Q2 PAT. Management says it is fully insured, but the claim was still under assessment. The same filing shows negative H1 operating cash flow and a sharp rise in inventory.",
+   "source_name": "Multibagg",
+   "source_url": "https://www.multibagg.ai/market-pulse/articles/aditya-infotech-fire-loss-insurance-announcement-cmw3nlldu00fp2kqqsfgjowth"
+  },
+  {
+   "date": "2026-10-14",
+   "type": "Brokerage view",
+   "headline": "Shares jump about 6% as Motilal Oswal reiterates its positive view, citing about 43.3% market share and revenue/EBITDA/PAT CAGRs of 37%/47%/50% over FY26-FY29",
+   "impact": "Positive: supports the share-gain and supply-chain advantage thesis. The article gave no target price or risk section, and the broker's forecasts are estimates, not outcomes.",
+   "source_name": "Business Today",
+   "source_url": "https://www.businesstoday.in/markets/stocks/story/aditya-infotech-shares-jump-6-as-motilal-oswal-sees-strong-growth-runway-561572-2026-10-14"
+  },
+  {
+   "date": "2026-09-25",
+   "type": "Fund raise (QIP)",
+   "headline": "Aditya Infotech raises Rs 1,500 crore via QIP, allotting 4,326,507 shares at Rs 3,467 each (4.97% below the floor price of Rs 3,648.43)",
+   "impact": "Positive on balance: the proceeds repaid all borrowings and fund capacity expansion and acquisitions; the cost is dilution of existing shareholders. Terms are from a search summary of several reports; the amount, timing and debt repayment were confirmed on the Kalkine page I opened.",
+   "source_name": "Kalkine Media",
+   "source_url": "https://kalkinemedia.com/in/news/announcements/aditya-infotech-nsecpplus-q2-fy27-earnings-call-insights-revenue-growth-and-updated-guidance"
+  },
+  {
+   "date": "2026-09-09",
+   "type": "Operational incident",
+   "headline": "Fire in the assembly area of subsidiary AIL Dixon Technologies' plant at Kopparthy, Kadapa; no casualties, and the company reported no disruption to operations",
+   "impact": "Negative but contained: there were no injuries and Q2 sales were still a record; the financial loss was later put at Rs 34.4 crore. Incident details are from a search summary of the indiaipo.in report, which I did not open; the loss figure was confirmed on the Multibagg page.",
+   "source_name": "Multibagg",
+   "source_url": "https://www.multibagg.ai/market-pulse/articles/aditya-infotech-fire-loss-insurance-announcement-cmw3nlldu00fp2kqqsfgjowth"
+  }
+ ]
+}

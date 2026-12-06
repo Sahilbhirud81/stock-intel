@@ -1,0 +1,136 @@
+{
+ "symbol": "ZENTEC",
+ "company_name": "Zen Technologies Limited",
+ "stock_id": "INE251B01027",
+ "reviewed_on": "2026-12-06",
+ "price_date": "2026-12-04",
+ "close_at_review": 1934.4,
+ "status": "ok",
+ "action": "HOLD",
+ "confidence": "Medium",
+ "summary": "Zen reported a record September quarter with revenue nearly doubling, and it is debt-free with no promoter pledging. However, the large anti-drone orders the market is waiting for have not arrived, management has stepped back from its earlier ₹4,000 crore two-year ambition, and cash conversion weakened sharply. At about 82 times trailing earnings and near the 52-week high after a 12% one-month rise, the position is worth keeping but not adding to at this price.",
+ "thesis": "Zen is a debt-free, R&D-led Indian defence company with a strong position in training simulators and a growing counter-drone business. It guides to mid-30s operating margins and held about ₹968 crore of cash at September 2026. The reason to own it is the multi-year domestic spend on counter-drone systems and simulators, which management says is 70-80% addressable for Zen. The reason for restraint is that results are lumpy and depend on one customer, the Ministry of Defence. The order book of ₹1,375.7 crore is only about one year of guided revenue, the timing of large counter-drone orders keeps slipping, and the valuation already assumes those orders arrive. At a 2% weight and a 22% gain, holding is reasonable. Adding makes more sense after order inflows are visible or on a meaningful correction, not on a volume spike near the high.",
+ "reasons_for": [
+  "Q2 FY27 consolidated revenue rose 98.8% year on year to ₹345.1 crore, and profit attributable to shareholders rose 50.7% to ₹89.5 crore.",
+  "Q2 order inflows of ₹481.8 crore exceeded the quarter's execution, lifting the order book to ₹1,375.7 crore from ₹1,239 crore in June.",
+  "Management said it is comfortable with FY27 revenue of ₹1,200-1,300 crore and expects healthy quarters ahead from orders in hand. H1 delivered ₹486.8 crore, so H2 must be much stronger.",
+  "The balance sheet is debt-free with about ₹968 crore in cash and bank balances, per concall summaries.",
+  "Promoter holding is steady at 48.51% with no pledged shares, and domestic institutional holding rose to 10.76% in September 2026 from 7.93% a year earlier.",
+  "Simulator orders of roughly ₹400 crore are in the pipeline, and counter-drone fast-track tenders are expected by management in the coming months.",
+  "The price trend is supportive: the stock is above its 50- and 200-day averages, with a 3.6x volume rise on 2 December."
+ ],
+ "reasons_against": [
+  "No large counter-drone orders have been placed yet. Management's earliest timing is Q4 FY27, with possible slippage into Q1 or Q2 FY28.",
+  "Management did not reaffirm the earlier ambition of about ₹4,000 crore over two years, declined to give FY28 revenue, and would not give a year-end order book target.",
+  "The working-capital cycle rose to 379 days from 255 days in Q1, and H1 operating cash flow was negative.",
+  "Margins are normalising: reported EBITDA margin fell to 41.1% from 45.2% a year ago, and management guides to mid-30s operational margin against about 48% in FY26. Q2 included a ₹9.3 crore extra warranty provision linked to anti-drone systems.",
+  "H1 attributable profit grew only 15.7% despite 46.7% revenue growth, as Q1 was weak and some execution slipped into Q2.",
+  "Valuation is demanding: one independent analysis puts trailing P/E at about 82x at ₹1,935, and about 48x on that author's own FY27 estimate.",
+  "Exports are weak: management gave no export order value and cited war-related delays, and one analysis puts exports at about 7% of the order book.",
+  "RSI is near 70 and the price is about 5% below the 52-week high after a rally with no identified new order behind it, so the near-term entry point is poor."
+ ],
+ "what_would_change_this_view": [
+  "More positive: counter-drone fast-track tenders are issued and Zen wins a meaningful share, or the order book moves clearly above ₹2,000 crore.",
+  "More positive: Q3 FY27 results show H2 revenue on track for ₹1,200-1,300 crore with receivables collected and operating cash flow turning positive.",
+  "More positive: a correction towards the 50- or 200-day average (about ₹1,660-1,680) without any deterioration in business news would make adding more reasonable.",
+  "More negative: counter-drone awards slip beyond Q2 FY28, or Zen loses major tenders to competitors.",
+  "More negative: FY27 revenue falls short of ₹1,200 crore, or operational margins drop below the guided mid-30s.",
+  "More negative: the working-capital cycle stays near or above 379 days for another two quarters, or promoters pledge or sell meaningful stakes."
+ ],
+ "sector_view": "From the sources read, demand for domestic defence equipment, and counter-drone systems in particular, remains strong in intent, and management sees 70-80% of that market as addressable. The constraint is government procurement timing rather than demand: fast-track tenders had not been issued as of the 2 November call, and capital-acquisition orders can take two to three years. Export markets are slow because of regional conflict and European local-content rules. Defence stocks are also sensitive to news and sentiment, so prices can run ahead of order flow. I did not find a dedicated sector report in this search, so this view rests on company commentary and one independent analysis.",
+ "data_gaps": [
+  "I could not open the original exchange filing or the company's investor presentation for Q2 FY27; results figures come from media reports of the filing.",
+  "I did not read the official concall transcript. The concall section relies on a summary of an auto-generated transcript and two secondary write-ups, which differ slightly on FY27 revenue guidance (₹1,200-1,300 crore versus 'above ₹1,300 crore').",
+  "EBITDA margin figures of 41.1% and 45.2% (reported) and 37.3% (prior-year operational) come from search summaries of articles I could not open.",
+  "I found no news item explaining the 3.6x volume rise on 2 December 2026, and no order announcement dated November or December 2026. Recent filings may not be indexed yet.",
+  "I could not confirm whether the Cogknit acquisition has completed; a search summary mentioned an expected completion by 13 December 2026 but the page I opened gave no timeline, and Cogknit's turnover was not disclosed there.",
+  "Valuation figures (trailing P/E about 82x, market cap about ₹17,470 crore) come from a single independent Substack analysis, and its forward multiples are the author's own estimates.",
+  "No broker research reports or target prices were found.",
+  "Shareholding data comes from an aggregator page, not the exchange filing.",
+  "I found no regulatory or legal issues in the last six months, but I did not search exchange announcements directly, so this is not confirmed."
+ ],
+ "latest_results": {
+  "period": "Q2 FY27 (quarter ended 30 September 2026), consolidated, announced 31 October 2026",
+  "headline": "Revenue nearly doubled to ₹345.1 crore; profit attributable to shareholders was ₹89.5 crore (total consolidated profit ₹101.9 crore, of which ₹12.3 crore belongs to minority holders). H1 FY27 revenue was ₹486.8 crore (+46.7%) and attributable profit ₹124 crore (+15.7%).",
+  "revenue_growth_yoy": "+98.8% (₹345.1 crore vs ₹173.6 crore)",
+  "profit_growth_yoy": "+50.7% attributable to shareholders (₹89.5 crore vs ₹59.4 crore); total consolidated profit ₹101.9 crore vs ₹61.9 crore, reported elsewhere as +64.6%",
+  "margin_comment": "Margins are not in the cited article. Search summaries of other reports give operational EBITDA margin of 38.2% vs 37.3% a year ago, and reported EBITDA margin of 41.1% vs 45.2%. Concall summaries confirm the 38.2% for Q2 and 35.1% for H1.",
+  "source_url": "https://www.freepressjournal.in/business/zen-technologies-q2-fy27-profit-jumps-51-to-895-crore-revenue-surges-99-to-345-crore"
+ },
+ "concall": {
+  "quarter": "Q2 FY27",
+  "date": "2026-11-02",
+  "highlights": [
+   "Based on written summaries of an auto-generated transcript, not the official transcript or the recording.",
+   "Q2 operational EBITDA margin was 38.2% and H1 was 35.1%. FY26's roughly 48% was attributed to a higher simulator mix.",
+   "No counter-drone orders have been placed yet. Fast-track tenders were expected 'in the coming weeks', with awards in Q4 FY27 at the earliest and possible slippage into Q1 or Q2 FY28.",
+   "Simulator orders of about ₹400 crore are expected but are 'taking time to materialize'.",
+   "The working-capital cycle rose to 379 days from 255 days in Q1 and H1 operating cash flow was negative. Management called collection risk low because customers are government and defence.",
+   "The company is debt-free with about ₹968 crore in cash and bank balances.",
+   "Exports: no order value given, war-related delays cited, and no advanced-stage Middle East opportunities.",
+   "The Hyper Strike product is in internal trials, with revenue expected from FY28 and a larger ramp in FY29."
+  ],
+  "guidance": "FY27 revenue of ₹1,200-1,300 crore, which management said it is comfortable with; one summary reports it as 'above ₹1,300 crore' and another as '₹1,200-1,300 crore, a little more'. Full-year operational EBITDA margin in the mid-30s. No FY28 revenue guidance. The earlier ambition of about ₹4,000 crore over two years was not reaffirmed.",
+  "order_book": "₹1,375.7 crore at 30 September 2026 (about ₹995 crore equipment and ₹380.7 crore annual maintenance). Q2 inflows were ₹481.8 crore. Management gave no year-end order book target.",
+  "risks_mentioned": "Government procurement delays for counter-drone tenders, export delays from regional conflict, higher receivables and a longer working-capital cycle, and higher warranty costs on anti-drone systems. Management acknowledged Q1 execution slipped into Q2 but said it does not foresee further deferments.",
+  "source_url": "https://gloom.sh/stocks/zentec:nse/transcripts/q2-2027"
+ },
+ "news": [
+  {
+   "date": "2026-12-03",
+   "type": "Independent analysis / price action",
+   "headline": "Analysis notes the stock rose about 30% from its October low to ₹1,935 on a price-and-volume breakout, with no specific new order named; trailing P/E about 82x",
+   "impact": "Neutral: the rally is not tied to an identified new contract, so it raises valuation risk as much as it confirms momentum.",
+   "source_name": "Equity Essence India (Substack)",
+   "source_url": "https://equityessenceindia.substack.com/p/zen-technologies-q2-fy27-decoded-defence"
+  },
+  {
+   "date": "2026-11-05",
+   "type": "Concall summary",
+   "headline": "Zen expects FY27 revenue above ₹1,300 crore; counter-drone fast-track awards may slip into FY28",
+   "impact": "Neutral: near-term revenue looks covered by orders in hand, but the main growth trigger is delayed and cash conversion has weakened.",
+   "source_name": "Multibagg.ai",
+   "source_url": "https://www.multibagg.ai/market-pulse/articles/zen-technologies-fy27-revenue-outlook-concall-cmw3lme5v00c1jk2rbvdiplnd"
+  },
+  {
+   "date": "2026-11-01",
+   "type": "Quarterly results",
+   "headline": "Q2 FY27 attributable profit up 50.7% to ₹89.5 crore; revenue up 98.8% to ₹345.1 crore",
+   "impact": "Positive: record quarterly revenue and order inflows above execution.",
+   "source_name": "Free Press Journal",
+   "source_url": "https://www.freepressjournal.in/business/zen-technologies-q2-fy27-profit-jumps-51-to-895-crore-revenue-surges-99-to-345-crore"
+  },
+  {
+   "date": "2026-10-19",
+   "type": "Acquisition",
+   "headline": "Board approves up to ₹135.15 crore for a 51.98% stake in Cogknit Semantics, a Bengaluru developer of a Battlefield Management System for the Army",
+   "impact": "Neutral: it widens the product range, but management expects a meaningful contribution only in about five years, and a majority-stake deal adds integration risk.",
+   "source_name": "Angel One",
+   "source_url": "https://www.angelone.in/news/stocks/zen-technologies-share-price-in-focus-to-acquire-majority-stake-in-cogknit-semantics"
+  },
+  {
+   "date": "2026-09-30",
+   "type": "Shareholding / pledging",
+   "headline": "September 2026 shareholding: promoters unchanged at 48.51% with no pledged shares; FIIs 6.60%, DIIs 10.76%",
+   "impact": "Positive: no pledging and a steady rise in institutional holding. Promoter stake is down from 55.07% in June 2024, though flat for the last five quarters.",
+   "source_name": "Arthneeti",
+   "source_url": "https://www.arthneeti.com/stocks/zen-technologies-ltd/shareholding"
+  },
+  {
+   "date": "2026-08-11",
+   "type": "Order win",
+   "headline": "Zen wins a ₹295 crore (including GST) simulator order, to be executed within one year",
+   "impact": "Positive: it adds to H2 FY27 and early FY28 revenue visibility. The article was undated, so the date is inferred from its reference to 11 August.",
+   "source_name": "Moneycontrol via TradingView",
+   "source_url": "https://www.tradingview.com/news/moneycontrol:8aad4536f094b:0-zen-technologies-shares-rise-2-5-after-rs-295-crore-defence-order/"
+  },
+  {
+   "date": "2026-07-21",
+   "type": "Order win",
+   "headline": "Zen wins a ₹177.5 crore (including GST) Ministry of Defence order to upgrade and integrate tank and crew gunnery simulators",
+   "impact": "Positive: a simulator order, the higher-margin part of the business, executable within one year.",
+   "source_name": "Upstox",
+   "source_url": "https://upstox.com/news/market-news/stocks/zen-technologies-shares-jump-over-4-after-177-crore-defence-order-update-what-investors-should-know/article-197301/"
+  }
+ ]
+}

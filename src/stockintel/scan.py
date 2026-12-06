@@ -11,7 +11,7 @@ from pathlib import Path
 
 import pandas as pd
 
-from . import patterns, prices, technicals, universe
+from . import patterns, prices, signals, technicals, universe
 
 ROOT = Path(__file__).resolve().parents[2]
 SCAN_DIR = ROOT / "data" / "scans"
@@ -75,6 +75,7 @@ def scan_instrument(one: pd.DataFrame) -> dict:
     snap = technicals.snapshot(adjusted)
     row.update(snap)
     row["trend"] = technicals.trend_label(snap)
+    row.update(signals.analyse(adjusted))
     row["adjustments_applied"] = int(adjusted["adj_event"].sum())
     row["unexplained_price_jumps"] = int(adjusted["adj_suspect"].sum())   # indicators may be distorted if > 0
     score, parts = technical_score(snap)

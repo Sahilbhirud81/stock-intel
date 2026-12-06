@@ -1,0 +1,156 @@
+{
+ "symbol": "VIMTALABS",
+ "company_name": "Vimta Labs Limited",
+ "stock_id": "INE579C01029",
+ "reviewed_on": "2026-12-06",
+ "price_date": "2026-12-04",
+ "close_at_review": 486.0,
+ "status": "ok",
+ "action": "HOLD WITH CAUTION",
+ "confidence": "Medium",
+ "summary": "Vimta's business is still profitable and net debt-free, with EBITDA margins around 35-36%, but growth has slowed to about 10% from about 20% last year and Q2 FY27 profit rose only 3.5%. Management blames temporary outside factors and expects a better second half, but that is not yet visible in reported numbers and the stock is in a downtrend. Keep the position at its current 3.3% weight, do not add, and let the next two quarters show whether growth picks up.",
+ "thesis": "The case for owning it is a diversified contract research and testing company (pharma, preclinical, clinical, food, electronics, and now biologics) with high margins, a net-cash balance sheet and several years of lab capacity already built. The case against is that this capacity is not yet producing faster growth: revenue growth has halved, profit is growing slower than revenue as depreciation and costs rise, and management expects biologics to trim margins by 100-200 bps in the medium term. The business is slowing, not deteriorating, so I would not exit on the price fall alone, but there is no evidence yet to justify averaging down.",
+ "reasons_for": [
+  "Q2 FY27 total income rose 9.9% YoY to Rs 114.9 crore and EBITDA rose 10.5% to Rs 40.8 crore, with the margin holding at 35.5%.",
+  "The company is net debt-free with about Rs 70 crore of cash, as reported in the call summary.",
+  "Biologics contract research services started earning revenue in Q2 FY27.",
+  "Management said on the call that requests for proposals are picking up, the second half is usually stronger than the first, and food testing samples have recovered to 60-70% of normal from 30-40% in April-July.",
+  "Preclinical services have grown at roughly 30% a year over four years, and the doubled EMI/EMC electronics testing capacity is 70-80% utilised, per the call summary.",
+  "Management says the lab space already built can support growth for five to seven years, so heavy new building is not needed.",
+  "The company told exchanges that promoters did not encumber any shares in FY26 (from a search summary of a ScanX report; I could not open the page).",
+  "Screener shows a P/E of about 26.7 with ROCE of 25.2%, which is not expensive for a 35%-margin business if growth returns."
+ ],
+ "reasons_against": [
+  "Revenue growth slowed to about 10% from about 20% in FY26; management cites a lull in pharma R&D and longer customer decision cycles.",
+  "Q2 profit after tax rose only 3.5% YoY to Rs 20.6 crore, and both EBITDA and profit were slightly below Q1 FY27 (derived from half-year figures in the Free Press Journal report).",
+  "Management did not restate the earlier target of about Rs 700 crore revenue for FY28 when asked, saying only that it is 'quite confident' in the medium term. By my arithmetic from Screener's quarterly sales, FY26 revenue was about Rs 408 crore, so that target would need growth far above the current rate.",
+  "Management expects EBITDA margin could fall 100-200 bps in the medium term as early-stage biologics work grows.",
+  "Clinical research lost major clients last year, bed capacity is capped at 180, and new contracts take 12-18 months to convert.",
+  "Food export-import testing fell sharply, to 2-3 samples per shipment from 20-25 earlier.",
+  "ROE and ROCE are declining, and the company took Rs 15 crore of new long-term debt despite holding cash.",
+  "Promoter holding is low and drifting down, from 36.67% in June 2025 to 35.64% in September 2026 per Screener, alongside regular ESOP share issuance."
+ ],
+ "what_would_change_this_view": [
+  "Upgrade to HOLD or ACCUMULATE ON DIPS if Q3 and Q4 FY27 revenue growth returns to the mid-teens or better with margins at 35% or above, confirming management's second-half claim.",
+  "Upgrade if clinical research contracts start converting to revenue and food testing volumes return to normal by Q4 as management expects.",
+  "Downgrade to REDUCE if growth stays in single digits for two more quarters, or EBITDA margin falls below about 33%.",
+  "Downgrade if management formally drops or sharply cuts its FY28 revenue aspiration.",
+  "Downgrade on any adverse regulatory inspection outcome, loss of another major client, or a promoter stake sale or pledge.",
+  "Reassess if the August 2026 cyber security incident turns out to have had a material operational or client impact."
+ ],
+ "sector_view": "I did not find a dedicated, sourced sector report in this search. The only sector evidence is management's own commentary on the Q2 FY27 call: a lull in pharma R&D spending, longer customer decision cycles, and weak food export-import testing volumes, partly offset by RFPs picking up and growth in preclinical and electronics testing. Treat the contract research and testing backdrop as soft in the near term, with recovery claimed but not yet demonstrated.",
+ "data_gaps": [
+  "I could not read the company's own Q2 FY27 results filing or press release (the PDF was not machine-readable); figures come from Free Press Journal, Whalesbook, Trendlyne and Screener, which agree with each other.",
+  "The full Q2 FY27 call transcript is paywalled on GuruFocus and I did not find the company's own transcript link; concall content is from GuruFocus's written highlights only.",
+  "Management's exact words on the FY28 revenue target of about Rs 700 crore were not available; the summary shows only that the figure was not restated.",
+  "The GuruFocus summary gives an H1 FY27 capex figure of Rs 112-115 crore described as 'below plan', which does not fit the Rs 80 crore FY27 plan; I have not used it.",
+  "Biologics investment is quoted inconsistently (Rs 20-25 crore on the call summary, Rs 50 crore planned in an earlier search result).",
+  "The cyber security incident filing could not be read; its exact date, nature and impact are unknown (one search result suggested 28 July 2026, unverified).",
+  "The CARE Ratings filing of 2 September 2026 could not be read; the rating and outlook are unknown.",
+  "Current promoter pledge status was not found; the only evidence is a search summary of a ScanX report on the FY26 no-encumbrance declaration, which I could not open (HTTP 403).",
+  "No insider trading, SAST or bulk/block deal disclosures were found for the last six months.",
+  "No news on regulatory inspections (USFDA or others) was found for the last six months.",
+  "Valuation differs by source: Screener shows a P/E of 26.7 while MarketsMojo cites 35.26; I could not reconcile them.",
+  "Q1 FY27 call content was not available in written form; only the call date (20 July 2026) was confirmed."
+ ],
+ "latest_results": {
+  "period": "Q2 FY27 (quarter ended 30 September 2026)",
+  "headline": "Total income Rs 114.9 crore, EBITDA Rs 40.8 crore, PAT from continuing operations Rs 20.6 crore; H1 FY27 total income Rs 227.8 crore (+11.8%) and PAT Rs 41.7 crore (+7.3%).",
+  "revenue_growth_yoy": "+9.9% (total income Rs 114.9 crore vs Rs 104.5 crore); revenue from operations Rs 111.98 crore, +9.95%",
+  "profit_growth_yoy": "+3.5% (PAT Rs 20.6 crore vs Rs 19.9 crore); EPS Rs 4.6 vs Rs 4.5",
+  "margin_comment": "EBITDA margin 35.5% in Q2 and 36.0% in H1; PAT margin 17.9%. Profit grew slower than EBITDA, and gross margin slipped slightly on added capacity and higher material consumption per the call summary.",
+  "source_url": "https://www.freepressjournal.in/business/vimta-labs-q2-fy27-total-income-jumps-to-1149-crore-half-year-revenue-hits-2278-crore-as-biologics-services-grow"
+ },
+ "concall": {
+  "quarter": "Q2 FY27",
+  "date": "2026-10-30",
+  "highlights": [
+   "This is from a written third-party summary of the call (GuruFocus); I could not open the full transcript.",
+   "The MD attributed the growth slowdown to outside factors (a pharma R&D lull and a sharp drop in food export samples), not to delivery capability.",
+   "Management said RFPs are picking up and the second half typically outperforms the first.",
+   "Biologics has begun earning revenue, will take a couple of years to become significant, and is expected to earn back its investment by year three, possibly year two. Typical deal sizes are about Rs 1-1.25 crore for process work and Rs 4-7 crore or more for full biosimilar development to lab scale.",
+   "Clinical research lost major clients last year; many new contracts are signed but take 12-18 months to convert.",
+   "Food testing samples are back to 60-70% of normal, with full recovery expected in Q3 or by Q4, and a shift toward domestic clients.",
+   "Electronics testing is growing but still a small share of revenue; EMI/EMC capacity was doubled.",
+   "The CFO said ROE and ROCE fell because of a larger capital base and new debt, and that borrowing Rs 15 crore was cheaper than using internal funds."
+  ],
+  "guidance": "No numerical forecast was given. Asked about the earlier target of about Rs 700 crore revenue in FY28 at 35-36% margins, management said it is 'quite confident' in the medium term without restating the figure. EBITDA margin is expected to hold near 35-36% in coming quarters, with a possible 100-200 bps dip in the medium term from the biologics mix. FY27 capex is planned at about Rs 80 crore.",
+  "order_book": "Not applicable in the usual sense: Vimta is a services business and does not report an order book. The only pipeline comments were that RFPs are picking up and that clinical research has signed contracts awaiting conversion.",
+  "risks_mentioned": "A prolonged pharma R&D lull (including peptide work awaiting regulatory approvals), weak export-import food sample flows, long clinical research conversion times, margin dilution from biologics, unproven returns on the biologics investment, and falling ROE/ROCE.",
+  "source_url": "https://www.gurufocus.com/news/9183162/vimta-labs-ltd-bom524394-q2-2027-earnings-call-highlights-biologics-revenue-kicks-in-as-margins-hold-at-355"
+ },
+ "news": [
+  {
+   "date": "2026-12-04",
+   "type": "Price action / rating",
+   "headline": "Stock fell 2.42% in the week to Rs 485.90 after a death cross on 2 December; MarketsMojo cut it from Hold to Sell on technical grounds",
+   "impact": "Negative: confirms weak price momentum, but the article is almost entirely technical and adds no new business information.",
+   "source_name": "MarketsMojo",
+   "source_url": "https://www.marketsmojo.com/news/stocks-in-action/vimta-labs-declines-242-amid-bearish-technical-signals-and-downgrade-4285385"
+  },
+  {
+   "date": "2026-11-24",
+   "type": "ESOP allotment",
+   "headline": "Allotment of 55,325 equity shares under ESOP 2021",
+   "impact": "Neutral: very small dilution, though ESOP allotments are recurring (16th, 17th and 18th allotments since July).",
+   "source_name": "Trendlyne (BSE announcements)",
+   "source_url": "https://trendlyne.com/latest-news/BSE-Announcements/1484/VIMTALABS/vimta-labs-ltd/"
+  },
+  {
+   "date": "2026-10-30",
+   "type": "Subsidiary / expansion",
+   "headline": "Incorporation of wholly owned US subsidiary Vimta Labs LLC (incorporated 24 September 2026; investment USD 8,500)",
+   "impact": "Neutral for now: signals intent to build a US presence, but the investment is tiny and no operating plan was given.",
+   "source_name": "Screener (exchange announcements)",
+   "source_url": "https://www.screener.in/company/VIMTALABS/"
+  },
+  {
+   "date": "2026-10-30",
+   "type": "Results",
+   "headline": "Q2 FY27 total income up 9.9% to Rs 114.9 crore; PAT up 3.5% to Rs 20.6 crore; biologics services begin contributing",
+   "impact": "Neutral to mildly Negative: margins held, but growth slowed and profit growth lagged revenue.",
+   "source_name": "Free Press Journal",
+   "source_url": "https://www.freepressjournal.in/business/vimta-labs-q2-fy27-total-income-jumps-to-1149-crore-half-year-revenue-hits-2278-crore-as-biologics-services-grow"
+  },
+  {
+   "date": "2026-10-26",
+   "type": "ESOP grant",
+   "headline": "Nomination and Remuneration Committee granted 14,000 stock options under VLESOP-2021",
+   "impact": "Neutral: immaterial in size.",
+   "source_name": "Whalesbook",
+   "source_url": "https://www.whalesbook.com/corporate-news/English/healthcarebiotech/Vimta-Labs-Q2-Profit-Rises-to-Rs-206-Crore-US-Subsidiary-Formed/6ae44935c6c6dccbb90c2f82"
+  },
+  {
+   "date": "2026-09-30",
+   "type": "Shareholding",
+   "headline": "Promoter holding at 35.64% in the September 2026 quarter, down from 35.66% in June 2026 and 36.67% in June 2025; FII holding up to 5.07%",
+   "impact": "Neutral to mildly Negative: a slow, steady decline in an already low promoter stake; no pledge information is shown on the page.",
+   "source_name": "Screener",
+   "source_url": "https://www.screener.in/company/VIMTALABS/"
+  },
+  {
+   "date": "2026-09-02",
+   "type": "Credit rating",
+   "headline": "Company filed a CARE Ratings intimation dated 2 September 2026",
+   "impact": "Neutral: I could not read the filing, so the rating and any change are unknown.",
+   "source_name": "Vimta Labs announcements page",
+   "source_url": "https://vimta.com/investors/announcements/"
+  },
+  {
+   "date": "2026-08-01",
+   "type": "Cyber security",
+   "headline": "Company filed an 'Intimation on Cyber Security Incident' (listed under August 2026; the exact day is not confirmed and 01 is a placeholder)",
+   "impact": "Neutral to Negative: the nature and impact are unknown because the filing could not be read; data integrity matters for a testing lab.",
+   "source_name": "Vimta Labs announcements page",
+   "source_url": "https://vimta.com/investors/announcements/"
+  },
+  {
+   "date": "2026-07-01",
+   "type": "Management",
+   "headline": "Dr. S. P. Vasireddi re-appointed as Executive Chairman with effect from 1 July 2026",
+   "impact": "Neutral: leadership continuity.",
+   "source_name": "Vimta Labs announcements page",
+   "source_url": "https://vimta.com/investors/announcements/"
+  }
+ ]
+}

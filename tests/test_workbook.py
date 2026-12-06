@@ -55,7 +55,8 @@ def test_no_fundamental_values_without_imported_statements(built):
     if not fundamentals.ANNUAL_FILE.exists():
         assert len(frames["Financial_Annual"]) == 0 and len(frames["Fundamental_Analysis"]) == 0
         assert frames["Portfolio_Holdings"]["Fundamental_Score"].isna().all()
-        assert (frames["Portfolio_Holdings"]["Recommended_Action"] == "WAIT").all()
+        from stockintel import decisions
+        assert frames["Portfolio_Holdings"]["Recommended_Action"].isin(decisions.ACTIONS).all()   # price-only view
 
 
 def test_dashboard_and_charts(built):

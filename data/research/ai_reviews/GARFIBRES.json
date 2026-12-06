@@ -1,0 +1,100 @@
+{
+ "symbol": "GARFIBRES",
+ "company_name": "Garware Technical Fibres Limited",
+ "stock_id": "INE276A01018",
+ "reviewed_on": "2026-12-06",
+ "price_date": "2026-12-04",
+ "close_at_review": 720.25,
+ "status": "ok",
+ "action": "HOLD",
+ "confidence": "Medium",
+ "summary": "The business is doing well: consolidated sales rose about 32-33% year on year in both quarters of FY27 so far, and September-quarter profit rose 83% on a weak base. The stock sits just above its 200-day average but below its 50-day average, and a 12x-volume selling day on 3 December has no company news I could find to explain it. At under 1% of the portfolio, holding is reasonable; I would not add until the selling is explained and the December-quarter numbers confirm the momentum.",
+ "thesis": "Garware Technical Fibres is a nearly debt-free (debt-to-equity 0.01 per MarketsMojo) maker of value-added ropes, aquaculture nets, sports nets and geosynthetics. Growth has returned in FY27, helped by salmon aquaculture, US sports netting recovering after last year's tariff disruption, geosynthetics and domestic sales. The case against is price and durability: the stock trades at about 5x book, five-year sales growth is only about 9% a year, and the September quarter was softer than June on both sales and profit. The 22% loss on this position is not a reason to exit, because the business trend is improving, not deteriorating.",
+ "reasons_for": [
+  "Q2 FY27 consolidated net sales rose 33.0% to Rs 462.6 crore and PAT rose 83.1% to Rs 58.6 crore; EBITDA margin widened to 17.3% from 13.9%.",
+  "H1 FY27 net sales rose 32.1% to Rs 945.0 crore and PAT rose 44.6% to Rs 123.0 crore, so growth is not a one-quarter event.",
+  "Management names several drivers at once: salmon aquaculture, USA sports, geosynthetics, value-added ropes and domestic sales. After Q1 it said US business had returned to normal following tariff disruption.",
+  "The balance sheet is strong: debt-to-equity of 0.01 and ROE of about 17.5%, per MarketsMojo.",
+  "The company completed a roughly Rs 110 crore tender buyback at Rs 680 per share in May-June 2026; search summaries of the exchange filings say promoters did not tender. Rs 680 is a loose reference point about 6% below the current price.",
+  "The price is still above the 200-day average, and the 50-day has been above the 200-day since July 2026."
+ ],
+ "reasons_against": [
+  "The September quarter was weaker than June: sales about Rs 462.6 crore against Rs 482.4 crore, and PAT Rs 58.6 crore against Rs 64.5 crore. The 83% profit growth is flattered by a weak Q2 FY26 base of Rs 32.0 crore.",
+  "Valuation is not cheap. MarketsMojo cites about 5x price-to-book and downgraded the stock from Hold to Sell on 2 December 2026, citing expensive valuation, flat recent financial trend and weakening technicals. On my own rough arithmetic, annualising the H1 EPS of Rs 12.56 puts the stock near 29x earnings.",
+  "The 12x-volume selling day on 3 December 2026 is unexplained. I found no block or bulk deal report and no company announcement, so a large holder may be exiting.",
+  "Management flagged continuing raw material inflation and elevated international freight costs, and said after Q1 that price increases reach customers with a lag.",
+  "Long-term growth is modest: about 9% a year in sales and 8% in operating profit over five years, per MarketsMojo.",
+  "Export dependence leaves the company exposed to tariffs, freight routes and currency. The price is below its 50-day average and down about 12% in three months, with RSI neutral at 45."
+ ],
+ "what_would_change_this_view": [
+  "More positive: Q3 FY27 (December quarter) sales and margin holding at or above Q2 levels, showing the sequential dip was seasonal.",
+  "More positive: the 3 December volume turning out to be a clean change of hands with no promoter selling, and the price holding above the 200-day average (about 710).",
+  "More negative: a sustained close below the 200-day average on heavy volume, especially if followed by a disclosure of promoter or large institutional selling.",
+  "More negative: EBITDA margin slipping back toward 14% because raw material and freight costs cannot be passed on, or a fresh US tariff or trade disruption hitting aquaculture or sports net exports.",
+  "More negative: year-on-year growth fading sharply once the weak FY26 base is passed."
+ ],
+ "sector_view": "Technical textiles serving aquaculture, sports, shipping and geosynthetics is a niche where this company has pricing power in value-added products, and FY27 demand looks healthy, including a US recovery after the 2025 tariff disruption. The main sector risks are polymer raw material prices, international freight costs tied to Middle East tensions, and trade policy. I did not find an independent sector report this session, so this view rests on the company's own commentary.",
+ "data_gaps": [
+  "No Q2 FY27 earnings call transcript or written call summary was found, so concall is null. Searches returned only the sister company Garware Hi-Tech Films' call, which is not relevant. Management comments above come from the results press release as reported by media.",
+  "The company's own BSE results filing returned an access error (403), so results figures come from media reports of the press release. Consolidated figures agreed across the sources read.",
+  "Standalone Q2 FY27 profit is reported inconsistently in search summaries (Rs 56.18 crore against about Rs 86.2 crore); not verified, so not used.",
+  "No explanation was found for the 12x-volume selling on 3 December 2026; I could not access exchange bulk or block deal data.",
+  "Current promoter holding, pledging and institutional holding were not verified on any page I opened. Promoter non-participation in the buyback and its completion come from search summaries of SEBI/NSE filings, not from pages I opened.",
+  "No formal numerical guidance (revenue, margin or capex) and no order book disclosure was found; the company does not appear to report an order book.",
+  "No news was found on capacity expansion, acquisitions or regulatory issues in the last six months.",
+  "A September 2026 AGM and Re 1 final dividend appeared in a search headline, but the page could not be opened (403), so it is not listed as news.",
+  "A Business Today TV interview with management on Q1 results (10 August 2026) exists but is a video and was not reviewed.",
+  "The P/E of about 29x is my own rough calculation from H1 EPS, not a sourced figure; no trailing P/E was found."
+ ],
+ "latest_results": {
+  "period": "Q2 FY27 (quarter ended 30 September 2026), consolidated; board approved 29 October 2026",
+  "headline": "Net sales Rs 462.6 crore (up 33.0%), EBITDA Rs 80.0 crore (up 65.3%), PBT Rs 76.1 crore (up 66.8%), PAT Rs 58.6 crore (up 83.1%), EPS Rs 6.00. H1 FY27: net sales Rs 945.0 crore (up 32.1%), PAT Rs 123.0 crore (up 44.6%).",
+  "revenue_growth_yoy": "+33.0% (Rs 462.6 crore vs Rs 347.9 crore)",
+  "profit_growth_yoy": "+83.1% (PAT Rs 58.6 crore vs Rs 32.0 crore)",
+  "margin_comment": "EBITDA margin 17.3% against 13.9% a year earlier. Management said raw material and international freight cost pressure continued and was being managed through price increases, procurement and efficiencies. Sales and PAT were lower than in the June quarter.",
+  "source_url": "https://www.multibagg.ai/market-pulse/articles/garware-fibres-q2-profit-growth-cmvuk6n3g000s2smtn6yjpuvn"
+ },
+ "concall": null,
+ "news": [
+  {
+   "date": "2026-12-03",
+   "type": "Rating change",
+   "headline": "MarketsMojo downgrades Garware Technical Fibres from Hold to Sell (effective 2 December), citing expensive valuation (P/B about 5), flat recent financial trend and technicals turning sideways",
+   "impact": "Negative: an algorithmic, third-party rating rather than company news, but it coincides with the heavy-volume selling and highlights the valuation risk.",
+   "source_name": "MarketsMojo",
+   "source_url": "https://www.marketsmojo.com/news/stock-recommendation/garware-technical-fibres-ltd-downgraded-to-sell-amid-mixed-financial-and-technical-signals-4282320"
+  },
+  {
+   "date": "2026-12-05",
+   "type": "Price action",
+   "headline": "Stock ends the week down 2.03% at Rs 719.95 while the Sensex gains 0.42%; no block deal or company event mentioned",
+   "impact": "Neutral to Negative: underperformance with no business trigger identified.",
+   "source_name": "MarketsMojo",
+   "source_url": "https://www.marketsmojo.com/news/stocks-in-action/garware-technical-fibres-ltd-falls-203-mixed-signals-and-downgrade-mark-the-week-4284737"
+  },
+  {
+   "date": "2026-10-29",
+   "type": "Quarterly results",
+   "headline": "Q2 FY27 consolidated PAT up 83.1% to Rs 58.6 crore on 33% sales growth; CMD Vayu Garware cites salmon aquaculture, USA sports, geosynthetics, value-added ropes and domestic growth",
+   "impact": "Positive: broad-based growth and margin recovery, though on a weak base and with cost inflation flagged.",
+   "source_name": "Free Press Journal",
+   "source_url": "https://www.freepressjournal.in/business/garware-technical-fibres-reports-q2fy27-consolidated-net-profit-of-586-crore-driven-by-strong-growth-in-key-businesses"
+  },
+  {
+   "date": "2026-08-05",
+   "type": "Quarterly results",
+   "headline": "Q1 FY27 consolidated net sales up 31.4% to Rs 482.4 crore and PAT up 21.5% to Rs 64.5 crore; US business back to normal after tariff disruption; management aims to maintain growth momentum",
+   "impact": "Positive: growth resumed, but cost pass-through came with a lag and Middle East-linked freight and raw material costs were flagged.",
+   "source_name": "Angel One",
+   "source_url": "https://www.angelone.in/news/stocks/garware-technical-fibres-q1-fy27-results-pat-rises-to-rs-64-5-crore-revenue-jumps"
+  },
+  {
+   "date": "2026-05-26",
+   "type": "Buyback",
+   "headline": "Tender-offer buyback of up to 16,17,500 shares (about 1.63% of equity) at Rs 680 per share, about Rs 110 crore; offer open 26 May to 2 June 2026",
+   "impact": "Positive: returns cash and slightly lifts EPS. It falls just outside the six-month window but is relevant as a price reference.",
+   "source_name": "Chittorgarh",
+   "source_url": "https://www.chittorgarh.com/buyback/garware-technical-fibres-buyback-2026/227/"
+  }
+ ]
+}

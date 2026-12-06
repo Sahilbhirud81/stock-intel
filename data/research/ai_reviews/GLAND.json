@@ -1,0 +1,139 @@
+{
+ "symbol": "GLAND",
+ "company_name": "Gland Pharma Limited",
+ "stock_id": "INE068V01023",
+ "reviewed_on": "2026-12-06",
+ "price_date": "2026-12-04",
+ "close_at_review": 3438.4,
+ "status": "ok",
+ "action": "HOLD",
+ "confidence": "Medium",
+ "summary": "The business is improving: Q2 FY27 revenue rose 23% and profit 58% year on year, led by the US and contract manufacturing (CDMO), and the company has net cash. The share price has roughly doubled in a year and now sits above the average broker target I found, at about 42 times trailing earnings as of 9 November, so much of the good news is already priced in. At about 14.5% of the portfolio this is already a large position; hold it without adding at current levels, and consider trimming only if you want less concentration in a single stock.",
+ "thesis": "Gland is a net-cash injectables maker whose growth has picked up again. CDMO is about 45% of revenue and, per management, earns margins 5-10 points above the company's own products. US revenue is growing 42% on new launches, and there is a pipeline of GLP-1 and microsphere CDMO projects. The reasons to own it are the operating recovery, the clean balance sheet and regulatory record, and the capacity expansion. The reasons for caution are that the valuation leaves little room for a miss, the French unit Cenexi still loses money, the promoter Fosun is reducing its stake, and a capex programme of up to about Rs 5,000 crore, plus possible acquisitions, carries execution risk.",
+ "reasons_for": [
+  "Q2 FY27 revenue was Rs 18,336 million, up 23% YoY; EBITDA was up 53% with margin at 26% against about 21% a year earlier; PAT was Rs 2,908 million, up 58%.",
+  "H1 FY27 revenue was up 21.4% and PAT up 52%, so the improvement is not confined to one quarter.",
+  "CDMO revenue grew 31% YoY and US revenue 42% YoY. Management said US growth comes from launches and CDMO programmes and is not expected to be lumpy.",
+  "Net cash is about Rs 32,216 million and H1 operating cash flow was Rs 6,027 million, which funds the capex without straining the balance sheet.",
+  "The Visakhapatnam oncology facility cleared its USFDA inspection with zero observations, and the EIR was received on 24 November 2026.",
+  "In Q2 the company filed 11 ANDAs, received 10 approvals and launched 4 products in the US. It also won approval for methylprednisolone acetate injectable suspension (a generic of Depo-Medrol), which management called a large product.",
+  "Price trend is strong: the stock is above its 50 and 200 DMA, volume is heavier on rising days, and RSI is about 62, which is not extreme.",
+  "Brokers listed on Trendlyne (Axis Direct, ICICI Direct, Motilal Oswal) all rate it Buy; the highest target found is Rs 3,667 (Axis Direct, 15 November 2026)."
+ ],
+ "reasons_against": [
+  "The stock was at about 41.7 times trailing earnings and 21.7 times EV/EBITDA on 9 November 2026 (DSIJ). The price of Rs 3,438 is above the Trendlyne consensus target of about Rs 3,271-3,392.",
+  "The stock is up about 99% in one year and 55% in six months, and trades about 40% above its 200 DMA, so a sharp correction is possible even if the business stays on track.",
+  "Q2 was softer than Q1: PAT fell about 8% (Rs 290.8 crore from Rs 317 crore), CDMO revenue fell 8% and gross margin slipped.",
+  "Cenexi made an EBITDA loss of EUR 6 million in Q2 on flat revenue of EUR 41 million. Management blames planned shutdowns and expects profit from Q3, but this is unproven and the losses pushed the tax rate to about 33%.",
+  "Promoter Fosun sold 6% on 4 September 2026 at about Rs 2,829 a share, taking its stake from 51.76% to 45.76%. Further sales could weigh on the stock.",
+  "The Dundigal facility received four USFDA observations in the inspection that ended in October 2026. They were described as procedural, but the outcome is still open.",
+  "Capex is large: about Rs 3,000 crore committed, possibly about Rs 5,000 crore including the Vizag greenfield. The brownfield expansion only starts commercial operations in FY30, which creates execution and overcapacity risk.",
+  "Full-year growth guidance is only about 15% in constant currency against 21% delivered in H1, which implies slower growth in H2."
+ ],
+ "what_would_change_this_view": [
+  "More positive: Cenexi turns EBITDA-positive in Q3 and Q4 FY27 as promised, and the EUR 200 million revenue / high-single-digit margin target is met.",
+  "More positive: a correction towards the 50 DMA or lower with the business unchanged would improve the risk-reward, though the existing weight argues against adding much.",
+  "More positive: GLP-1 CDMO launches and tech-transfer income arrive in the first half of next year, and FY28 growth is guided above 15%.",
+  "More negative: Dundigal observations escalate to an OAI classification or a warning letter.",
+  "More negative: Cenexi stays loss-making beyond Q3, or consolidated EBITDA margin falls back towards the low 20s.",
+  "More negative: a large or loss-making acquisition, or capex rising without contracted demand.",
+  "More negative: further large stake sales by Fosun or uncertainty over control, or US injectable price erosion slowing US growth sharply."
+ ],
+ "sector_view": "I did not research the wider sector separately, so this view rests only on Gland's own disclosures. Those show strong demand for injectable contract manufacturing, including GLP-1 and complex products, with Gland capacity-constrained in several lines. The sector risks visible in the same sources are USFDA compliance, currency, tender timing in emerging markets and US dependence. I did not check US tariff or pricing policy.",
+ "data_gaps": [
+  "I did not open the official BSE/NSE results filing or the full call transcript; the numbers come from DSIJ, GuruFocus and Multibagg summaries of them.",
+  "Whether the Cenexi FY27 target of EUR 200 million at a high-single-digit margin was reaffirmed is reported inconsistently across summaries.",
+  "The CEO's name (Deepak Sapra) and joining date come from a search summary only; the 14 August 2026 filing was not opened.",
+  "Details of the four Dundigal observations and their current status were not found in a company filing I read.",
+  "Media reports conflict on the Fosun sale (4.55% to 6%, and one mentions a 12-month lock-up). I used the 6% / 45.76% figures attributed to Fosun's disclosure; the lock-up is unconfirmed.",
+  "I did not check promoter pledging or the latest shareholding pattern.",
+  "Terms of the August 2026 CDMO partnership and the Neuland collaboration were not found.",
+  "Forward P/E and FY27/FY28 consensus earnings were not found; the valuation comment uses trailing multiples as of 9 November 2026.",
+  "No news dated December 2026 was found.",
+  "Q2 QoQ revenue growth, India revenue decline and Europe growth figures differ slightly between sources."
+ ],
+ "latest_results": {
+  "period": "Q2 FY27 (quarter ended 30 September 2026)",
+  "headline": "Revenue Rs 18,336 million, EBITDA Rs 4,804 million and PAT Rs 2,908 million; strong YoY growth led by the US (+42%) and CDMO (+31%), but PAT down about 8% on Q1 FY27.",
+  "revenue_growth_yoy": "+23% (Rs 18,336 million vs Rs 14,869 million)",
+  "profit_growth_yoy": "+58% (PAT Rs 2,908 million vs Rs 1,837 million)",
+  "margin_comment": "Reported EBITDA margin was 26% against about 21% a year earlier; adjusted EBITDA margin was 27% after adding back Rs 226 million of ESOP cost. Gross margin was about 63%, flat YoY but lower than Q1. PAT margin was about 16% against 12%. The tax rate was about 33% because Cenexi losses get no tax benefit.",
+  "source_url": "https://insights.dsij.in/dsijarticledetail/why-gland-pharma-share-price-is-rallying-check-3-key-reasons-behind-the-surge"
+ },
+ "concall": {
+  "quarter": "Q2 FY27",
+  "date": "2026-11-06",
+  "highlights": [
+   "CDMO revenue was Rs 8,227 million, up 31% YoY and about 45% of revenue. Management said CDMO margins are about 5-10 points above the own-product business; Cenexi is reported inside CDMO.",
+   "US revenue was Rs 11,795 million, up 42% YoY, driven by launches and CDMO programmes. Management does not expect lumpiness and said new launches add roughly 6-7% to growth.",
+   "Cenexi Q2 revenue was EUR 41 million with EBITDA of negative EUR 6 million due to planned annual shutdowns. Profitability is expected from Q3; the focus is on efficiency, lower headcount and faster lines, not revenue growth.",
+   "Capex: the Rs 2,000 crore expansion is on track, and a brownfield expansion of about Rs 1,000 crore at Pashamylaram starts commercial operations in FY30. The Vizag greenfield capex will be announced next quarter and could take the total to about Rs 5,000 crore.",
+   "The company says it is capacity-constrained in ophthalmics, bags and liquid vials. Some CDMO contracts are take-or-pay and some are not.",
+   "Pipeline: GLP-1 tech-transfer projects may launch in Q1 or Q2 of next year, with the amount not quantified. One microsphere CDMO project has been signed and two more are in the pipeline, with meaningful revenue only after FY29/FY30.",
+   "Management is open to acquisitions, including a possible US biologics asset, and prefers a profitable asset. It also plans to in-license innovative products for India.",
+   "Cash and equivalents were Rs 34,412 million, net cash about Rs 32,216 million, and working capital improved to 158 days."
+  ],
+  "guidance": "Full-year FY27 growth guidance was maintained at about 15% in constant currency. No explicit margin guidance was reported. On Cenexi, the GuruFocus summary says the FY27 target of about EUR 200 million revenue at a high-single-digit margin remains on track; another summary of the call suggests management declined to quantify, so treat this as unconfirmed.",
+  "order_book": "No order book is disclosed; the company does not report one. Visibility comes from CDMO contracts (some take-or-pay) and the ANDA pipeline of 399 filings, of which 350 are approved.",
+  "risks_mentioned": "Currency volatility with about 80% of revenue from exports; Cenexi's cost structure and shutdown disruption; rest-of-world tender delays (Saudi Arabia); a higher tax rate from Cenexi losses; a sequential dip in gross margin; capex execution and possible overcapacity; acquisition risk.",
+  "source_url": "https://www.gurufocus.com/news/9183928/gland-pharma-ltd-nsegland-q2-2027-earnings-call-highlights-revenue-jumps-23-as-cdmo-and-us-business-accelerate"
+ },
+ "news": [
+  {
+   "date": "2026-11-24",
+   "type": "Regulatory",
+   "headline": "Company receives the USFDA Establishment Inspection Report for its VSEZ sterile oncology formulations facility",
+   "impact": "Positive: it closes out the September inspection, which had zero observations, and removes a compliance overhang on a key plant.",
+   "source_name": "Gland Pharma stock exchange announcements",
+   "source_url": "https://glandpharma.com/investors/stock-exchange-anouncement"
+  },
+  {
+   "date": "2026-11-15",
+   "type": "Broker view",
+   "headline": "Axis Direct rates Gland Pharma Buy with a Rs 3,667 target; Trendlyne consensus target of about Rs 3,271-3,392 is below the market price",
+   "impact": "Neutral: brokers stay positive, but the stock has already passed the average target, so the implied upside is limited.",
+   "source_name": "Trendlyne",
+   "source_url": "https://trendlyne.com/research-reports/stock/338662/GLAND/gland-pharma-ltd/"
+  },
+  {
+   "date": "2026-11-09",
+   "type": "Results reaction",
+   "headline": "Stock hits a 52-week high after Q2 FY27 results; Dundigal facility received four procedural USFDA observations in an audit concluded in October 2026",
+   "impact": "Neutral: the results were well received, but the Dundigal observations are an open regulatory item and the valuation was about 41.7 times trailing earnings.",
+   "source_name": "DSIJ",
+   "source_url": "https://insights.dsij.in/dsijarticledetail/why-gland-pharma-share-price-is-rallying-check-3-key-reasons-behind-the-surge"
+  },
+  {
+   "date": "2026-11-03",
+   "type": "Product approval",
+   "headline": "USFDA approval for Methylprednisolone Acetate Injectable Suspension USP",
+   "impact": "Positive: management described it on the call as a large product, and it supports US growth.",
+   "source_name": "Gland Pharma stock exchange announcements",
+   "source_url": "https://glandpharma.com/investors/stock-exchange-anouncement"
+  },
+  {
+   "date": "2026-09-04",
+   "type": "Promoter action",
+   "headline": "Fosun Pharma sells 6% of Gland Pharma at about Rs 2,829 a share, cutting its stake from 51.76% to 45.76%",
+   "impact": "Negative: the promoter is monetising and is now below majority, which raises the risk of further sales. The market absorbed the sale and institutional holdings rose.",
+   "source_name": "Multibagg (citing Fosun's disclosure)",
+   "source_url": "https://www.multibagg.ai/market-pulse/articles/gland-pharma-fosun-stake-sale-cmup0w9ib000f36o8bqqpak22"
+  },
+  {
+   "date": "2026-08-14",
+   "type": "Management change",
+   "headline": "Company announces appointment of a Chief Executive Officer; a search summary of the Q2 call names Deepak Sapra, joining 16 November 2026",
+   "impact": "Neutral: a new CEO under Executive Chairman Srinivas Sadu could strengthen execution, but brings transition risk. I did not open the filing, so the name and date are unconfirmed.",
+   "source_name": "Gland Pharma stock exchange announcements",
+   "source_url": "https://glandpharma.com/investors/stock-exchange-anouncement"
+  },
+  {
+   "date": "2026-08-09",
+   "type": "Deal",
+   "headline": "Strategic CDMO partnership with a global pharmaceutical company; collaboration with Neuland Laboratories for sterile API manufacturing announced on 5 August 2026",
+   "impact": "Positive: both support the CDMO growth story, but I saw only the announcement titles and no financial terms.",
+   "source_name": "Gland Pharma stock exchange announcements",
+   "source_url": "https://glandpharma.com/investors/stock-exchange-anouncement"
+  }
+ ]
+}

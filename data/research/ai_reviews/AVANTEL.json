@@ -1,0 +1,156 @@
+{
+ "symbol": "AVANTEL",
+ "company_name": "Avantel Limited",
+ "stock_id": "INE005B01027",
+ "reviewed_on": "2026-12-06",
+ "price_date": "2026-12-04",
+ "close_at_review": 156.02,
+ "status": "ok",
+ "action": "HOLD",
+ "confidence": "Medium",
+ "summary": "Avantel's business is recovering: revenue grew about 34-36% year on year in each of the last two quarters, margins are back to 28%, and announced orders give roughly three years of visibility. But the stock trades at about 210 times trailing earnings, borrowings have tripled in six months and cash conversion is weak, so the recovery already looks priced in. At a 1.6% weight, holding without adding is reasonable; I found no written record of a Q2 FY27 earnings call, so the guidance used here is from the Q4 FY26 call.",
+ "thesis": "Avantel is a small, R&D-led supplier of satellite communication and defence electronics to the Navy, DRDO, BEL, L&T, NSIL and Railways (via Zetwerk). After a poor FY26 (consolidated profit fell to ₹14.99 crore from ₹56.44 crore as new facilities, R&D and lower-margin work hit earnings), FY27 is showing operating leverage on a much larger order book. The case for owning it is that the roughly ₹1,000 crore order book converts into the ₹300 crore to ₹500 crore revenue path management outlined, with margins returning toward historical levels. The case against is that the price already assumes this: about 210x trailing earnings and 11.9x book, with ROCE of 9.63%, lumpy government-dependent orders, heavy reliance on one intermediary (Zetwerk) for the largest orders, and cash flow that lags reported profit.",
+ "reasons_for": [
+  "Q2 FY27 consolidated revenue was ₹74.42 crore, up 34.3% year on year, and net profit was ₹6.81 crore, up about 59.5%; Q1 FY27 revenue was also up 35.66%.",
+  "Operating margin has improved for two straight quarters, from 21.29% (Mar 2026) to 24.77% (Jun 2026) to 28.02% (Sep 2026), per Screener.",
+  "Seven orders worth about ₹420.6 crore were announced between 30 June and 10 October 2026 (my sum of filing values), including ₹177.35 crore and ₹83.80 crore from Zetwerk and ₹117.88 crore from DRDO.",
+  "Management put the order book at about ₹1,000 crore with three-year visibility on the Q4 FY26 call, and indicated revenue of about ₹300 crore in year one; H1 FY27 revenue of about ₹144.8 crore (my sum of Q1 and Q2) is broadly on that path.",
+  "Acuité reaffirmed the long-term rating at ACUITE A- with Stable outlook on 8 October 2026.",
+  "The loss-making healthcare subsidiary Imeds Global is being merged into the parent, and no promoter pledge was shown in the latest snapshot I found (March 2026).",
+  "Price is back above the 200-day average with heavier volume on rising days, and RSI near 54 is not stretched."
+ ],
+ "reasons_against": [
+  "Valuation is extreme: P/E of about 210 and 11.9x book value on Screener at the 4 December close, against ROCE of 9.63% and ROE of 5.29%.",
+  "Consolidated borrowings rose to ₹107 crore in September 2026 from ₹34 crore in March 2026 (Screener), which points to working capital strain as execution scales up.",
+  "Cash conversion is weak: debtor days were 117 in March 2026, and an independent note calculated FY26 operating cash flow of ₹10 crore against negative cumulative free cash flow of ₹74 crore over FY23-FY26.",
+  "Margins at 28% are still well below the 36-37% of FY24-FY25, and management has called FY26-27 an investment year and declined to give margin guidance.",
+  "The two largest recent orders (₹261 crore combined) come through Zetwerk and are due for completion by March 2027, so H2 FY27 carries real execution and concentration risk.",
+  "Promoter holding has drifted down from 40.10% (Dec 2023) to 36.85% (Sep 2026); I found no promoter sale disclosures, so this may be dilution from the rights issue and ESOPs, but it is unconfirmed.",
+  "Institutional ownership is thin (FII 0.38%, DII 1.07%) and I found no brokerage coverage, so the stock is driven by retail sentiment; the 50-day average is still below the 200-day."
+ ],
+ "what_would_change_this_view": [
+  "More positive: H2 FY27 revenue delivery that takes the full year to or above about ₹300 crore with operating margin held near or above 28%, plus borrowings and debtor days coming down.",
+  "More positive: a firm production order for software-defined radios or Army HF products that are still in trials, or a materially lower valuation with the business trend intact.",
+  "More negative: slippage on the Zetwerk orders due by March 2027, or a quarter where revenue growth stalls as it did in Q3 FY26.",
+  "More negative: borrowings continuing to rise faster than revenue, a rating downgrade, or a fresh equity raise despite management saying none is planned.",
+  "More negative: any promoter pledge or open-market promoter selling, or margins falling back toward 20-21%."
+ ],
+ "sector_view": "The backdrop for Indian defence electronics remains supportive, but my sector sources are dated: Deloitte's overview puts the FY2026-27 defence budget at about US$88 billion, up 15.2%, and a March 2026 Business Standard piece described strong order books and policy support alongside supply-chain and execution risks. I found no sector read from the last two to three months. For a small supplier like Avantel, order timing, payment cycles of four to five months from government customers and competition from larger players matter more than the headline budget.",
+ "data_gaps": [
+  "No written record found of a Q2 FY27 or Q1 FY27 earnings call; one tracker said there was no formal guidance or press release beyond the board-outcome letter. Concall details are from an AI-generated third-party summary of the Q4 FY26 call, whose exact date was not given.",
+  "I did not read the company's exchange filing for Q2 FY27 directly; figures come from Screener, Whalesbook, StockWatch and FolioPulse. Sources differ slightly on revenue (₹74.42 crore versus ₹74.72 crore, the latter probably including other income or segment totals).",
+  "No current total order book figure as of September 2026 or later; the ₹1,000 crore figure is from mid-2026 and conflicts with the ₹720 crore reported in May 2026.",
+  "Promoter pledge status for September 2026 not confirmed; the latest 'none' reading is a March 2026 snapshot seen only in a search summary. The reason for the fall in promoter holding to 36.85% was not found.",
+  "No H1 FY27 cash flow statement or explanation for the rise in borrowings to ₹107 crore was found.",
+  "No order announcements found for November or December 2026.",
+  "No brokerage research or price targets found; the Business Standard article on the September price jump could not be opened.",
+  "Sector commentary is from March 2026 or earlier; nothing recent found on defence procurement approvals."
+ ],
+ "latest_results": {
+  "period": "Q2 FY27 (quarter ended 30 September 2026), consolidated; results approved 26 October 2026",
+  "headline": "Consolidated revenue ₹74.42 crore against ₹55.42 crore a year earlier; net profit ₹6.81 crore against ₹4.27 crore. Standalone net profit was ₹8.35 crore, the gap being losses in the healthcare subsidiary.",
+  "revenue_growth_yoy": "+34.3%",
+  "profit_growth_yoy": "+59.5% (consolidated net profit); standalone net profit +35.3%",
+  "margin_comment": "Consolidated operating margin was 28.02%, up from 20.43% a year earlier and 24.77% in the previous quarter, but still below the 36-37% of FY24-FY25. Net margin was about 9.2%.",
+  "source_url": "https://www.screener.in/company/AVANTEL/consolidated/"
+ },
+ "concall": {
+  "quarter": "Q4 FY26 (latest call for which I found a written summary; no Q2 FY27 or Q1 FY27 call record found)",
+  "date": "Not stated in the source (summary published 2026-08-25)",
+  "highlights": [
+   "Order book of about ₹1,000 crore with visibility over three years.",
+   "Rate contract orders of about ₹460 crore, including about ₹160 crore of annual maintenance over five years.",
+   "NSIL satellite ground station orders: nine units over about 18 months.",
+   "FY26-27 described as an investment year, with higher R&D and capex weighing on near-term profit; depreciation rose by about ₹7 crore over the year.",
+   "Software-defined radio market for defence estimated at about ₹3,000 crore a year, with a target share of at least 20%.",
+   "Exploring a strategic investor for the healthcare division; rights issue complete and no immediate plan for fresh equity.",
+   "Sanctioned working capital limits of about ₹250 crore; debt-to-equity about 0.1."
+  ],
+  "guidance": "Revenue growth of about 25% a year over three years: about ₹300 crore in year one, ₹375-400 crore in year two and about ₹500 crore in year three. No EBITDA margin guidance was given. This comes from an AI-generated third-party summary of the call, not the official transcript.",
+  "order_book": "About ₹1,000 crore per the Q4 FY26 call summary. The results-time figure reported in May 2026 was ₹720 crore, and about ₹420.6 crore of further orders were announced from 30 June to 10 October 2026. I found no order book figure as of September 2026.",
+  "risks_mentioned": "Dependence on government policy, satellite launches, frequency allocations and defence and space market conditions. Semiconductor supply constraints were separately flagged with the FY26 results.",
+  "source_url": "https://www.arthneeti.com/insights/avantel-ltd-q4-fy26-earnings"
+ },
+ "news": [
+  {
+   "date": "2026-11-12",
+   "type": "Regulatory / exchange query",
+   "headline": "Avantel tells NSE surveillance that the spurt in trading volume is market-driven, with no undisclosed price-sensitive information",
+   "impact": "Neutral: a routine clarification with no enforcement action found, but it shows the recent rally was not backed by any new company announcement.",
+   "source_name": "Business Upturn",
+   "source_url": "https://businessupturn.com/business/avantel-clarifies-surge-in-trading-volume-is-market-driven/"
+  },
+  {
+   "date": "2026-10-26",
+   "type": "Results / corporate action",
+   "headline": "Q2 net profit up about 60% to ₹6.81 crore; board approves merger of wholly owned subsidiary Imeds Global and appoints a Director (Technical)",
+   "impact": "Positive: strong growth, and the merger simplifies the structure around a loss-making healthcare unit, though it still needs NCLT approval.",
+   "source_name": "Whalesbook",
+   "source_url": "https://www.whalesbook.com/corporate-news/English/technology/Avantel-Q2-Net-Profit-Jumps-60percent-To-Rs-681-Crore/6adf1c93c6c6dccbb9070e3f"
+  },
+  {
+   "date": "2026-10-10",
+   "type": "Order win",
+   "headline": "₹12.04 crore order from Larsen & Toubro, completion by October 2028",
+   "impact": "Neutral: small but adds to services and maintenance revenue.",
+   "source_name": "FolioPulse (filings history)",
+   "source_url": "https://foliopulse.in/stock/AVANTEL"
+  },
+  {
+   "date": "2026-10-08",
+   "type": "Credit rating",
+   "headline": "Acuité reaffirms ACUITE A- (Stable) and A2+ on bank facilities of ₹258.94 crore",
+   "impact": "Neutral to positive: rating is stable, but the size of the facilities reflects growing working capital needs.",
+   "source_name": "FolioPulse (filings history)",
+   "source_url": "https://foliopulse.in/stock/AVANTEL"
+  },
+  {
+   "date": "2026-09-23",
+   "type": "Order win",
+   "headline": "₹177.35 crore satellite communication equipment order from Zetwerk, completion by March 2027",
+   "impact": "Positive: large against FY26 revenue of about ₹223 crore, though it raises dependence on Zetwerk and on H2 execution.",
+   "source_name": "FolioPulse (filings history)",
+   "source_url": "https://foliopulse.in/stock/AVANTEL"
+  },
+  {
+   "date": "2026-09-18",
+   "type": "Corporate action",
+   "headline": "Board approves altering the Memorandum of Association to add new business objects and merging Imeds Global into the company",
+   "impact": "Neutral: the merger tidies up the structure, but new business objects could mean further diversification away from the core.",
+   "source_name": "FolioPulse (filings history)",
+   "source_url": "https://foliopulse.in/stock/AVANTEL"
+  },
+  {
+   "date": "2026-08-29",
+   "type": "Order win",
+   "headline": "₹117.88 crore DRDO order for a ground segment hub for voice and data communication, completion by February 2029",
+   "impact": "Positive: direct defence order with multi-year visibility, though revenue will be spread over about two and a half years.",
+   "source_name": "FolioPulse (filings history)",
+   "source_url": "https://foliopulse.in/stock/AVANTEL"
+  },
+  {
+   "date": "2026-07-18",
+   "type": "Order win",
+   "headline": "₹20.81 crore SATCOM product services order from Larsen & Toubro, completion by July 2027",
+   "impact": "Positive: modest, recurring services work.",
+   "source_name": "FolioPulse (filings history)",
+   "source_url": "https://foliopulse.in/stock/AVANTEL"
+  },
+  {
+   "date": "2026-07-16",
+   "type": "Independent analysis",
+   "headline": "Investment note: large order book but uneven execution; calls the stock expensive with almost no margin for execution error",
+   "impact": "Negative: highlights weak cash conversion, a margin fall from 37.0% to 21.5% in FY26 and a very high valuation; it is one author's view.",
+   "source_name": "Ankur Gupta (Substack)",
+   "source_url": "https://ankurgupta2212.substack.com/p/avantel-a-large-order-book-but-uneven"
+  },
+  {
+   "date": "2026-07-11",
+   "type": "Results",
+   "headline": "Q1 FY27 consolidated revenue ₹70.42 crore, up 35.66% year on year; PAT ₹5.39 crore",
+   "impact": "Positive: first quarter of clear recovery after a weak FY26.",
+   "source_name": "FolioPulse (filings history)",
+   "source_url": "https://foliopulse.in/stock/AVANTEL"
+  }
+ ]
+}

@@ -149,7 +149,7 @@ def cmd_daily_report(args):
     if args.pre:
         print("Written:", report.pre_market())
         return
-    for s in report.run_pipeline(sync=not args.no_sync):
+    for s in report.run_pipeline(sync=not args.no_sync, ai_reviews=not args.no_ai):
         print(f"  [{s['status']:>6}] {s['step']}: {s['detail']}")
 
 
@@ -250,6 +250,21 @@ def cmd_notify(args):
     print(notify.send(subject, text))
 
 
+def cmd_ai_review(args):
+    from . import ai
+
+    def show(r):
+        line = f"{r['action']} ({r['confidence']} confidence): {r['summary'][:140]}" if r["status"] == "ok" else r["status"]
+        print(f"  {r['symbol']:<11} {line}", flush=True)
+
+    print("AI review with web research. A few minutes per stock; several run at once.")
+    results = ai.review_holdings(args.symbols or None, workers=args.workers,
+                                 max_age_days=args.older_than, progress=show)
+    ok = sum(r["status"] == "ok" for r in results)
+    print(f"{ok} of {len(results)} reviewed. AI opinion from public web pages: it can be wrong or out of date, "
+          "nothing is guaranteed, and no order is placed. Run 'dashboard' and 'excel-update' to see it.")
+
+
 def cmd_dashboard(args):
     from . import dashboard
     path = dashboard.build()
@@ -292,6 +307,7 @@ def main() -> None:
     p = sub.add_parser("daily-report", help="Full post-market run: data, scan, workbook, report, sync")
     p.add_argument("--pre", action="store_true", help="Write the pre-market note only")
     p.add_argument("--no-sync", action="store_true")
+    p.add_argument("--no-ai", action="store_true", help="Skip refreshing AI reviews (they refresh weekly)")
     p.set_defaults(fn=cmd_daily_report)
     sub.add_parser("portfolio-action-history", help="Past research actions and what you did").set_defaults(fn=cmd_action_history)
     sub.add_parser("portfolio-risk", help="Concentration, volatility, drawdown, correlation").set_defaults(fn=cmd_portfolio_risk)
@@ -309,6 +325,11 @@ def main() -> None:
     p = sub.add_parser("notify", help="Send the daily summary to Telegram/email (if configured in .env)")
     p.add_argument("--dry-run", action="store_true", help="Show the message without sending it")
     p.set_defaults(fn=cmd_notify)
+    p = sub.add_parser("ai-review", help="AI analyst view of each holding with web research (results, concall, news)")
+    p.add_argument("symbols", nargs="*", help="Holdings to review; default all")
+    p.add_argument("--workers", type=int, default=4)
+    p.add_argument("--older-than", type=int, help="Only holdings whose last AI review is older than this many days")
+    p.set_defaults(fn=cmd_ai_review)
     p = sub.add_parser("dashboard", help="Rebuild the HTML dashboard page (dashboard/dashboard.html)")
     p.add_argument("--open", action="store_true", help="Open it in the browser")
     p.set_defaults(fn=cmd_dashboard)

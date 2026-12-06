@@ -3,7 +3,7 @@
 window.PROGRESS = {
   updated: "2026-12-06 (session 2)",
   machine: "This system (H:\\stock-intel)",
-  now: "Everything that can be built without paid data or your input is built and tested. Research actions still need you to drop screener.in exports into inbox\\screener; until then every holding shows WAIT.",
+  now: "Every holding now has a chart-rule action and an AI analyst view. Open dashboard\\dashboard.html. Importing screener.in exports would add a check of the financial statements.",
   stages: [
     {
       name: "Stage 1: Foundation and portfolio",
@@ -35,11 +35,15 @@ window.PROGRESS = {
       name: "Stage 3: Research layer",
       tasks: [
         { t: "BUY / ADD / HOLD / EXIT rule engine with price levels", s: "done" },
+        { t: "Chart-rule action for every holding even without financial statements (no more blanket WAIT)", s: "done" },
+        { t: "Golden cross / death cross and volume signals for holdings and the whole market", s: "done" },
+        { t: "Sector and line of business for all 31 holdings", s: "done" },
+        { t: "AI analyst view with web research: action, reasons, results, concall, news with source links", s: "done" },
         { t: "AI research notes through Claude Code (no API key)", s: "done" },
         { t: "Concall, results and order-book review of documents you supply", s: "doing", note: "Works on a made-up test document; not yet run on a real one" },
         { t: "Order-book and concall tables in the workbook", s: "done", note: "Filled from documents you review; empty until then" },
         { t: "Automatic download of announcements, results and transcripts", s: "blocked", note: "Exchange website access was blocked by a safety guard; no alternative source" },
-        { t: "News table", s: "blocked", note: "No source connected; the sheet stays empty rather than invented" }
+        { t: "News table", s: "done", note: "Filled by the AI review's web search, each row with a source link. Not an official feed" }
       ]
     },
     {
@@ -72,6 +76,9 @@ window.PROGRESS = {
     { time: "session 2", text: "Telegram/email notifications and Docker files written. Docker untested." },
     { time: "session 2", text: "102 tests pass; all 11 app pages load; daily pipeline ran with every step succeeding." },
     { time: "session 2", text: "Docker Desktop started and the Docker setup tested end to end. It works." },
-    { time: "session 2", text: "Still waiting on you: screener.in exports for research actions, and Telegram/email details for alerts." }
+    { time: "session 2", text: "HTML dashboard page built; app and dashboard started." },
+    { time: "session 2", text: "Replaced blanket WAIT with chart-rule actions; added crossover and volume signals and sectors for all holdings." },
+    { time: "session 2", text: "AI analyst review with web research built and run on the holdings: results, concall reports and news with source links." },
+    { time: "session 2", text: "Still optional for you: screener.in exports (adds a financial-statement check) and Telegram/email details for alerts." }
   ]
 };

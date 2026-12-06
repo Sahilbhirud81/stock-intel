@@ -1,7 +1,7 @@
 """Rule-based research action for a holding. Decision support only: nothing here places an order.
 
 Rules, applied in this order (first match wins):
- 1. No financial statements loaded                                   -> WAIT
+ 1. No financial statements loaded                                   -> price-only view (see price_only)
  2. Fundamental score < 25, 3+ red flags, profit down two quarters
     running and price in a downtrend                                 -> EXIT (for review)
  3. 3+ red flags, or fundamental score < 35 with profit down two
@@ -48,11 +48,81 @@ def levels(t: dict) -> dict:
     return out
 
 
+PRICE_ONLY_NOTE = ("Price-based view only: this company's financial statements are not loaded, so business quality, "
+                   "debt and valuation have not been checked.")
+
+
+def price_only(tech: dict, weight_pct: float | None = None, max_stock_weight_pct: float | None = None) -> dict:
+    """Action from price, moving averages, crossovers and volume alone, used when no financial
+    statements are loaded. Rules, first match wins:
+      1. Not enough price history                                              -> WAIT
+      2. Weight above the configured maximum per stock (only if set)           -> PARTIAL PROFIT BOOKING
+      3. Downtrend with a recent death cross or selling volume                 -> REDUCE
+      4. Downtrend otherwise                                                   -> HOLD WITH CAUTION
+      5. Uptrend but stretched (RSI > 75 or 25% above the 50 DMA)              -> HOLD
+      6. Uptrend, 50 DMA above 200 DMA, within 5% of the 50 DMA,
+         and volume not showing selling                                        -> ADD
+      7. Uptrend otherwise                                                     -> ADD ON CORRECTION
+      8. Mixed trend with a recent death cross or selling volume               -> HOLD WITH CAUTION
+      9. Mixed trend otherwise                                                 -> HOLD
+    An ADD here means "the chart supports adding", never "the business has been checked".
+    """
+    c, d50, d200, rsi, trend = (tech.get(k) for k in ("close", "dma_50", "dma_200", "rsi_14", "trend"))
+    lv = levels(tech)
+    if not all(fc.ok(v) for v in (c, d50, d200)):
+        return {"action": "WAIT", "basis": "None", "reasons": ["Not enough price history for any view."],
+                "positives": [], "negatives": [], "levels": lv}
+    pos, neg = [], []
+    if trend == "Uptrend":
+        pos.append("Price above its 50 and 200-day averages")
+    elif trend == "Downtrend":
+        neg.append("Price below its 50 and 200-day averages")
+    golden, death = bool(tech.get("recent_golden_cross")), bool(tech.get("recent_death_cross"))
+    if tech.get("ma_cross"):
+        (pos if tech.get("ma_50_above_200") else neg).append(str(tech["ma_cross"]))
+    bias = tech.get("volume_bias")
+    if bias in ("Buying", "Selling"):
+        (pos if bias == "Buying" else neg).append(str(tech.get("volume_signal")))
+    if fc.ok(rsi):
+        if rsi > 75:
+            neg.append(f"RSI {rsi:.0f}: stretched")
+        elif rsi < 30:
+            neg.append(f"RSI {rsi:.0f}: weak momentum")
+    hi = tech.get("high_52w")
+    if fc.ok(hi) and c >= hi * 0.95:
+        pos.append("Within 5% of its 52-week high")
+    y = tech.get("chg_6m_pct")
+    if fc.ok(y):
+        (pos if y > 15 else neg if y < -15 else []).append(f"6-month price change {y:+.0f}%")
+    extended = (fc.ok(rsi) and rsi > 75) or c > d50 * 1.25
+
+    if fc.ok(max_stock_weight_pct) and fc.ok(weight_pct) and weight_pct > max_stock_weight_pct:
+        action, why = "PARTIAL PROFIT BOOKING", f"Position is {weight_pct:.1f}% of the portfolio, above your {max_stock_weight_pct:.1f}% limit per stock."
+    elif trend == "Downtrend" and (death or bias == "Selling"):
+        action, why = "REDUCE", ("Downtrend confirmed by " + (" and ".join(filter(None, [
+            "a recent death cross" if death else "", "selling volume" if bias == "Selling" else ""]))) +
+            ". Check the business reason for the fall before acting.")
+    elif trend == "Downtrend":
+        action, why = "HOLD WITH CAUTION", "Price is in a downtrend. No adding while it is below both averages."
+    elif trend == "Uptrend" and extended:
+        action, why = "HOLD", "Uptrend, but the price is stretched; adding here means buying after a sharp run."
+    elif trend == "Uptrend" and tech.get("ma_50_above_200") and c <= d50 * 1.05 and bias != "Selling":
+        action, why = "ADD", ("Uptrend with the price close to its 50-day average" +
+                              (", just after a golden cross" if golden else "") + ".")
+    elif trend == "Uptrend":
+        action, why = "ADD ON CORRECTION", "Uptrend; the chart supports adding on a pullback towards the 50-day average."
+    elif death or bias == "Selling":
+        action, why = "HOLD WITH CAUTION", "Mixed trend with a warning sign; see the negatives."
+    else:
+        action, why = "HOLD", "Mixed trend; nothing in the price supports adding or reducing."
+    return {"action": action, "basis": "Price only", "reasons": [why, PRICE_ONLY_NOTE],
+            "positives": pos, "negatives": neg, "levels": lv}
+
+
 def decide(tech: dict, metrics: dict | None, flags: list[str], score: dict | None,
            weight_pct: float | None = None, max_stock_weight_pct: float | None = None) -> dict:
     if not metrics or not score:
-        return {"action": "WAIT", "reasons": ["Financial statements are not loaded, so no research opinion is given."],
-                "positives": [], "negatives": [], "levels": levels(tech)}
+        return price_only(tech, weight_pct, max_stock_weight_pct)
     fs, n_flags = score["fundamental_score"], len(flags)
     trend, rsi = tech.get("trend"), tech.get("rsi_14")
     c, d50 = tech.get("close"), tech.get("dma_50")
@@ -99,7 +169,8 @@ def decide(tech: dict, metrics: dict | None, flags: list[str], score: dict | Non
     else:
         action, why = "HOLD", ["No evidence that supports changing the position."]
     why.append(f"Fundamental score {fs:.0f}/100, {n_flags} red flag(s), trend: {trend}.")
-    return {"action": action, "reasons": why, "positives": pos, "negatives": neg, "levels": levels(tech)}
+    return {"action": action, "basis": "Financials and price", "reasons": why, "positives": pos, "negatives": neg,
+            "levels": levels(tech)}
 
 
 def suggested_trim(quantity: int, weight_pct: float, max_stock_weight_pct: float) -> tuple[int, int]:

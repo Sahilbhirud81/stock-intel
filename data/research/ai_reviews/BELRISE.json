@@ -1,0 +1,131 @@
+{
+ "symbol": "BELRISE",
+ "company_name": "Belrise Industries Limited",
+ "stock_id": "INE894V01022",
+ "reviewed_on": "2026-12-06",
+ "price_date": "2026-12-04",
+ "close_at_review": 242.64,
+ "status": "ok",
+ "action": "HOLD",
+ "confidence": "Medium",
+ "summary": "Belrise reported its strongest quarter so far in Q2 FY27: revenue rose about 17% and adjusted profit about 25%, and the July 2026 QIP has left the balance sheet with low net debt. The business trend is improving, but at about 43 times trailing earnings and close to the last broker targets I could find (Rs 250-270, mid-2026), much of this looks priced in. Holding the existing small position is reasonable; fresh buying is better justified on a meaningful correction than at the current price.",
+ "thesis": "Belrise is a large supplier of chassis and sheet-metal parts to two- and three-wheeler makers, and says it works with all of the top 10 two-wheeler OEMs. About 71% of manufacturing revenue comes from products that do not depend on the engine type. Manufacturing revenue is growing in the mid-20s percent, and the company is expanding into four-wheelers, commercial vehicles, aerospace and defence (the Chester Hall acquisition in the UK) and electronics fixtures. The low-margin trading business is being deliberately shrunk. The case against adding now is the price paid for modest returns: ROCE is about 15%, EBITDA margin is about 12%, and EBITDA is growing slower than revenue. The QIP increased the share count by roughly 8-9% (my estimate from the shares allotted and market cap), so per-share profit growth is lower than the 25% headline. The aerospace and electronics plans are still small and unproven.",
+ "reasons_for": [
+  "Q2 FY27 revenue from operations was Rs 2,746 crore, up about 17% year on year; manufacturing revenue was up 26%, and adjusted PAT of about Rs 166 crore was up 25%, the highest quarterly profit so far.",
+  "Growth was broad: two- and three-wheelers grew 24%, passenger vehicles 41% and commercial vehicles 47% year on year, per the investor presentation summary.",
+  "Two new programmes start in Q1 FY28: commercial-vehicle chassis assembly at Dharwad (peak annual revenue Rs 150-200 crore) and three-wheeler body and chassis at Chhatrapati Sambhajinagar (peak Rs 100-120 crore).",
+  "The balance sheet is stronger after the Rs 1,700 crore QIP in July 2026: about Rs 1,200 crore was still unutilised at end-September, and net debt to equity was already 0.11 at March 2026.",
+  "Cash generated from operations in H1 FY27 was about Rs 447 crore, against about Rs 126 crore a year earlier.",
+  "Management kept its guidance of mid-teens revenue growth with stable EBITDA margins and aims for high-teens ROCE over the next couple of years.",
+  "Aerospace and defence could add a higher-margin line: Chester Hall won an incremental track-beam order, and management targets more than 10% of manufacturing revenue from this segment in 12-18 months.",
+  "Price trend supports holding: the stock is above its 50- and 200-day averages, with heavier volume on rising days and an RSI near 61, which is not overheated."
+ ],
+ "reasons_against": [
+  "Valuation is demanding: Screener shows about 43 times trailing earnings and 3.3 times book, against ROCE of about 14.5% and ROE of about 12.6%.",
+  "EBITDA grew only about 12% against 17% revenue growth, and the consolidated EBITDA margin slipped to 12.0% from 12.6% a year ago, per the presentation summary and Upstox; H1 EBITDA grew only 8%.",
+  "Trading business margins are under pressure; management expects a return to normal only over the next few quarters.",
+  "Two- and three-wheelers are about 80% of manufacturing revenue, so the company is heavily exposed to one segment's cycle and a few large OEM customers.",
+  "Aerospace and defence is only an estimated 2.5-3.5% of manufacturing revenue today; reaching over 10% in 12-18 months is ambitious and may need more acquisitions.",
+  "The smartphone fixtures order is described by management as modest, with an 8-9 month prototype cycle; it does not yet contribute to earnings.",
+  "About Rs 1,200 crore of QIP cash is idle; the returns depend on how well it is deployed, and acquisitions carry integration risk.",
+  "The price of 242.64 is only about 10% above the QIP price of Rs 220 and close to the mid-2026 broker targets of Rs 250 (Jefferies, JM Financial) and Rs 270 (HSBC), so the visible upside to those dated targets is limited."
+ ],
+ "what_would_change_this_view": [
+  "More positive: a correction towards the 200-day average (about Rs 221) or the QIP price (Rs 220) with the business trend intact would make adding reasonable.",
+  "More positive: EBITDA growing at or above revenue growth for two or more quarters, with trading margins recovering as management expects.",
+  "More positive: aerospace and defence visibly moving towards the 10% target, with disclosed order values, and QIP cash deployed at returns that lift ROCE towards the high teens.",
+  "More negative: a slowdown in two-wheeler volumes, or manufacturing growth falling below the mid-teens guidance.",
+  "More negative: further margin slippage, a large or expensive acquisition, delays to the Q1 FY28 programme starts, or actual promoter share sales or pledging."
+ ],
+ "sector_view": "Evidence here is company-specific rather than a full sector study. Management described the demand environment as healthy and OEM growth as quite strong, and Belrise's own passenger-vehicle and commercial-vehicle revenues grew over 40% in the quarter. Its fortunes remain tied mainly to two- and three-wheeler volumes, which are cyclical. Its mostly engine-agnostic product mix lowers the risk from the shift to electric vehicles. I did not find independent industry volume data for recent months, so treat the sector view as low-conviction.",
+ "data_gaps": [
+  "The official concall transcript PDF on the company's site could not be read (it returned binary data); concall details come from the Investing.com transcript article, which is AI-generated and editor-reviewed.",
+  "The exact concall date is not confirmed from a page I read.",
+  "I did not open the results filing on NSE/BSE; the figures come from Upstox, Investing.com and Screener.",
+  "Sources differ on the year-ago EBITDA margin (12.6% falling to 12.0%, against 'unchanged at 12.0%').",
+  "No September 2026 promoter pledge figure was found. Search summaries of Equitymaster showed 0% pledged through June 2026; I did not open that page.",
+  "The promoter holding fall from 73.01% to 66.46% in the December 2025 quarter was not investigated; a Business Today headline mentions a Rs 897 crore block deal in December 2025, but I did not read it.",
+  "No total order book value is disclosed by the company for Q2 FY27; the only figure found (Rs 2,024 crore) is from a Q1 FY26 summary and is too old to rely on.",
+  "No broker notes dated November or December 2026 with ratings or targets were found; the targets cited (Jefferies and JM Financial Rs 250, HSBC Rs 270) are from mid-2026 search summaries.",
+  "Details of the 'Badve group auto components business' merger mentioned on the call (which entity, the terms, and whether it is the H-One scheme or a separate related-party deal) could not be verified.",
+  "Terms of the Hyva India tipper body acquisition and the PM Setu SPV were not found.",
+  "No capex figure for FY27 or current net debt after the QIP was found; Screener shows borrowings of about Rs 1,447 crore and the presentation summary shows cash of about Rs 1,031 crore at September 2026.",
+  "No peer valuation comparison was done."
+ ],
+ "latest_results": {
+  "period": "Q2 FY27 (quarter ended 30 September 2026), consolidated; announced 13 November 2026",
+  "headline": "Revenue from operations Rs 2,746.4 crore and PAT Rs 166.55 crore, the company's highest quarterly profit; manufacturing revenue Rs 2,344 crore.",
+  "revenue_growth_yoy": "About +16.7% total revenue from operations; manufacturing revenue +26%",
+  "profit_growth_yoy": "About +25% (PAT Rs 166.55 crore against Rs 132.98 crore)",
+  "margin_comment": "EBITDA was Rs 330.6 crore, up about 12%, with the margin at 12.0%, down about 60 basis points year on year. Manufacturing EBITDA margin was 13.5% and PAT margin 6.1%. A search summary of the company's transcript described the margin as unchanged year on year; I could not open the official PDF to settle this.",
+  "source_url": "https://upstox.com/news/market-news/stocks/belrise-industries-shares-rally-11-as-q2-pat-soars-25-yo-y-to-167-crore-manufacturing-revenue-grows-to-2-344-crore/article-203491/"
+ },
+ "concall": {
+  "quarter": "Q2 FY27",
+  "date": "Reported as 2026-11-16 in a search summary of a transcript aggregator; not confirmed on the page I read. The official transcript was filed with the exchanges on 2026-11-20.",
+  "highlights": [
+   "ROCE excluding about Rs 1,200 crore of unutilised QIP cash was 15.3% at 30 September 2026, against 14.7% a year earlier.",
+   "Aerospace and defence was an estimated 2.5-3.5% of Q2 manufacturing revenue; management expects it to add to margins and ROCE, and one India facility has AS9100 certification.",
+   "Chester Hall (UK) received an extension on a track-beam programme that management expects to run for at least about five more years; value not disclosed.",
+   "New orders included sheet-metal work for a Japanese passenger-vehicle OEM (Greater Noida) and a European passenger-vehicle OEM (Pune), a sixth OEM for the suspension business, and more orders from a South India two- and three-wheeler OEM.",
+   "Electronics entry is through a CNC fixtures order in a major American smartphone maker's ecosystem; management called the initial order modest and said it is too early for a revenue target.",
+   "Trading margins are under pressure, but management said cost pressure is largely behind it; the trading share of the business is being reduced on purpose.",
+   "Management said steel has been less volatile than copper or aluminium and that the commodity effect on revenue growth was very small; exports were 4.8% of manufacturing revenue.",
+   "The Hyva India tipper body business has been acquired, and an NCLT application for a group merger has been filed, expected to take 6-8 months."
+  ],
+  "guidance": "Mid-teens revenue growth with stable EBITDA margins, unchanged. High-teens ROCE is targeted over the next couple of years. Capex as a share of revenue is expected to fall; no capex figure was given. Aerospace and defence is targeted at more than 10% of manufacturing revenue in 12-18 months.",
+  "order_book": "No total order book value was disclosed. Disclosed peak annual revenues were Rs 150-200 crore for the Dharwad commercial-vehicle chassis order and Rs 100-120 crore for the three-wheeler body and chassis order, both ramping from Q1 FY28.",
+  "risks_mentioned": "Trading margin pressure, execution on new aerospace and chassis programmes, the pace of deploying QIP money, customer and segment concentration, and commodity and macro swings.",
+  "source_url": "https://www.investing.com/news/transcripts/earnings-call-transcript-belrise-industries-q2-2027-profit-jumps-stock-rises-11-93CH-5028363"
+ },
+ "news": [
+  {
+   "date": "2026-11-16",
+   "type": "Results / stock reaction",
+   "headline": "Shares rose up to about 12% intraday to Rs 241.50 after Q2 FY27 PAT rose 25% to Rs 167 crore; Jefferies called the quarter good.",
+   "impact": "Positive: record quarterly profit and strong manufacturing growth, though the EBITDA margin fell about 60 basis points.",
+   "source_name": "Upstox News",
+   "source_url": "https://upstox.com/news/market-news/stocks/belrise-industries-shares-rally-11-as-q2-pat-soars-25-yo-y-to-167-crore-manufacturing-revenue-grows-to-2-344-crore/article-203491/"
+  },
+  {
+   "date": "2026-11-16",
+   "type": "Order wins / diversification",
+   "headline": "Investor presentation lists new two- and three-wheeler and commercial-vehicle chassis orders (start Q1 FY28), a first smartphone CNC fixtures order, aerospace supply-chain entries, and the Chester Hall acquisition for £13.2 million at about 6 times EV/EBITDA.",
+   "impact": "Positive: it broadens the business beyond two-wheelers, but the new lines are small today and mostly contribute from FY28.",
+   "source_name": "Investing.com",
+   "source_url": "https://www.investing.com/news/company-news/belrise-q2-fy27-slides-profit-jumps-25-aerospace-pivot-gains-momentum-93CH-5028370"
+  },
+  {
+   "date": "2026-11-13",
+   "type": "Corporate restructuring",
+   "headline": "Board approved a new scheme to merge wholly owned subsidiary H-One India Pvt Ltd into Belrise and withdrew the November 2025 scheme.",
+   "impact": "Neutral: no cash or new shares are issued and the shareholding is unchanged; H-One is small (FY26 turnover about Rs 209 crore). The reason for replacing the earlier scheme was not given.",
+   "source_name": "Multibagg.ai (summarising the exchange filing)",
+   "source_url": "https://www.multibagg.ai/market-pulse/articles/belrise-industries-merger-reset-announcement-cmwf1o5yp00662sqrnacu26je"
+  },
+  {
+   "date": "2026-11-13",
+   "type": "Technology licence",
+   "headline": "After the quarter, Belrise signed a licence and technical assistance agreement with Yamato (Japan) for exclusive rights to make and sell air filters, oil filters and resin air intake manifolds in India.",
+   "impact": "Neutral to Positive: it adds a product line, but no financial terms or revenue expectation were disclosed. The date shown is the results announcement date; the signing date was not given.",
+   "source_name": "Upstox News",
+   "source_url": "https://upstox.com/news/market-news/stocks/belrise-industries-shares-rally-11-as-q2-pat-soars-25-yo-y-to-167-crore-manufacturing-revenue-grows-to-2-344-crore/article-203491/"
+  },
+  {
+   "date": "2026-07-17",
+   "type": "Fund raise (QIP)",
+   "headline": "QIP closed, raising Rs 1,700 crore through 7.73 crore shares at Rs 220 each, a 4.68% discount to the Rs 230.79 floor price.",
+   "impact": "Neutral: it cuts debt and funds growth and acquisitions, but it dilutes existing holders. Promoter holding fell from 66.46% to 61.14% in the September quarter, which by my arithmetic matches the dilution rather than share sales. This item comes from search-result summaries; I did not open the page.",
+   "source_name": "ScanX",
+   "source_url": "https://scanx.trade/stock-market-news/companies/belrise-industries-qip-opens-at-floor-price-of-230-79-per-share/45590981"
+  },
+  {
+   "date": "2026-11-20",
+   "type": "Regulatory / tax",
+   "headline": "Company received a customs order-in-appeal (Mumbai Zone-III) in a duty drawback matter; the department's appeal was allowed to the extent of interest.",
+   "impact": "Neutral: the amounts reported in a secondary post are tiny (a Rs 0.72 lakh demand and a Rs 4 lakh penalty, both sent back for fresh decision). The page itself did not load for me; details are from search summaries only.",
+   "source_name": "MarketScreener",
+   "source_url": "https://www.marketscreener.com/news/belrise-industries-limited-receives-order-in-appeal-from-commissioner-of-customs-mumbai-zone-iii-ce785ed3de8bf025"
+  }
+ ]
+}

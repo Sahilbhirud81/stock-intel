@@ -25,7 +25,7 @@ def load_history(isin: str, nse_symbol) -> pd.DataFrame:
     return prices.adjust_for_corporate_actions(one) if len(one) else one
 
 
-page = st.sidebar.radio("Page", ["My Portfolio", "Buy/Add/Hold/Sell Decisions", "Holding chart",
+page = st.sidebar.radio("Page", ["My Portfolio", "AI Suggestions", "Buy/Add/Hold/Sell Decisions", "Holding chart",
                                  "Sector Intelligence", "Market Scan", "Rounding Bottom Scanner", "Chart Patterns",
                                  "Backtesting", "Reports and Research", "All NSE/BSE stocks", "Reconciliation"])
 st.sidebar.caption("Exchange closing prices, not live. Research support only: nothing is guaranteed "
@@ -69,6 +69,44 @@ if page == "Sector Intelligence":
     fig.update_layout(title="3-month return by sector index (%)", height=900, margin=dict(l=10, r=10, t=40, b=10))
     st.plotly_chart(fig, width="stretch")
     st.caption("No official index, not tracked yet: " + ", ".join(sectors.NOT_TRACKED))
+    st.stop()
+
+if page == "AI Suggestions":
+    from stockintel import ai
+    st.title("AI Suggestions")
+    df, s, _ = load_review()
+    reviews = ai.load_all()
+    st.caption("AI analyst opinion for each holding, from the stored price facts plus web research on results, concall "
+               "reports and news (each kept item has a source link). It can be wrong or out of date, no call recording "
+               "was listened to, nothing is guaranteed and no order is placed. Refresh: python -m stockintel ai-review")
+    if not reviews:
+        st.warning("No AI review yet. Run: python -m stockintel ai-review")
+        st.stop()
+    for r in df.sort_values("weight_pct", ascending=False).to_dict("records"):
+        v = reviews.get(r["supplied_symbol"])
+        if not v:
+            continue
+        with st.expander(f"{r['company_name']}  |  AI: {v['action']} ({v['confidence']})  |  chart rules: "
+                         f"{r['recommended_action']}  |  {r['weight_pct']:.1f}%"):
+            st.write(v["summary"])
+            st.write(v["thesis"])
+            a, b = st.columns(2)
+            a.markdown("**Reasons for**\n\n" + "\n".join(f"- {x}" for x in v["reasons_for"]))
+            b.markdown("**Reasons against**\n\n" + "\n".join(f"- {x}" for x in v["reasons_against"]))
+            st.markdown("**What would change this view**\n\n" + "\n".join(f"- {x}" for x in v["what_would_change_this_view"]))
+            if v.get("latest_results"):
+                L = v["latest_results"]
+                st.markdown(f"**Latest results ({L.get('period')})**: {L.get('headline')} [source]({L['source_url']})")
+            if v.get("concall"):
+                C = v["concall"]
+                st.markdown(f"**Concall {C.get('quarter') or ''}** [source]({C['source_url']})\n\n"
+                            + "\n".join(f"- {x}" for x in C.get("highlights") or [])
+                            + (f"\n\nGuidance: {C['guidance']}" if C.get("guidance") else ""))
+            if v.get("news"):
+                st.markdown("**News**\n\n" + "\n".join(
+                    f"- {n.get('date') or ''}: {n['headline']} ({n.get('impact') or ''}) [source]({n['source_url']})"
+                    for n in v["news"]))
+            st.markdown("**Could not find or confirm**\n\n" + "\n".join(f"- {x}" for x in v["data_gaps"]))
     st.stop()
 
 if page == "Chart Patterns":
@@ -175,8 +213,8 @@ if page == "Buy/Add/Hold/Sell Decisions":
     df, s, detail = load_review()
     st.title("Buy / Add / Hold / Sell decisions")
     st.caption(f"Rule-based research actions on prices of {', '.join(s['price_dates'])}. Decision support only; "
-               "nothing is ever executed. WAIT means the company's financial statements are not loaded, "
-               "so no opinion is given.")
+               "nothing is ever executed. Where financial statements are not loaded the action is based on the "
+               "chart alone (trend, 50/200-day averages, crossovers, volume) and has not checked the business.")
     counts = df["recommended_action"].value_counts()
     for col, (name, n) in zip(st.columns(len(counts)), counts.items()):
         col.metric(name, n)

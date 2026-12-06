@@ -11,9 +11,9 @@ engine and 100-point score, rule-based research actions, AI research notes and d
 through Claude Code, order-book and concall tables from documents you supply, price-signal
 backtesting, the 32-sheet workbook, the daily pipeline, Telegram/email notifications and two-way sync.
 
-Needs the user's input: financial statements arrive as screener.in exports the user downloads
-(see `docs/USER_GUIDE.md`); until then every holding shows WAIT. Concall, results and order-book
-documents must also be downloaded by the user.
+Every holding gets two opinions: a chart-rule action (price, 50/200-day averages, crossovers,
+volume) and an AI analyst view built with web research (`ai-review`). Importing screener.in exports
+(see `docs/USER_GUIDE.md`) adds a check of the financial statements to the chart-rule action.
 
 Docker (optional): `docker compose up app` serves the app on http://localhost:8501; tested.
 
@@ -59,6 +59,7 @@ Run as `.venv\Scripts\python -m stockintel <command>` with `PYTHONPATH=src`.
 | `notify` | Sends the daily summary to Telegram/email if configured in `.env` (`--dry-run` to preview) |
 | `sync` | Two-way sync with GitHub: commit, pull, push. Refuses while the repo is public |
 
+| `ai-review [SYMBOLS]` | AI analyst view of each holding with web research: action, reasons, results, concall, news with source links |
 | `dashboard` | Rebuilds the HTML dashboard page `dashboard/dashboard.html` (`--open` to open it) |
 
 Start everything: `powershell -ExecutionPolicy Bypass -File scripts\start_app.ps1` (starts the app

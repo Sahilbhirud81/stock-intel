@@ -22,7 +22,10 @@ def _status(job: str, steps: list[dict], state: str) -> None:
     PROGRESS_FILE.write_text("window.JOB_STATUS = " + json.dumps(payload, indent=2) + ";\n", encoding="utf-8")
 
 
-def run_pipeline(sync: bool = True) -> list[dict]:
+AI_REFRESH_DAYS = 7
+
+
+def run_pipeline(sync: bool = True, ai_reviews: bool = True) -> list[dict]:
     """Post-market run: prices, indices, universe, scan, workbook, report, sync."""
     from . import indices, prices, scan, sources, universe, workbook
     from . import sync as sync_mod
@@ -67,7 +70,19 @@ def run_pipeline(sync: bool = True) -> list[dict]:
     step("Download prices", do_prices)
     step("Download index closes", do_indices)
     step("Refresh universe", do_universe)
+    def do_ai():
+        from . import ai
+        results = ai.review_holdings(max_age_days=AI_REFRESH_DAYS, workers=4)
+        if not results:
+            return f"all reviews are under {AI_REFRESH_DAYS} days old"
+        ok = sum(r["status"] == "ok" for r in results)
+        if ok == 0:
+            raise RuntimeError(results[0]["status"])
+        return f"{ok} of {len(results)} holdings reviewed"
+
     step("Market scan", do_scan)
+    if ai_reviews:
+        step(f"AI reviews older than {AI_REFRESH_DAYS} days", do_ai)
     step("Excel workbook and exports", do_workbook)
     step("Post-market report", lambda: post_market().name)
     def do_notify():

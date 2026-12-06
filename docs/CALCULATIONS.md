@@ -129,3 +129,24 @@ like a stock that stopped trading; fundamentals-based strategies are not tested.
 ## Research action (`decisions.decide`)
 
 See the module docstring for the ordered rules. Profit or loss on the position is never an input.
+
+Without financial statements, `decisions.price_only` is used (first match wins): above your maximum
+weight -> PARTIAL PROFIT BOOKING; downtrend with a death cross in the last 30 trading days or selling
+volume -> REDUCE; downtrend -> HOLD WITH CAUTION; uptrend but stretched (RSI above 75 or 25% above the
+50-day average) -> HOLD; uptrend, 50-day above 200-day, within 5% of the 50-day average and no selling
+volume -> ADD; other uptrend -> ADD ON CORRECTION; mixed trend with a death cross or selling volume ->
+HOLD WITH CAUTION; otherwise HOLD. Price alone never produces EXIT.
+
+## Crossovers and volume (`signals.analyse`)
+
+Golden cross: 50-day average moves above the 200-day. Death cross: the reverse. "Recent" = within 30
+trading days. Approaching: 50-day within 2% below the 200-day and closer than 10 days earlier.
+Buying or selling surge: in the last 5 days, a day with volume at least 2x the average of the 20 days
+before it, on a rising or falling close. Otherwise, volume on rising days against falling days over 20
+days: 1.5x or more = heavier on rising days; 0.67x or less = heavier on falling days.
+
+## AI analyst view (`ai.review_one`)
+
+Not a calculation. Claude Code is given the price facts (not your share count or cost) and may search
+the web. Its answer is kept only if the action is one of the eight allowed, and each result, concall
+and news item is kept only if it carries a source link. Confidence defaults to Low if not stated.

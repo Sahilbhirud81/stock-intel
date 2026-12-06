@@ -1,0 +1,146 @@
+{
+ "symbol": "ANANTRAJ",
+ "company_name": "Anant Raj Limited",
+ "stock_id": "INE242C01024",
+ "reviewed_on": "2026-12-06",
+ "price_date": "2026-12-04",
+ "close_at_review": 447.8,
+ "status": "ok",
+ "action": "HOLD WITH CAUTION",
+ "confidence": "Medium",
+ "summary": "Reported numbers are still growing (Q2 FY27 profit up about 13% on revenue up about 5%, margins wider, no promoter pledge, cash roughly equal to debt), so the fall in price is not matched by a collapse in the business. But growth has slowed sharply, cash generation is weak, data-centre timelines have slipped, and the next leg depends on a Gurugram launch and capacity additions that have not yet happened. At about 2.7% of the portfolio, holding without adding is reasonable until the launch, the 63 MW ramp and the demerger show progress.",
+ "thesis": "The case for owning it is a low-debt NCR developer with about 320 acres of paid-for land, plus a data-centre and cloud business (28 MW live, 63 MW targeted by March 2027) that is to be demerged 1:1 into a separately listed Ashok Cloud. The case against is that returns on equity are only about 10%, operating profit is not converting to cash, and management has a record of pushing back data-centre and launch dates. At roughly 27 times trailing earnings the price still assumes the data-centre plan works. This is a hold, not something to average down, until delivery catches up with the plan.",
+ "reasons_for": [
+  "Q2 FY27 consolidated net profit was Rs 156.49 crore, up 13.3% year on year; H1 FY27 profit was Rs 305.68 crore, up 15.8%.",
+  "EBITDA margin widened to 29.9% from 26.6% a year earlier, the highest in eight quarters.",
+  "The balance sheet is light: borrowings of Rs 603 crore against cash of Rs 718 crore and equity of Rs 6,087 crore at 30 September 2026.",
+  "Promoters hold 57.42% with zero pledged shares as of September 2026, unchanged for four quarters; FII holding edged up to 10.96%.",
+  "Data-centre revenue is scaling: Rs 115.41 crore in Q2 and Rs 205.41 crore in H1 FY27, against Rs 177 crore for all of FY26 (as reported by a third-party deep dive).",
+  "The demerger gives shareholders one Ashok Cloud share per Anant Raj share, and banks have already given no-objection letters.",
+  "The Estate One in Sector 63A Gurugram (352 units, about 1.22 million sq ft) has RERA registration, and a second 6.38-acre project licence is expected in Q3 FY27.",
+  "Motilal Oswal kept a Buy with a Rs 710 target in August 2026 (set when the stock was Rs 606), valuing data centres at Rs 341 a share."
+ ],
+ "reasons_against": [
+  "Growth has decelerated: revenue growth has slowed from about 25% in Q1 FY26 to about 5%, and profit growth from about 38% to about 13%.",
+  "Cash conversion is weak: H1 FY27 operating cash flow was Rs 31.82 crore against Rs 194.42 crore a year earlier, inventories rose from Rs 1,058 crore to Rs 1,507 crore, and cash fell by about Rs 181 crore in six months.",
+  "Timelines have slipped: the 63 MW target moved from December 2026 to end-FY27, and a Tijori snapshot dated 18 November 2026 says both data-centre timing and a key housing phase date have slipped.",
+  "The Estate One was expected by Motilal Oswal to launch in Q2 FY27, but as of early November it was still described as 'in the process of launch'.",
+  "Returns are modest for the valuation: ROE about 10% and ROCE about 8-9%, against about 27 times trailing earnings and 2.7 times book.",
+  "The Enforcement Directorate searched the Delhi office in April 2026; the company said no violation was alleged, but a later analysis describes the matter as unresolved.",
+  "A third-party deep dive flags related-party loans of about Rs 817 crore in FY26 and a loss on the Roseland Buildtech stake sale.",
+  "The residential pipeline is concentrated in Sector 63A Gurugram, where luxury demand is reported to be moderating and NCR sales fell about 9% year on year in Q2 2026."
+ ],
+ "what_would_change_this_view": [
+  "More positive: The Estate One launches with strong bookings and FY27 pre-sales track near the Rs 2,900-3,000 crore that brokers expect.",
+  "More positive: 63 MW is live and billing by March 2027, with data-centre revenue continuing to step up each quarter.",
+  "More positive: SEBI and exchange no-objections and NCLT filing for the demerger arrive, with a record date in sight.",
+  "More positive: operating cash flow turns clearly positive as collections catch up with construction spend.",
+  "More negative (move to REDUCE): another pushback of the 63 MW date or the Gurugram launch, or a quarter of falling profit.",
+  "More negative: any adverse ED action, promoter pledging or stake sale, or a sharp rise in borrowings or related-party loans.",
+  "More negative: clear evidence of a Gurugram luxury housing downturn in the company's own bookings."
+ ],
+ "sector_view": "NCR housing is cooling from a strong run: one analysis cites Colliers on moderating Gurugram luxury demand and a 9% year-on-year fall in NCR residential sales in Q2 2026, with developers offering easier payment plans. A results aggregator puts median revenue growth for listed real-estate peers at -6.1% in Q2 FY27, so Anant Raj's +4.9% is better than the sector. Data-centre demand in India remains a growth theme, but it is capital-heavy and competitive, with larger operators such as NTT, Sify, STT, Nxtra and CtrlS.",
+ "data_gaps": [
+  "I found no written transcript or summary of the Q2 FY27 earnings call; one Substack headline suggests a call on 2 November 2026 but I could not confirm it was Anant Raj's. The concall field is therefore null, and management commentary above comes from the results filing as reported by media.",
+  "I did not read the BSE/NSE filings or the company's investor presentation directly; the company investor page returned an error. All results figures come from secondary summaries of the filing.",
+  "No Q2 FY27 pre-sales, collections or bookings figures were found, and there is no formal management pre-sales guidance; the Rs 2,930 crore FY27 figure is a broker estimate.",
+  "Segment profit for real estate and data centres in Q2 FY27 was not found; data-centre utilisation and customer contracts were also not found.",
+  "I could not confirm whether The Estate One has formally launched or what bookings it has taken as of December 2026.",
+  "No specific news event was found that explains the roughly 24% fall over the last three months.",
+  "A reported Nomura target-price cut in June 2026 (citing slower cloud ramp-up and project delays) and a Value Research article on execution delays could not be opened, so they are not relied on.",
+  "The current status of the ED matter and the company's 25 April 2026 clarification were seen only in search summaries, not on a page I opened.",
+  "Sources conflict on the post-demerger structure (the parent retaining about 51% of Ashok Cloud versus other shareholding figures); no record date or listing date was found.",
+  "An Infomerics credit-rating change was mentioned in one summary, but the wording was ambiguous and it was not verified."
+ ],
+ "latest_results": {
+  "period": "Q2 FY27 (quarter ended 30 September 2026), consolidated; announced 28 October 2026",
+  "headline": "Revenue from operations Rs 661.53 crore and net profit Rs 156.49 crore; EPS Rs 4.36 against Rs 4.02 a year earlier. H1 FY27 revenue Rs 1,292.93 crore and profit Rs 305.68 crore.",
+  "revenue_growth_yoy": "+4.9% (Rs 661.53 crore vs Rs 630.79 crore); H1 +5.7%",
+  "profit_growth_yoy": "+13.3% (Rs 156.49 crore vs Rs 138.18 crore); H1 +15.8%",
+  "margin_comment": "EBITDA of Rs 197.95 crore, up 17.9%, with margin at 29.9% against 26.6% a year earlier. The company's own presentation shows 31.72% because it includes other income. Depreciation is rising as data-centre assets come on line.",
+  "source_url": "https://marketping.in/news/anant-raj-q2-fy27-results"
+ },
+ "concall": null,
+ "news": [
+  {
+   "date": "2026-12-06",
+   "type": "Analyst rating",
+   "headline": "MarketsMOJO keeps a Sell rating (last updated 9 October 2026), citing expensive valuation, flat financial trend and negative annual operating cash flow of Rs 181.79 crore",
+   "impact": "Negative: an algorithmic rating, but its cash-flow and valuation points match the filing data.",
+   "source_name": "MarketsMOJO",
+   "source_url": "https://marketsmojo.com/news/stock-recommendation/anant-raj-ltd-is-rated-sell-by-marketsmojo-4285247"
+  },
+  {
+   "date": "2026-11-18",
+   "type": "Execution update",
+   "headline": "Tijori snapshot says data-centre timing and a key housing phase date have both slipped; 63 MW now guided for FY27-end after a push from December 2026; Rs 573 crore of the QIP still unused",
+   "impact": "Negative: repeated date slippage weakens confidence in the 117 MW and 357 MW targets, though unused QIP cash is a cushion.",
+   "source_name": "Tijori Finance",
+   "source_url": "https://www.tijorifinance.com/company/anant-raj-limited/"
+  },
+  {
+   "date": "2026-11-03",
+   "type": "Investor meetings / launch status",
+   "headline": "Company to hold analyst and institutional investor meetings in Mumbai on 4 November; Sector 63A luxury project still described as 'in the process of launch'",
+   "impact": "Neutral: routine meetings, but the launch had not happened more than two months after RERA registration.",
+   "source_name": "RealtyPromoo",
+   "source_url": "https://realtypromoo.com/news/anant-raj-investor-meetings-signal-confidence-ahead-of-gurugram-launch"
+  },
+  {
+   "date": "2026-10-29",
+   "type": "Data-centre partnership",
+   "headline": "Anant Raj Cloud Singapore signs MoU with the Government of Haryana and Orange Business Services Singapore; AI-enabled services planned to begin in FY27",
+   "impact": "Neutral to mildly positive: it is a non-binding MoU and terms with Orange are not finalised.",
+   "source_name": "Kalkine",
+   "source_url": "https://www.kalkine.co.in/article/real-estate/anant-raj-nse-anantraj-q2-fy27-profit-moves-higher-as-data-centre-push-and-gurugram-launch-take-shape"
+  },
+  {
+   "date": "2026-10-28",
+   "type": "Results",
+   "headline": "September-quarter profit rises 13%; stock at Rs 463.50, down about 29% in a year against a 9% fall in the BSE 500, at about 29 times trailing earnings",
+   "impact": "Neutral: steady but slower growth, and the stock dipped slightly on the day.",
+   "source_name": "DSIJ",
+   "source_url": "https://insights.dsij.in/dsijarticledetail/anant-rajs-september-quarter-profit-rises-13-per-cent-as-cloud-expansion-moves-offshore-60197"
+  },
+  {
+   "date": "2026-09-30",
+   "type": "Shareholding",
+   "headline": "Promoter holding unchanged at 57.42% with zero pledge; FII 10.96%, mutual funds 3.08%",
+   "impact": "Positive: no pledging or promoter selling in the last four quarters. The drop from about 60% happened in October 2025, which coincides with the QIP (my inference: dilution, not selling).",
+   "source_name": "Trendlyne",
+   "source_url": "https://trendlyne.com/equity/share-holding/78/ANANTRAJ/latest/anant-raj-ltd/"
+  },
+  {
+   "date": "2026-08-20",
+   "type": "Regulatory approval",
+   "headline": "Haryana RERA registers The Estate One, Sector 63A Gurugram (about 1.22 million sq ft on 5.09 acres)",
+   "impact": "Positive: clears the project for marketing and bookings, though the launch was still pending in November.",
+   "source_name": "RealtyPromoo",
+   "source_url": "https://realtypromoo.com/news/anant-raj-investor-meetings-signal-confidence-ahead-of-gurugram-launch"
+  },
+  {
+   "date": "2026-08-11",
+   "type": "Broker note",
+   "headline": "Motilal Oswal reiterates Buy with target Rs 710 after Q1 FY27; expects FY27 pre-sales of Rs 2,930 crore and 63 MW by FY27-end",
+   "impact": "Positive, but dated: the target was set at Rs 606 and assumed a Q2 FY27 launch of The Estate One that has not been confirmed.",
+   "source_name": "DSIJ (summary of MOFSL report)",
+   "source_url": "https://insights.dsij.in/markets/reports/report-details/anant-raj-ltd/45136"
+  },
+  {
+   "date": "2026-07-21",
+   "type": "Demerger",
+   "headline": "Board approves composite scheme to demerge the data-centre and cloud business into Ashok Cloud; shareholders to get one share for each share held",
+   "impact": "Positive in intent, as it gives a separate listing for the data-centre business; timing is uncertain because SEBI, exchange and NCLT approvals are pending.",
+   "source_name": "Business Today",
+   "source_url": "https://www.businesstoday.in/markets/stocks/story/anant-raj-demerger-explained-focus-on-data-centre-business-what-will-shareholders-get-544363-2026-07-22"
+  },
+  {
+   "date": "2026-04-24",
+   "type": "Regulatory / governance",
+   "headline": "ED reported to have searched Anant Raj's Delhi office under the money-laundering law; stock fell about 9% to Rs 465 and exchanges sought clarification",
+   "impact": "Negative: older than six months but still open. A later deep dive (1 October 2026) calls it unresolved; I found no report of charges.",
+   "source_name": "Multibagg",
+   "source_url": "https://www.multibagg.ai/market-pulse/articles/anant-raj-stock-ed-raid-cmocxrd6dvasypl0j8wpi7924"
+  }
+ ]
+}

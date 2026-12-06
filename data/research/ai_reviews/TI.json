@@ -1,0 +1,130 @@
+{
+ "symbol": "TI",
+ "company_name": "Tilaknagar Industries Limited",
+ "stock_id": "INE133E01013",
+ "reviewed_on": "2026-12-06",
+ "price_date": "2026-12-04",
+ "close_at_review": 548.9,
+ "status": "ok",
+ "action": "HOLD",
+ "confidence": "Medium",
+ "summary": "Tilaknagar is mid-way through absorbing the debt-funded Imperial Blue acquisition: sales and operating profit have nearly tripled, but reported net profit fell about 58% in the September 2026 quarter because of interest, integration costs and input inflation. The brands are gaining share and management has kept its margin and debt-reduction targets, but cash flow was negative in the first half and about Rs 550 crore is overdue from Telangana. With the stock up roughly 16% in a month and trailing earnings negative, the position at about 3.5% of the portfolio is worth keeping but I would not add until profit and cash flow start to follow sales.",
+ "thesis": "The case for owning it is that Tilaknagar is now a scaled national spirits company: it leads in brandy with Mansion House and owns Imperial Blue, described as India's third-largest whisky by volume. Management targets a 16-18% EBITDA margin and net debt below 1x EBITDA by FY29. The case against is that this is a leveraged integration story where the payoff is still mostly a forecast. Net debt is Rs 2,074 crore against quarterly EBITDA of Rs 148 crore, which is about 3.5x on my own annualised arithmetic. Reported profit is thin, first-half operating cash flow was negative, and margins depend on state governments granting price increases while glass and ENA costs are rising. Promoters hold only about 31.6% and part of that is pledged. Holding lets the owner take part if the integration works; adding now would mean paying for results not yet delivered.",
+ "reasons_for": [
+  "Q2 FY27 net revenue was Rs 1,035 crore, up 173% YoY, and EBITDA was Rs 148 crore, up 146%, with volumes up 160% after the Imperial Blue consolidation.",
+  "The brands are healthy: secondary volumes rose 8.5% QoQ for Imperial Blue and 7.1% for Mansion House Brandy, and Imperial Blue gained share in 17 states.",
+  "Karnataka delivered Imperial Blue's highest-ever quarterly volumes, and Tamil Nadu brandy is recovering (Mansion House Reserve up over 25% QoQ in September 2026).",
+  "Management kept its targets: 16-18% EBITDA margin by FY29, mid-teens volume growth beyond FY27, and net debt below the March 2026 level by March 2027.",
+  "Integration costs are fading: exceptional costs are about Rs 10-11 crore a quarter for two more quarters, with no transition-service fees expected in FY28.",
+  "Crisil upgraded the long-term rating to A with a Positive outlook from A minus/Stable on 26 November 2026, which points to improving credit quality.",
+  "FII and DII holdings both rose in the September 2026 quarter, and HDFC Securities had a Buy with a Rs 700 target in October 2026.",
+  "The price trend is supportive: the stock is above its 50-day and 200-day averages, with heavier volume on rising days and an RSI of about 58, which is not overbought."
+ ],
+ "reasons_against": [
+  "Reported consolidated net profit fell 57.7% YoY to about Rs 22 crore in Q2 FY27; the Rs 66-68 crore figure in the call summary is an adjusted number, and I could not confirm what it excludes.",
+  "Trailing 12-month EPS is negative (about -Rs 1.45 per an aggregator) after losses in Q3 and Q4 FY26, so the roughly Rs 13,600 crore market value rests on future earnings.",
+  "Leverage is high: gross debt was Rs 2,202 crore and net debt Rs 2,074 crore at 30 September 2026, with quarterly finance costs of about Rs 69 crore.",
+  "Operating cash flow was negative in H1 FY27, with about Rs 550 crore overdue from Telangana and working capital days up to around 65.",
+  "Glass and ENA inflation cost about Rs 25 crore a quarter (roughly 250 bps of gross margin), ENA was rising at quarter-end, and price relief depends on state-by-state negotiations.",
+  "Overall volume grew only about 2% QoQ, and the legacy business excluding Imperial Blue is guided to only mid-to-high single-digit growth in FY27.",
+  "Promoter holding is low at about 31.6% with about 12.4% of it pledged, and promoters have a lender covenant to keep at least 26%.",
+  "Media reports mention an auditor's qualified conclusion on impairment assessment of the ENA plant."
+ ],
+ "what_would_change_this_view": [
+  "More positive: net debt actually falls below the March 2026 level (about Rs 1,911 crore) by March 2027, and operating cash flow turns positive.",
+  "More positive: Telangana overdue receivables are collected, and price increases come through in Telangana and Andhra Pradesh.",
+  "More positive: EBITDA margin moves from about 14% towards 16% and reported (not adjusted) net profit grows for two quarters in a row.",
+  "More negative: Imperial Blue slips below the roughly 2 million cases a month run-rate or loses market share.",
+  "More negative: promoter pledging rises, promoter holding nears the 26% covenant floor, or the company raises more debt or makes another large acquisition before deleveraging.",
+  "More negative: an adverse excise or policy change in Karnataka, Telangana, Andhra Pradesh or Tamil Nadu, or the auditor qualification turns into an actual impairment charge.",
+  "More negative: the price breaks below the 200-day average (about Rs 483) together with a weak Q3 FY27 result; that would justify moving to HOLD WITH CAUTION or REDUCE."
+ ],
+ "sector_view": "From these sources, the sector picture for Indian spirits is mixed. Premiumisation and share gains by established brands support volume and price-mix, and Karnataka and Tamil Nadu trends were favourable for Tilaknagar. Against that, glass and ENA costs are rising, pricing is controlled state by state, and state corporations such as Telangana's pay slowly. Listed peers trade at high earnings multiples (about 58-107x per the aggregator page), so the sector is not cheap and leaves little room for disappointment. I did not find an independent industry-level report in this search, so this view comes mainly from company commentary.",
+ "data_gaps": [
+  "I did not open the BSE/NSE results filing, the investor presentation or the official call transcript; figures come from financial media and a GuruFocus summary syndicated on Yahoo Finance, some of it machine-generated.",
+  "The gap between reported net profit (about Rs 22 crore) and management's adjusted PAT (Rs 66-68 crore) is not reconciled in the sources I read; it probably reflects exceptional and acquisition-related items.",
+  "The promoter pledge level is uncertain: one aggregator shows 12.40% of promoter holding pledged at September 2026, while search results cited an older note claiming about 94%, which I did not open. Check the exchange shareholding pattern.",
+  "The auditor's qualified conclusion on the ENA plant is mentioned in media, but I did not read the wording or the amount involved.",
+  "I did not read Crisil's rating rationale, so I have no rated debt amounts or agency leverage metrics.",
+  "Two exchange filings dated 4 December 2026 (a general update and an analyst/investor meet intimation) are listed on an aggregator, but I did not read them.",
+  "I found no news in the last six months on excise policy changes, regulatory action or capacity expansion beyond what management said on the call.",
+  "The HDFC Securities view was read through a media summary, not the report, and the status of promoter warrant conversion is unconfirmed.",
+  "The leverage multiple of about 3.5x is my own arithmetic from one quarter's EBITDA annualised, not a company-reported figure."
+ ],
+ "latest_results": {
+  "period": "Q2 FY27 (quarter ended 30 September 2026), results released 30 October 2026",
+  "headline": "Net revenue Rs 1,035 crore and EBITDA Rs 148 crore after the Imperial Blue consolidation; reported consolidated net profit fell to about Rs 22 crore from about Rs 53 crore a year earlier, per a separate report (https://www.whalesbook.com/news/English/brokerage-reports/Tilaknagar-Industries-Q2-Profit-Falls-58percent-on-High-Integration-Costs/6ae84e1f4fc30694db575f14).",
+  "revenue_growth_yoy": "+173% net revenue (Rs 1,035 crore); gross revenue including excise was reported as about Rs 2,437 crore, up about 172%",
+  "profit_growth_yoy": "Reported consolidated net profit -57.7% (about Rs 22.3 crore vs Rs 52.7 crore); management's adjusted PAT was Rs 68 crore, +30%; EBITDA +146%",
+  "margin_comment": "EBITDA margin was 14.3% (14.1% adjusted for subsidy). Subsidy-adjusted gross margin was 41.8% against 42.1% in Q1. Management said inflation in glass and ENA cost about Rs 25 crore, and that EBITDA margin would have been about 16.5% without it. Exceptional integration costs were about Rs 11 crore and finance costs about Rs 69 crore.",
+  "source_url": "https://finance.yahoo.com/markets/stocks/articles/tilaknagar-industries-ltd-bom-507205-030454571.html"
+ },
+ "concall": {
+  "quarter": "Q2 FY27",
+  "date": "2026-10-31",
+  "highlights": [
+   "Imperial Blue is running near 2 million cases a month, and management reiterated double-digit growth for the brand in FY27.",
+   "Secondary volumes rose 8.5% QoQ for Imperial Blue and 7.1% for Mansion House Brandy; Prestige & Above share rose 100 bps for Imperial Blue and 70 bps for the company.",
+   "Net inflation cost about Rs 25 crore in each of Q1 and Q2, roughly 250 bps of gross margin, from glass, packaging and ENA.",
+   "Exceptional costs of Rs 10-11 crore a quarter are expected in Q3 and Q4 FY27; no transition-service (TSMA) fees are expected in FY28, and the last state transitions by end-FY27.",
+   "About Rs 550 crore is overdue from Telangana; net working capital is around 65 days, and H1 operating cash flow was negative.",
+   "Price increases were taken in Assam and Meghalaya, with Arunachal Pradesh underway and talks active in Telangana and Andhra Pradesh; about 200 bps of price-mix is guided.",
+   "Tamil Nadu premium brandy is at under 0.5 million cases against about 3 million at peak, and early ordering changes are positive.",
+   "The company is investing Rs 22 crore for a 30% stake in Black Tiger Distilleries (tequila); luxury brand Samsara grew 50% in H1."
+  ],
+  "guidance": "For FY27, management guided high single-digit to low double-digit volume growth for the combined business, and mid-to-high single-digit for the business excluding Imperial Blue. Beyond FY27 it guided mid-teens volume growth and mid-to-high-teens revenue growth. It targets a 16-18% consolidated EBITDA margin by FY29, net debt-to-EBITDA below 1x by March 2029, and net debt below the March 2026 level by March 2027.",
+  "order_book": "Not applicable; this is a consumer spirits business with no order book. The nearest equivalent is the Imperial Blue run-rate of about 2 million cases a month.",
+  "risks_mentioned": "The written summary lists glass, packaging and ENA inflation, with ENA possibly staying elevated. It also lists the timing of state price approvals, negative H1 operating cash flow, Telangana's roughly six-month payment cycle with about Rs 550 crore overdue, two more quarters of exceptional costs, and slower growth in the legacy portfolio.",
+  "source_url": "https://finance.yahoo.com/markets/stocks/articles/tilaknagar-industries-ltd-bom-507205-030454571.html"
+ },
+ "news": [
+  {
+   "date": "2026-11-26",
+   "type": "Credit rating",
+   "headline": "Crisil upgrades Tilaknagar's long-term rating to A with Positive outlook, from A minus/Stable, citing the Imperial Blue integration",
+   "impact": "Positive: an independent agency sees an improved financial position after the acquisition, which should help refinancing costs. The article gives no debt figures.",
+   "source_name": "Business Upturn",
+   "source_url": "https://businessupturn.com/business/tilaknagar-industries-upgraded-to-crisil-a-from-crisil-a-minus-outlook-revised-to-positive-on-imperial-blue-integration/"
+  },
+  {
+   "date": "2026-11-06",
+   "type": "Concall commentary",
+   "headline": "Tilaknagar holds 14.3% margin despite a Rs 25 crore inflation hit; FY29 margin target of 16-18% kept",
+   "impact": "Neutral: operations are holding up and the targets stand, but input costs are rising and the margin recovery is still a forecast.",
+   "source_name": "Multibagg",
+   "source_url": "https://www.multibagg.ai/market-pulse/articles/tilaknagar-industries-q2-margin-inflation-concall-cmw4tgrb70054u02r4frn3epj"
+  },
+  {
+   "date": "2026-11-02",
+   "type": "Results",
+   "headline": "Q2 reported net profit falls 57.7% to about Rs 22 crore on integration costs, finance costs of about Rs 69 crore and input inflation",
+   "impact": "Negative: the bottom line is far weaker than the sales growth suggests because of debt servicing and inflation, though the article says brokerages see it as expansion-related, not weak demand.",
+   "source_name": "Whalesbook",
+   "source_url": "https://www.whalesbook.com/news/English/brokerage-reports/Tilaknagar-Industries-Q2-Profit-Falls-58percent-on-High-Integration-Costs/6ae84e1f4fc30694db575f14"
+  },
+  {
+   "date": "2026-10-30",
+   "type": "Results / audit",
+   "headline": "Q2 FY27 results: revenue surges, profit falls to Rs 22 crore; article flags the auditor's qualified conclusion on ENA plant impairment assessment",
+   "impact": "Negative: the profit decline and an audit qualification are both governance and earnings-quality watch points.",
+   "source_name": "Whalesbook",
+   "source_url": "https://www.whalesbook.com/corporate-news/English/consumer-products/Tilaknagar-Industries-Q2-Profit-Falls-to-Rs-22-Crore-Revenue-Surges/6ae49bbcc6c6dccbb90d22ae"
+  },
+  {
+   "date": "2026-10-06",
+   "type": "Brokerage view",
+   "headline": "HDFC Securities sets a Rs 700 target with a Buy rating; expects net debt of about Rs 1,700 crore by March 2027 via cash generation and promoter warrant conversion",
+   "impact": "Positive: the brokerage is constructive on Imperial Blue-led growth, though it flags promoter pledges, auditor qualifications and state policy risk. A target is an opinion, not an assurance.",
+   "source_name": "Whalesbook",
+   "source_url": "https://www.whalesbook.com/news/English/brokerage-reports/Tilaknagar-Industries-HDFC-Securities-Sets-indian-rupee700-Target/6ac4a3cc5aacb956d08d7b94"
+  },
+  {
+   "date": "2026-09-30",
+   "type": "Shareholding / pledge",
+   "headline": "September 2026 shareholding: promoters 31.62% with 12.40% of that pledged; FII 17.29% (+0.41 pts), DII 8.14% (+1.87 pts)",
+   "impact": "Neutral: institutional buying is a positive, but low promoter holding with pledged shares is a standing risk.",
+   "source_name": "Krore.in",
+   "source_url": "https://krore.in/stocks/ti-share-price"
+  }
+ ]
+}

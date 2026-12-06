@@ -7,9 +7,18 @@ from __future__ import annotations
 
 import pandas as pd
 
-from . import portfolio, prices, technicals, universe
+from . import portfolio, prices, signals, technicals, universe
 
 ACTION_PLACEHOLDER = "Not yet assessed"
+SECTOR_FILE = portfolio.DATA_DIR / "holdings_sector.csv"
+
+
+def load_sectors() -> dict:
+    """symbol -> (sector, business). Assigned by hand from each company's main business."""
+    if not SECTOR_FILE.exists():
+        return {}
+    t = pd.read_csv(SECTOR_FILE, dtype=str)
+    return {r.supplied_symbol: (r.sector, r.business) for r in t.itertuples()}
 
 
 def build() -> pd.DataFrame:
@@ -45,6 +54,7 @@ def build() -> pd.DataFrame:
             row["unrealized_pl"] = row["market_value"] - row["invested"]
             row["unrealized_return_pct"] = row["unrealized_pl"] / row["invested"] * 100
             row["trend"] = technicals.trend_label(snap)
+            row.update(signals.analyse(adjusted))
         row["recommended_action"] = ACTION_PLACEHOLDER
         rows.append(row)
     df = pd.DataFrame(rows)
@@ -73,9 +83,11 @@ def analyse(df: pd.DataFrame | None = None) -> tuple[pd.DataFrame, dict]:
         sec = sectors.analyse(indices.load(), sectors.breadth(scan_df, indices.load_industry()))
         sector_scores = sec.dropna(subset=["industry"]).set_index("industry")["momentum_score_of_45"].to_dict()
     detail, extra = {}, []
+    sector_of = load_sectors()
     for row in df.to_dict("records"):
         sid = row["stock_id"]
         ind = industry.get(row["isin"])
+        sector, business = sector_of.get(row["supplied_symbol"], (ind or "Not classified", None))
         a = annual[annual["stock_id"] == sid] if len(annual) else annual
         q = quarterly[quarterly["stock_id"] == sid] if len(quarterly) else quarterly
         m = flags = sc = None
@@ -87,7 +99,8 @@ def analyse(df: pd.DataFrame | None = None) -> tuple[pd.DataFrame, dict]:
         d = decisions.decide(row, m, flags or [], sc, row.get("weight_pct"), cfg["maximum_stock_allocation_pct"])
         detail[sid] = {"metrics": m, "red_flags": flags, "score": sc, "decision": d, "industry": ind}
         extra.append({
-            "industry": ind, "technical_score": tech_scores.get(sid),
+            "industry": ind, "sector": sector, "business": business, "action_basis": d.get("basis"),
+            "technical_score": tech_scores.get(sid),
             "fundamental_score": sc["fundamental_score"] if sc else None,
             "overall_score": sc["overall_score"] if sc else None,
             "red_flag_count": len(flags) if flags is not None else None,

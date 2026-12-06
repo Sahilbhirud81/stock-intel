@@ -21,9 +21,38 @@ run only while that PC is on.
 - Interactive app (price charts, more filters): `scripts\start_app.ps1` starts it and opens
   http://localhost:8501. It runs only while its window is open.
 
-## Getting research actions (BUY / ADD / HOLD / EXIT)
+## Two opinions on every holding
 
-Every holding shows WAIT until its financial statements are loaded. To load them:
+1. Chart-rule action. Fixed rules on price, the 50 and 200-day averages, golden and death crosses and
+   volume. Always available. It has not looked at the business unless financial statements are loaded.
+2. AI analyst view. `ai-review` gives the AI the stored price facts and lets it search the web for the
+   latest results, concall reports, order wins and news. It returns BUY MORE, ACCUMULATE ON DIPS, HOLD,
+   HOLD WITH CAUTION, BOOK PARTIAL PROFIT, REDUCE, EXIT or WAIT with reasons for and against, what would
+   change the view, and a source link for each item. Items without a link are dropped.
+
+`ai-review` reviews all holdings (about 40 minutes); `ai-review GLAND KMEW` reviews just those.
+`daily-report` refreshes reviews older than 7 days (`--no-ai` skips that). It uses Claude Code's login
+on this PC, so it counts against your Claude usage.
+
+The AI view is an opinion built from public web pages. It can be wrong or out of date, it has not
+listened to any call, and it does not know your cash, goals or tax position. When the two opinions
+disagree, read the reasons before doing anything. Nothing is guaranteed and no order is placed.
+
+## Crossovers and volume
+
+The "Crossovers & Volume" tab of the dashboard lists, for your holdings and the whole market: golden
+crosses (50-day average moving above the 200-day) in the last 30 trading days, stocks close to one,
+death crosses, and buying surges (a rising day on at least twice normal volume).
+
+## Sector of each holding
+
+`data\portfolio\holdings_sector.csv` holds the sector and line of business of each holding, assigned
+from the company's main business (it is not an exchange classification). Edit it if you disagree, and
+add a row when you buy a new stock.
+
+## Loading financial statements (improves both opinions)
+
+The chart-rule action checks the business only once statements are loaded. To load them:
 
 1. Log in to screener.in, open the company page, click "Export to Excel".
 2. Save the file into `inbox\screener\`, named with the NSE symbol, for example `GLAND.xlsx`.

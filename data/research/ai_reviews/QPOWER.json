@@ -1,0 +1,123 @@
+{
+ "symbol": "QPOWER",
+ "company_name": "Quality Power Electrical Equipments Limited",
+ "stock_id": "INE0SII01026",
+ "reviewed_on": "2026-12-06",
+ "price_date": "2026-12-04",
+ "close_at_review": 1712.4,
+ "status": "ok",
+ "action": "HOLD",
+ "confidence": "Medium",
+ "summary": "The business is performing strongly: Q2 FY27 profit rose about 80%, margins widened, the order book crossed Rs 2,000 crore and a Rs 570 crore institutional placement has just strengthened the balance sheet. But the share price has more than doubled in a year and sits near its 52-week high, management has itself flagged a tougher Q3, and a large part of profit belongs to minority partners in the subsidiaries. Keep the existing 4.5% position, but do not add at this price; consider adding only on a meaningful correction and after Q3 numbers show the factory transition went smoothly.",
+ "thesis": "Quality Power makes high-voltage grid equipment: reactors/coils, instrument transformers through Mehru, power electronics and power conversion systems through Endoks in Türkiye, and now insulators through Winwin. Demand comes from HVDC, grid upgrades, battery storage and data-centre interconnects, and management describes supply as tight. The case for owning it is a reported order book of over Rs 2,000 crore against roughly Rs 550 crore of first-half revenue, new capacity just commissioned at Sangli and in Türkiye, margins near 28-29%, and unpledged promoters holding about 74%. The case against is that the price already assumes much of this. On my own rough arithmetic (about 8.14 crore shares at Rs 1,712 against first-half profit of Rs 110 crore annualised), the stock trades at around 60 times earnings before deducting minority interests. Growth also depends on ramping two new factories, integrating an acquisition and funding heavy working capital all at once. This is a good business at a full price, so I would hold it but not chase it.",
+ "reasons_for": [
+  "Q2 FY27 revenue was Rs 294 crore, up 34.1% year on year, and consolidated profit after tax was Rs 63.33 crore, up 80.1%.",
+  "EBITDA margin widened to 28.6% from 22.5% a year earlier.",
+  "First-half FY27 revenue was about Rs 550 crore (up 33.2%) and profit after tax Rs 110.05 crore (up 52.4%).",
+  "The consolidated order book is about Rs 2,010 crore excluding Winwin, and management expects 95%+ of it to execute within 15-18 months.",
+  "Management confirmed a target of at least about 50% revenue growth for FY28, according to written call summaries.",
+  "The Sangli coil factory (reactors up to 1,050 kV) and the power conversion system factory in Niğde, Türkiye have both started operations.",
+  "The QIP raised about Rs 570 crore at Rs 1,458.76 per share from investors including Norway's Government Pension Fund Global and ICICI Prudential funds; dilution was modest, with shares outstanding rising from 7.74 crore to 8.14 crore.",
+  "Promoter holding has been steady at 73.91% with no pledged shares as of September 2026."
+ ],
+ "reasons_against": [
+  "Valuation is rich: by my own rough calculation the stock trades at around 60 times annualised first-half profit, before deducting the minority share of profit.",
+  "The stock is up 133% in one year and 68% in six months, and sits about 2% below its 52-week high and about 14% above its 50-day average, so there is little margin of safety for new buying.",
+  "Management said Q3 FY27 would be 'a tough time' at Quality Power because of the factory and workforce transition, and Q4 will include lower-margin battery storage projects at Endoks.",
+  "Quality Power owns only 51% of Endoks and Mehru; an analyst on the call said about two-thirds of Q2 profit came from these two, which management did not confirm, and there is no near-term plan to raise the stakes.",
+  "Working capital is rising: about Rs 300 crore of the fund-raise is earmarked for it, inventory has risen sharply, and backward integration into cables adds roughly four months to the cash cycle.",
+  "Around 99% of contracts are fixed-price, while copper, aluminium and resin costs have risen; Mehru's margin was already hurt by copper and oil.",
+  "The power conversion systems business earns only about 10-12% margin, so the group's blended margin may fall as it grows.",
+  "Execution load is heavy: two new factories, about 60 customer audits before full ramp-up, the Winwin integration, and Mehru's capacity already full with a new factory about 18 months away."
+ ],
+ "what_would_change_this_view": [
+  "More positive: Q3 FY27 results showing the Sangli transition completed without a meaningful fall in revenue or margin, and FY27 guidance raised when management revisits it.",
+  "More positive: a price correction towards the 50-day average (around Rs 1,500) or the QIP price (Rs 1,459) with the business trend intact would make adding reasonable.",
+  "More positive: large new HVDC, data-centre or coil orders that lift the standalone order book well beyond the roughly Rs 600 crore reported.",
+  "More negative: EBITDA margin slipping well below the roughly 25% level management describes as stable, or profit growth lagging revenue for more than one quarter.",
+  "More negative: working capital and inventory rising faster than sales, or a need for another equity raise soon after this one.",
+  "More negative: delays or negative surprises in the Winwin acquisition, or customer audits delaying the new factories' ramp-up.",
+  "More negative: any promoter stake sale or pledging, or the price breaking below the 200-day average on weak results."
+ ],
+ "sector_view": "Based only on what management said on the call, demand for high-voltage transmission equipment is strong. Management estimates global high-voltage insulator demand at about four times supply, describes global capacity as full, and sees opportunity with Hitachi and Siemens in HVDC after GE Vernova's purchase of its largest competitor, Trench. Constraints are on the supply side: capacity, long procurement lead times and metal prices. I did not find an independent sector report in this search, so this is the company's view rather than a verified industry assessment.",
+ "data_gaps": [
+  "The official transcript filed on BSE (dated 7 November 2026) returned an access error, so the call details come from two automated third-party summaries (GuruFocus and Gloom), which carry their own disclaimers about possible errors.",
+  "The two call summaries disagree on the group's stable margin guidance (about 20% versus about 25%); I could not resolve this against the official transcript.",
+  "I did not read the results filing itself, so the split of profit between owners and minority interests, and the balance sheet, cash flow, debt and working-capital days, are not verified.",
+  "A full order book breakdown by entity was not found in the pages I read; a search snippet suggesting a breakdown could not be confirmed.",
+  "The specific FY27 revenue or profit guidance numbers were not found, only that guidance is 'unchanged'.",
+  "Winwin's historical revenue and profit and the completion status of the acquisition as of early December 2026 were not found.",
+  "The valuation figure of around 60 times earnings is my own rough calculation from sourced share count and first-half profit, not a published figure, and it ignores minority interest.",
+  "Post-QIP shareholding, including the diluted promoter percentage, has not yet been published in the sources I read.",
+  "No broker research reports or target prices were found or used.",
+  "The page reporting the QIP opening (ScanX) could not be opened; QIP details are from Kotak Neo."
+ ],
+ "latest_results": {
+  "period": "Q2 FY27 (quarter ended 30 September 2026), consolidated",
+  "headline": "Revenue up 34% to Rs 294 crore and profit after tax up 80% to Rs 63.33 crore; order book about Rs 2,010 crore.",
+  "revenue_growth_yoy": "+34.1% (revenue Rs 294 crore; call summaries cite revenue from operations of Rs 285.45 crore, so the Rs 294 crore figure probably includes other income)",
+  "profit_growth_yoy": "+80.1% (consolidated profit after tax Rs 63.33 crore against about Rs 35 crore; includes the minority share)",
+  "margin_comment": "EBITDA rose 70.3% to Rs 84 crore and the EBITDA margin widened to 28.6% from 22.5% a year earlier. Management expects some pressure ahead from higher depreciation on two new factories and lower-margin battery storage projects.",
+  "source_url": "https://www.tradingview.com/news/cnbctv:89e99fc8c094b:0/"
+ },
+ "concall": {
+  "quarter": "Q2 FY27",
+  "date": "2026-11-02",
+  "highlights": [
+   "The consolidated order book crossed Rs 2,000 crore for the first time, excluding Winwin.",
+   "The coil business order book is about Rs 600 crore against about Rs 220 crore of coil revenue last year, with Rs 200-500 crore of further intake expected in the coming months.",
+   "Mehru's order book is above Rs 600 crore against about Rs 315 crore last year and its current capacity is full; a capex plan is expected in 3-6 months and a new factory is about 18 months away.",
+   "The Sangli global coil factory and the Endoks power conversion system factory in Türkiye have started operations; 1 GW of the latter's 4 GW capability is already ordered.",
+   "Winwin booked about Rs 75 crore of insulator orders in two months, including 800 kV HVDC and 765 kV porcelain insulators for Indian utilities including PowerGrid.",
+   "Management described peak revenue potential of over Rs 1,500 crore for the Sangli factory and Rs 1,500-2,000 crore for the Endoks factory; these are capacity statements, not forecasts.",
+   "Planned use of QIP money: about Rs 175 crore for debt repayment and Winwin's promoters, Rs 50-70 crore for insulator capacity and about Rs 300 crore for working capital.",
+   "Endoks and Mehru are 51% owned; Mehru has a put and call option after 7 years, and management called buying out the rest of Endoks capital misallocation."
+  ],
+  "guidance": "FY27 guidance is unchanged and will be revisited at the end of Q3. For FY28, management confirmed a target of at least about 50% revenue growth and at least about Rs 200 crore of revenue from Winwin. About 95% of the order book should execute in 15-18 months. On margins, Quality Power standalone should stay above 25%, insulators about 25% and power conversion systems about 10-12%; the two written summaries disagree on the group's stable margin (one says about 20%, the other about 25%).",
+  "order_book": "About Rs 2,010 crore consolidated at 30 September 2026, excluding Winwin. Coils are about Rs 600 crore and Mehru Rs 600 crore plus (some of it not yet formally awarded); no figure was given for Endoks, and the parts do not add up to the total.",
+  "risks_mentioned": "A tough Q3 at Quality Power during the factory and workforce transition; lower-margin battery storage projects in Q4; supply-chain constraints and longer procurement lead times; rising working capital and inventory; about 60 customer audits that could delay ramp-up; capacity constraints at Mehru, power conversion systems and insulators; copper, aluminium and resin cost increases against fixed-price contracts.",
+  "source_url": "https://www.gurufocus.com/news/9228154/quality-power-electrical-equipments-ltd-nseqpower-q2-2027-earnings-call-highlights-order-book-tops-rs-2000-crore-as-pat-jumps-80"
+ },
+ "news": [
+  {
+   "date": "2026-11-28",
+   "type": "Fund raise (QIP)",
+   "headline": "Quality Power raises about Rs 570 crore through a QIP, allotting 39.07 lakh shares at Rs 1,458.76, a 5% discount to the floor price of Rs 1,535.53",
+   "impact": "Positive: it funds working capital, capacity and the Winwin deal with only about 5% dilution, and brought in long-term institutions such as Government Pension Fund Global and ICICI Prudential funds. The current price is about 17% above the issue price.",
+   "source_name": "Kotak Neo",
+   "source_url": "https://www.kotakneo.com/news/stocks/quality-power-share-price-in-focus-raises-570-crore-through-qip/"
+  },
+  {
+   "date": "2026-11-02",
+   "type": "Earnings call",
+   "headline": "Q2 FY27 call: order book tops Rs 2,000 crore, FY28 growth target of about 50% confirmed, Q3 flagged as tough",
+   "impact": "Positive overall for medium-term visibility, but Negative for the near term because management warned of a tougher Q3 and lower-margin Q4 projects.",
+   "source_name": "Gloom (automated transcript summary)",
+   "source_url": "https://gloom.sh/stocks/qpower:nse/transcripts/q2-2027"
+  },
+  {
+   "date": "2026-10-31",
+   "type": "Quarterly results",
+   "headline": "Quality Power Q2 results: revenue rises 34%, profit after tax jumps 80% to Rs 63 crore",
+   "impact": "Positive: strong growth with a much wider margin, plus new facilities commissioned and orders from Hitachi Energy India, Japan and US data-centre campuses.",
+   "source_name": "CNBC-TV18 via TradingView",
+   "source_url": "https://www.tradingview.com/news/cnbctv:89e99fc8c094b:0/"
+  },
+  {
+   "date": "2026-09-24",
+   "type": "Acquisition and fund-raise approval",
+   "headline": "Board approves acquisition of up to 100% of Winwin Speciality Insulators for up to Rs 272.34 crore (up to Rs 148.5 crore in shares, up to Rs 123.84 crore in cash) and a QIP of up to Rs 700 crore",
+   "impact": "Neutral to Positive: it adds insulators to the product range with a claimed Rs 1,000 crore negotiation pipeline, but brings integration risk and I could not find Winwin's revenue or profit to judge the price paid.",
+   "source_name": "Sahi",
+   "source_url": "https://www.sahi.com/news/quality-power-approves-272-34-crore-winwin-acquisition-and-plans-700-crore-qip"
+  },
+  {
+   "date": "2026-09-30",
+   "type": "Shareholding",
+   "headline": "Promoter holding unchanged at 73.91% with no pledged shares; FII holding 2.94% and DII holding 5.57% as of September 2026",
+   "impact": "Neutral: stable promoter holding and no pledging are reassuring. FII and DII holdings dipped slightly in the September quarter, which predates the QIP.",
+   "source_name": "Arthneeti",
+   "source_url": "https://www.arthneeti.com/stocks/quality-power-electrical-equipments-ltd/shareholding"
+  }
+ ]
+}

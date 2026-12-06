@@ -1,0 +1,131 @@
+{
+ "symbol": "ACUTAAS",
+ "company_name": "Acutaas Chemicals Limited",
+ "stock_id": "INE00FF01025",
+ "reviewed_on": "2026-12-06",
+ "price_date": "2026-12-04",
+ "close_at_review": 4179.9,
+ "status": "ok",
+ "action": "HOLD",
+ "confidence": "Medium",
+ "summary": "Acutaas reported a very strong Q2 FY27 (revenue up 42.7%, PAT up 71.4%, EBITDA margin 40.3%) and raised FY27 guidance to about 30% growth with 38-40% margins. The business trend is clearly improving, but the stock has more than doubled in a year and trades at roughly 75-78x trailing earnings, near its 52-week high. At a 4.4% weight, the owner should hold and let the business do the work; fresh buying is better kept for a meaningful correction than done at the current price.",
+ "thesis": "Own it for a pharma-intermediates and CDMO franchise that is growing fast with rising margins: management now expects CDMO revenue of Rs 1,000 crore in FY27, a year early, and targets Rs 2,000 crore by FY30. New legs (battery electrolyte additives, semiconductor chemicals in South Korea, electronic-grade chemicals) add optionality, and the balance sheet is net cash. The case against is price and visibility, not the business: at about 78x earnings a lot of this growth is already paid for, quarterly numbers are lumpy (Jun 2026 sales Rs 330 crore against Rs 433 crore in Mar 2026), management does not disclose CDMO or product-level splits, and the new businesses are unproven at scale.",
+ "reasons_for": [
+  "Q2 FY27 revenue was Rs 436.9 crore (+42.7% YoY), EBITDA Rs 176 crore (+84.6%) and PAT Rs 123.1 crore (+71.4%); H1 FY27 revenue was up 49.3% and PAT up 71%.",
+  "Gross margin rose 637 bps to 62.1% and EBITDA margin 914 bps to 40.3%; management attributed this to product mix and operating leverage, not softer raw-material prices.",
+  "FY27 guidance was raised: revenue growth to about 30% from 25%, and EBITDA margin to 38-40%.",
+  "The CDMO target of Rs 1,000 crore is now expected in FY27, a year early, with 8-10 products expected to enter revenue over the next 1-1.5 years and a new Rs 2,000 crore target by FY30.",
+  "Ankleshwar Unit 2 ran at only 30% utilisation in Q2, so there is room to grow without new capex for the FY30 CDMO target, per management.",
+  "Net cash of about Rs 300.9 crore at 30 Sep 2026, and CARE upgraded the long-term rating to AA- on 27 Nov 2026.",
+  "Promoter holding has been steady at 32.66% for four quarters, FII holding rose to 22.61% from 21.61%, and one source reports zero promoter pledging.",
+  "Price trend supports the fundamentals: the stock is above its 50 and 200 DMA, with heavier volume on rising days."
+ ],
+ "reasons_against": [
+  "Valuation is rich: P/E about 78x (Screener) and EV/EBITDA about 52x, P/BV 17.65x (MarketsMojo, 13 Nov 2026). Any growth or margin miss could cause a sharp de-rating.",
+  "The stock is up about 136% in one year and 33% in three months, sits within 2% of its 52-week high, and RSI is near 68, so near-term risk-reward for new money is weak.",
+  "Earnings are lumpy: Jun 2026 quarter sales were Rs 330 crore and profit Rs 75 crore, against Rs 433 crore and Rs 134 crore in Mar 2026.",
+  "Specialty chemicals revenue fell 20% YoY to Rs 34.9 crore, due to exiting commodity products and a temporary pause in shipments to a US customer (since resumed).",
+  "Working capital days rose to 115 from 99 in Q1 FY27.",
+  "Management does not disclose CDMO, product or battery-chemical revenue splits, so concentration in a few molecules or customers cannot be checked.",
+  "New businesses are early: semiconductor chemicals only ramp in FY28, electronic-grade chemicals start in H1 FY29, and battery additive pricing is in the early double-digit dollar range, not USD 30-35.",
+  "Capex is heavy at about Rs 300 crore in FY27, with land acquisition for the next CDMO phase still to come."
+ ],
+ "what_would_change_this_view": [
+  "More positive (ACCUMULATE ON DIPS): a correction towards the 50 DMA or lower with no change in guidance, or Q3/Q4 FY27 confirming about 30% growth and 38-40% margins.",
+  "More positive: disclosed, diversified CDMO revenue, and visible revenue from battery additives and the South Korea semiconductor plant.",
+  "More cautious (BOOK PARTIAL PROFIT or REDUCE): a guidance cut, EBITDA margin slipping well below 38%, or delay in the 8-10 new CDMO products.",
+  "More cautious: working capital days continuing to rise, or net cash turning into meaningful debt as capex and land purchases build.",
+  "More cautious: promoter stake sale or pledging, or loss or pause of a key customer as happened with the US specialty-chemicals customer.",
+  "If the position grows well beyond its current share of the portfolio through price gains alone at these valuations, trimming would be reasonable."
+ ],
+ "sector_view": "From these sources alone: Acutaas's pharma-intermediate and CDMO demand is strong while its commodity-type specialty chemicals are weak, and raw-material prices have not softened. I did not find or read a separate sector report, so this is a company-level reading and not a view on the whole Indian pharma-intermediates and CDMO sector.",
+ "data_gaps": [
+  "I did not read the official BSE concall transcript or the results filing; results and call details come from secondary write-ups (GuruFocus, Multibagg.ai, Investywise).",
+  "The exact results announcement date was not confirmed; the call was on 27 Oct 2026 per GuruFocus.",
+  "Sources disagree on why working capital days rose: GuruFocus says inventory days, Multibagg.ai says debtor days.",
+  "No order book, CDMO revenue figure, customer concentration or battery-chemical revenue is disclosed in what I read.",
+  "Promoter pledge status rests on one automated MarketsMojo article saying zero pledging; not verified from the exchange shareholding filing. A search summary mentioned a 1,000-share pledge by a designated person on 2 Oct 2026, which I could not open.",
+  "A search summary mentioned completion of the 100% purchase of Enchem Ami Organics around 19 Oct 2026; I could not open a page to confirm, so it is left out of news.",
+  "The CARE upgrade and the 5 Dec subsidiary filing were read only as one-line entries on Screener; a separate search did not find a CARE press release for the upgrade.",
+  "The MarketsMojo valuation article carries inconsistent dates (13 Nov and 4 Dec 2026).",
+  "No broker reports, target prices or forward earnings estimates were read, so valuation is on trailing multiples only.",
+  "The scanx.trade news page returned a 403 error, so some news from June to September 2026 may be missing, including the Q1 FY27 call and a 26 Sep 2026 management-change filing.",
+  "No sector-level report was found or read."
+ ],
+ "latest_results": {
+  "period": "Q2 FY27 (quarter ended 30 Sep 2026), consolidated",
+  "headline": "Revenue Rs 436.9 crore, EBITDA Rs 176 crore, PAT Rs 123.1 crore; FY27 guidance raised. H1 FY27 revenue Rs 766.6 crore (+49.3%), PAT Rs 198.1 crore (+71%).",
+  "revenue_growth_yoy": "+42.7%",
+  "profit_growth_yoy": "+71.4% (PAT)",
+  "margin_comment": "Gross margin 62.1% (+637 bps), EBITDA margin 40.3% (+914 bps), PAT margin 28.2% (+472 bps); management credits product mix and operating leverage, not lower raw-material costs.",
+  "source_url": "https://www.multibagg.ai/market-pulse/articles/acutaas-chemicals-fy27-guidance-raised-concall-cmvzzqzbz008u2vpeshrehma8"
+ },
+ "concall": {
+  "quarter": "Q2 FY27",
+  "date": "2026-10-27",
+  "highlights": [
+   "Advanced pharma intermediates revenue was Rs 402 crore, up 53.1% YoY; the core business grew over 25%.",
+   "CDMO revenue of Rs 1,000 crore is now expected in FY27, a year early; the new target is Rs 2,000 crore by FY30, with the second Rs 1,000 crore expected to be more diversified.",
+   "Management cited current orders and 8-9 products expected to enter revenue over about 1.5 years as the basis for CDMO confidence.",
+   "Battery chemicals had their first quarter of commercial revenue; a third product has shipped and pilot batches of a fourth went to customers. Contracts link pricing to raw materials and exchange rates.",
+   "The South Korea semiconductor-chemicals plant was inaugurated ahead of schedule and qualification batches were submitted; FY28 is the ramp-up year, with no large FY27 commitment.",
+   "The electronic-grade chemicals plant is expected to start production in H1 FY29, with management expecting at least 3x asset turnover.",
+   "Ankleshwar Unit 2 (about Rs 330 crore invested) was at 30% utilisation, expected at about 40% by end-FY27 and peak in FY28.",
+   "Net cash was about Rs 300.9 crore at 30 Sep 2026; working capital days rose to 115 from 99."
+  ],
+  "guidance": "FY27 revenue growth raised to about 30% from 25%; FY27 EBITDA margin 38-40%. No margin guidance beyond FY27. FY27 capex about Rs 300 crore excluding R&D and land, of which about Rs 165 crore is planned for H2 (about Rs 100 crore electronic-grade chemicals, Rs 45 crore electrolyte additives phase 2, rest maintenance).",
+  "order_book": "No order book figure is disclosed. Visibility comes from the CDMO targets and the 8-10 products expected to enter revenue over the next 1-1.5 years.",
+  "risks_mentioned": "Specialty chemicals down 20% on commodity-product phase-out and a temporary US customer shipment pause (resumed); working capital days up; raw-material prices not softening; low utilisation at Ankleshwar Unit 2; battery and semiconductor ramp-up timing; no segment or product-level splits disclosed.",
+  "source_url": "https://www.gurufocus.com/news/9161237/acutaas-chemicals-ltd-bom543349-q2-2027-earnings-call-highlights-revenue-surges-427-yoy-as-ebitda-margin-expands-914-bps-to-403"
+ },
+ "news": [
+  {
+   "date": "2026-11-03",
+   "type": "Results and guidance",
+   "headline": "Acutaas Chemicals raises FY27 growth outlook to about 30% after Q2 FY27 results",
+   "impact": "Positive: growth and margin guidance were both raised on mix and operating leverage, and the CDMO target was pulled forward by a year.",
+   "source_name": "Multibagg.ai",
+   "source_url": "https://www.multibagg.ai/market-pulse/articles/acutaas-chemicals-fy27-guidance-raised-concall-cmvzzqzbz008u2vpeshrehma8"
+  },
+  {
+   "date": "2026-11-27",
+   "type": "Credit rating",
+   "headline": "CARE upgrades long-term rating to AA- and reaffirms A1+ on Rs 135 crore bank facilities",
+   "impact": "Positive: an upgrade signals a stronger balance sheet and cash flows. Read on Screener's announcement list; the underlying filing was not opened.",
+   "source_name": "Screener.in (BSE announcement listing)",
+   "source_url": "https://www.screener.in/company/ACUTAAS/consolidated/"
+  },
+  {
+   "date": "2026-11-13",
+   "type": "Price and valuation",
+   "headline": "Stock near all-time high with stretched valuations: P/E 75x, P/BV 17.65x, EV/EBITDA 52x",
+   "impact": "Neutral to Negative: strong momentum and institutions at 42.03%, but multiples are called very expensive against peers. This is an automated article.",
+   "source_name": "MarketsMojo",
+   "source_url": "https://www.marketsmojo.com/news/stocks-in-action/acutaas-chemicals-ltd-stock-hits-all-time-high-amid-robust-financial-performance-4260547"
+  },
+  {
+   "date": "2026-12-03",
+   "type": "Management change",
+   "headline": "Senior management personnel changes on 1 and 3 Dec 2026 (new AVP-Projects and GM-IT designated as SMP)",
+   "impact": "Neutral: these are below-board designation changes tied to internal reporting structure; no director or key managerial resignation was found.",
+   "source_name": "Screener.in (BSE announcement listing)",
+   "source_url": "https://www.screener.in/company/ACUTAAS/consolidated/"
+  },
+  {
+   "date": "2026-12-05",
+   "type": "Corporate structure",
+   "headline": "Filing on a subsidiary incorporation linked to 55%-owned Baba Fine Chemicals for semiconductor chemicals",
+   "impact": "Neutral: consistent with the semiconductor-chemicals push, but I only saw a one-line listing and the exact structure is unclear.",
+   "source_name": "Screener.in (BSE announcement listing)",
+   "source_url": "https://www.screener.in/company/ACUTAAS/consolidated/"
+  },
+  {
+   "date": "2026-09-30",
+   "type": "Shareholding",
+   "headline": "Promoter holding unchanged at 32.66% for four quarters; FII up to 22.61% from 21.61%, DII 19.40%",
+   "impact": "Neutral to Positive: no promoter selling in the Sep 2026 quarter and foreign holding rose, though the promoter stake is low.",
+   "source_name": "Screener.in",
+   "source_url": "https://www.screener.in/company/ACUTAAS/consolidated/"
+  }
+ ]
+}

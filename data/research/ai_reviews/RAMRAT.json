@@ -1,0 +1,143 @@
+{
+ "symbol": "RAMRAT",
+ "company_name": "Ram Ratna Wires Limited",
+ "stock_id": "INE207E01023",
+ "reviewed_on": "2026-12-06",
+ "price_date": "2026-12-04",
+ "close_at_review": 508.0,
+ "status": "ok",
+ "action": "HOLD",
+ "confidence": "Medium",
+ "summary": "The business is growing fast: Q2 FY27 consolidated revenue rose about 69% and profit about 64% year on year, helped by the new copper tubes business, and CARE moved its rating outlook to Positive. But profit has been flat for two quarters, margins are thin (EBITDA 4.6%, PAT 1.8%), borrowings and working capital are rising, and the stock trades at about 33 times earnings. Holding the existing small position is reasonable, but the evidence does not support adding more until margins and cash flow improve.",
+ "thesis": "Ram Ratna Wires is a large maker of copper winding wires that has added a second business, copper tubes and pipes for air conditioners, which reached about a quarter of revenue in H1 FY27. The reason to own it is volume growth from electrification demand and import substitution in copper tubes, with return on capital above 20%. The reason for caution is that it converts copper for a thin margin: profit after tax is under 2% of sales, growth is absorbing working capital and debt, and FY26 operating cash flow was negative on Screener's data. The current price of about 33 times earnings and 7.5 times book already assumes the growth continues. The paper loss of about 13% is not by itself a reason to sell, because the business is not deteriorating.",
+ "reasons_for": [
+  "Q2 FY27 consolidated revenue was Rs 1,962 crore, up 69% year on year, and profit after tax was Rs 35.7 crore, up 64%. H1 FY27 revenue rose 78% and profit rose 88%.",
+  "Copper tubes and pipes revenue grew 133% in H1 FY27 and rose from 19% to 25% of revenue. Coverage of the company presentation says about 70% of India's copper tubes are imported.",
+  "CARE reaffirmed the A- / A2+ ratings on 29 October 2026 and revised the outlook from Stable to Positive.",
+  "Return on capital was 25.1% and return on equity 20.9% in FY26, per coverage of the company presentation.",
+  "Secondary sources report H1 volume growth above 20% and say management expects a stronger H2. I could not confirm this in a transcript.",
+  "Promoters confirmed in an April 2026 filing that no shares were encumbered during FY26.",
+  "The price is still above the 200-day average (508 against 445), and the 50-day average has been above the 200-day since April 2026."
+ ],
+ "reasons_against": [
+  "Profit has stalled sequentially: EBITDA was Rs 89.5 crore in Q2 against Rs 89.6 crore in Q1 and Rs 93.2 crore in Q4 FY26. EBITDA margin slipped to 4.6% from 5.3% in Q4 FY26.",
+  "Material cost rose to 95.5% of revenue in Q2 FY27, from 92.2% a year earlier and 91.0% in Q1.",
+  "The balance sheet is stretching. Since March 2026, inventories are up 32%, receivables up 20% and current borrowings up 35% to Rs 523.5 crore. Screener shows total borrowings of Rs 756 crore at September 2026 and FY26 operating cash flow of minus Rs 93 crore.",
+  "Valuation is high for a low-margin converter: about 33 times trailing earnings and 7.5 times book, per Screener.",
+  "Promoter holding fell from 72.98% in June 2025 to 67.92% in September 2026, including a 1.38-point drop in the latest quarter. I did not find the reason.",
+  "A Rs 7.12 crore impairment was taken on the Epavo investment in the standalone accounts, just before the company bought the remaining 50%.",
+  "Cost of the new Extended Producer Responsibility rules for non-ferrous metals is not yet quantifiable.",
+  "Price action is weak in the short term: the stock is below its 50-day average (508 against 545), about 23% below its 52-week high, and volume has been heavier on falling days."
+ ],
+ "what_would_change_this_view": [
+  "More positive: EBITDA margin back at 5% or higher with sequential profit growth in Q3 FY27, and the reported 'stronger H2' confirmed in the numbers.",
+  "More positive: operating cash flow turning positive and borrowings stabilising as the Bhiwadi copper tube plant ramps up.",
+  "More negative: another quarter of flat or lower profit despite revenue growth, or material cost staying near 95% of revenue.",
+  "More negative: further promoter stake reduction without a clear explanation, or any pledge of promoter shares.",
+  "More negative: a sharp further rise in debt, a rating outlook reversal, or a sustained price break below the 200-day average on heavy volume alongside weaker results."
+ ],
+ "sector_view": "Demand for winding wires is tied to transformers, motors, renewables and electric vehicles, and management points to a multi-year electrification opportunity in India. Copper tubes benefit from air conditioner demand and import substitution, with policy support from the white goods incentive scheme. The sector's weakness is that these are conversion businesses with thin margins, heavy working capital and exposure to copper price swings, so earnings depend on volume and spread rather than pricing power. I did not find independent sector research; this view rests on company commentary and results coverage.",
+ "data_gaps": [
+  "No Q2 FY27 earnings call transcript or written call summary was found, so concall is null. One page said the company published no transcript for Q1 FY27 either.",
+  "The BSE filings (results release and investor presentation of 29-30 October 2026) returned access errors, so all figures come from financial media and aggregators rather than the filing itself.",
+  "The 'over 20% H1 volume growth, stronger H2' claim comes from Sahi and a Groww news feed citing ET NOW; I could not read the original article or confirm it in a company document.",
+  "No numerical guidance on revenue, margin, volume or debt was found.",
+  "No order book was found; this business does not appear to report one.",
+  "The reason for the fall in promoter holding was not found, and I found no pledge data after the April 2026 no-encumbrance confirmation, which I saw only in a search summary.",
+  "Leverage figures conflict: Groww shows debt-to-equity of 1.21, Screener 1.04 for FY26, and presentation coverage gives net debt-to-equity of 0.46.",
+  "The size of the CARE-rated facilities conflicts across sources (about Rs 1,046 crore versus over Rs 1,980 crore), and I could not open CARE's own rationale.",
+  "Segment-level profit, copper tube capacity and volumes were not disclosed in the sources I read.",
+  "The March 2026 items on an Rs 86 crore Silvassa capex and a wind turbine technology partnership appeared only in search summaries and were not opened."
+ ],
+ "latest_results": {
+  "period": "Q2 FY27 (quarter ended 30 September 2026), consolidated",
+  "headline": "Revenue Rs 1,961.95 crore and profit after tax Rs 35.70 crore, both up more than 60% year on year but roughly flat on Q1 FY27 profit (Rs 35.2 crore). H1 FY27 revenue was Rs 3,815.2 crore and profit Rs 70.9 crore.",
+  "revenue_growth_yoy": "+68.6% (Rs 1,961.95 crore vs Rs 1,163.39 crore); +5.9% quarter on quarter",
+  "profit_growth_yoy": "+63.7% (Rs 35.70 crore vs Rs 21.81 crore); operating EBITDA +61% to Rs 89.5 crore",
+  "margin_comment": "EBITDA margin was 4.6% against 4.8% a year earlier, and PAT margin 1.8% against 1.9%. Material cost rose to 95.5% of revenue from 92.2%. Finance costs were Rs 29.87 crore, up 57.7% year on year.",
+  "source_url": "https://www.multibagg.ai/market-pulse/articles/ram-ratna-wires-q2-revenue-cmvukh08q00112smtrumc0nm1"
+ },
+ "concall": null,
+ "news": [
+  {
+   "date": "2026-12-04",
+   "type": "Investor meeting",
+   "headline": "Company to attend the Spotlight-Phillip Capital investor conference in Mumbai on 18 December 2026; the article also reports H1 volume growth above 20%, driven by winding wires",
+   "impact": "Neutral: a routine disclosure, though management comments on H2 volumes there are worth watching.",
+   "source_name": "Sahi",
+   "source_url": "https://www.sahi.com/news/ram-ratna-wires-to-join-investor-conference-in-mumbai-on-december-18"
+  },
+  {
+   "date": "2026-11-30",
+   "type": "Acquisition",
+   "headline": "Completed purchase of the remaining 50% of Epavo Electricals from Epack Durable for Rs 15.00 crore in cash; Epavo is now wholly owned",
+   "impact": "Neutral: the deal is small and gives full control of a BLDC motor business, but no Epavo financials were disclosed and an impairment preceded it.",
+   "source_name": "Multibagg",
+   "source_url": "https://www.multibagg.ai/market-pulse/articles/ram-ratna-epavo-buyout-completed-cmx3d7tyw00272hphcr7hfy9j"
+  },
+  {
+   "date": "2026-11-28",
+   "type": "Share capital",
+   "headline": "Board allotted 76,000 shares under the employee stock option plan; a participation in the Avendus Spark small-cap conference on 10 December was also notified on 24 November",
+   "impact": "Neutral: the dilution is negligible.",
+   "source_name": "Trendlyne",
+   "source_url": "https://trendlyne.com/latest-news/all/2902/RAMRAT/ram-ratna-wires-ltd/"
+  },
+  {
+   "date": "2026-10-30",
+   "type": "Results presentation",
+   "headline": "Copper tubes and pipes were 24% of Q2 FY27 revenue and winding wires and strips 74%; exports were 6%; UL certification for tubes still in process",
+   "impact": "Positive: the second business is reaching scale, though its profitability and capacity were not disclosed.",
+   "source_name": "Multibagg",
+   "source_url": "https://www.multibagg.ai/market-pulse/articles/ram-ratna-wires-copper-tubes-revenue-ppt-cmvvh559200kp2klzfpyudq0u"
+  },
+  {
+   "date": "2026-10-30",
+   "type": "Balance sheet",
+   "headline": "FY26 ROCE reached 25.1% while total borrowings rose to Rs 654.1 crore from Rs 296.2 crore; net debt-to-equity 0.46x",
+   "impact": "Neutral: returns are strong, but debt more than doubled in a year.",
+   "source_name": "Multibagg",
+   "source_url": "https://www.multibagg.ai/market-pulse/articles/ram-ratna-wires-limited-returns-ppt-cmvvh835e00kr2klzb71ubkko"
+  },
+  {
+   "date": "2026-10-29",
+   "type": "Management commentary",
+   "headline": "Managing Director Mahendrakumar Kabra said in the results release that copper tubes are gaining meaningful scale and cited electrification demand; no numerical guidance was given",
+   "impact": "Positive: the tone is confident, but there are no targets to hold management to.",
+   "source_name": "EquityBulls",
+   "source_url": "https://www.equitybulls.com/news/378098/ram-ratna-wires-reports-69-q2-revenue-growth-pat-rises-64-year-on-year"
+  },
+  {
+   "date": "2026-10-29",
+   "type": "Board decisions",
+   "headline": "Board approved the Epavo buyout, recorded a Rs 7.12 crore one-time impairment on the Epavo investment in standalone accounts, and approved up to Rs 50 crore for land in Rajasthan",
+   "impact": "Neutral: the land supports future capacity, while the impairment and unquantified EPR compliance cost are small negatives.",
+   "source_name": "Whalesbook",
+   "source_url": "https://www.whalesbook.com/corporate-news/English/industrial-goodsservices/Ram-Ratna-Wires-Q2-Net-Profit-Jumps-Acquires-Full-Control-of-Epavo/6ae3256ac6c6dccbb90b3238"
+  },
+  {
+   "date": "2026-10-29",
+   "type": "Credit rating",
+   "headline": "CARE reaffirmed CARE A- / A2+ and revised the outlook from Stable to Positive",
+   "impact": "Positive: an independent sign of improving credit quality, though search summaries indicate CARE still cites thin profitability and moderate debt coverage.",
+   "source_name": "Trendlyne",
+   "source_url": "https://trendlyne.com/latest-news/all/2902/RAMRAT/ram-ratna-wires-ltd/"
+  },
+  {
+   "date": "2026-09-30",
+   "type": "Shareholding",
+   "headline": "Promoter holding at 67.92% in September 2026, down from 69.30% in June 2026 and 72.98% in June 2025",
+   "impact": "Negative: a steady decline in promoter stake with no reason found; no pledge data was shown.",
+   "source_name": "Screener",
+   "source_url": "https://www.screener.in/company/RAMRAT/consolidated/"
+  },
+  {
+   "date": "2026-09-25",
+   "type": "Results and capex",
+   "headline": "Q1 FY27 revenue Rs 1,853 crore (up about 89%) and profit Rs 35.2 crore (up about 120%); Silvassa adding 3,600 tonnes a year by March 2027; Vadodara tower capacity doubling to about 80 a month",
+   "impact": "Positive: strong growth and funded capacity additions, though the page's EBITDA figures were internally inconsistent.",
+   "source_name": "Arthneeti",
+   "source_url": "https://www.arthneeti.com/insights/ram-ratna-wires-ltd-q1-fy27-earnings"
+  }
+ ]
+}

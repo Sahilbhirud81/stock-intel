@@ -1,0 +1,127 @@
+{
+ "symbol": "TIMEX",
+ "company_name": "Timex Group India Limited",
+ "stock_id": "INE064A01026",
+ "reviewed_on": "2026-12-06",
+ "price_date": "2026-12-04",
+ "close_at_review": 768.75,
+ "status": "ok",
+ "action": "HOLD",
+ "confidence": "Medium",
+ "summary": "Timex Group India reported a record September 2026 quarter, with revenue up about 47% and net profit up about 56%, almost no debt, and a plan to double factory capacity. But the stock has already risen about 135% in a year and trades at roughly 73 times trailing earnings, so much of this is in the price. Keep the position at about 2.6% of the portfolio; do not chase it near the 52-week high, and reconsider adding only on a meaningful correction with the business trend intact.",
+ "thesis": "The reason to own it is a fast-growing mid-priced watch business with its own and licensed brands (Timex, Guess and others), strong e-commerce traction, an asset-light franchise store plan, a very high return on capital and a nearly debt-free balance sheet. The reasons for caution are a valuation that leaves little room for a miss (about 73x earnings and 46x book), a seasonally weak and historically volatile December quarter, heavy inventory, and input-cost and currency pressure on gross margin. The promoter has also cut its stake from 74.93% to 51.00% through two offers for sale since June 2025. The business is improving, not deteriorating, so there is no business reason to exit; the price is the reason not to add aggressively now.",
+ "reasons_for": [
+  "Q2 FY27 revenue was about Rs 358-359 crore, up about 47% year on year, and net profit was Rs 47.11 crore, up about 56%; the company called it a record quarter.",
+  "The transcript page reports EBITDA of Rs 66 crore, up 54%, with the margin at 18.4% against 17.6% a year earlier; management said about 20% is achievable over time.",
+  "Growth is broad: e-commerce up 75%, trade up 34%, exclusive retail up 48%, Timex brand up 67% and Guess up 57%, split roughly half volume and half price/mix.",
+  "The Baddi plant is running near full utilisation at 6 million watches a year; infrastructure for 12 million is targeted for about May 2027 with what management called modest capital spending.",
+  "Management plans to grow from about 44 franchise-owned stores to 200+ over three years without putting its own capital into stores.",
+  "Borrowings fell from Rs 71 crore in March 2026 to Rs 7 crore in September 2026, and Screener shows ROCE of about 83%.",
+  "Price trend is supportive: the stock is above its 50-day and 200-day averages, volume is heavier on rising days, and RSI of about 59 is not overheated."
+ ],
+ "reasons_against": [
+  "Valuation is steep at about 73x trailing earnings and about 46x book value on a market cap of roughly Rs 7,761 crore; any growth disappointment could cause a sharp fall.",
+  "The stock is up about 135% in one year and 77% in six months, and sits about 3.5% below its 52-week high and about 51% above its 200-day average.",
+  "The December quarter is seasonally weak: in the December 2025 quarter sales were Rs 151 crore with net profit of only Rs 3 crore and a 6% operating margin. Management expects Q3 revenue to be lower than Q2.",
+  "Gross inventory was Rs 358 crore at 30 September 2026, about equal to a full quarter's revenue, and receivables roughly doubled to about Rs 120 crore; this is a working-capital risk if demand slows.",
+  "Product gross margin fell about 1.1 percentage points year on year because of costlier movements, gold, silver and copper, and a weaker rupee (about Rs 95-97 to the dollar).",
+  "Movement supply is tight because the three large Japanese makers have not added capacity, which could limit how fast the new capacity is used.",
+  "Promoter holding fell from 74.93% to 59.93% (June 2025) and to 51.00% (December 2025); the parent has been a steady seller.",
+  "About 44% of revenue comes from e-commerce, and management itself flagged possible regulatory changes to FDI/multi-brand retail affecting that channel."
+ ],
+ "what_would_change_this_view": [
+  "More positive: a correction towards the 50-day average or lower while quarterly revenue growth stays strong would make ACCUMULATE ON DIPS reasonable.",
+  "More positive: a December 2026 quarter clearly better than last year's weak base, with inventory falling as management expects.",
+  "More positive: EBITDA margin moving towards 20% without growth slowing, and the Baddi expansion completing on time by about May 2027.",
+  "More negative: inventory staying high or rising after the festive and Valentine season, or receivables stretching further.",
+  "More negative: gross margin continuing to fall because price increases cannot offset commodity and currency costs.",
+  "More negative: any further promoter stake sale or the parent's holding falling below 51%.",
+  "More negative: revenue growth slowing sharply while the valuation stays above 70x earnings; that would justify booking partial profit."
+ ],
+ "sector_view": "Management says the mid-priced watch segment (Rs 2,000-10,000) is growing about 14-15% a year against 8-9% historically, helped by premiumisation and online selling. Timex is growing well ahead of that, which suggests share gains. The sector headwinds are imported movement costs, precious-metal and copper prices, a weak rupee and supply tightness in movements, all of which press on gross margins.",
+ "data_gaps": [
+  "I could not open the exchange filing of the results or the BSE transcript PDF; the results figures come from a PTI report on HDFC Sky and the call details from Investing.com's transcript page, of which only the first two-thirds was read.",
+  "The company press release on ANI returned an access error and was not read.",
+  "Half-year revenue is inconsistent across sources: the PTI report gives H1 total income of Rs 578.62 crore, while the transcript page summary gives Rs 681 crore. The quarterly figures (about Rs 219 crore plus Rs 358 crore) support the PTI number.",
+  "Pledging of promoter shares: no data found on the pages read.",
+  "A report that the promoters ruled out further stake sales was found only in search results; the page could not be opened and its date is unverified, so it is not relied on.",
+  "Q1 FY27 details (revenue about Rs 219 crore, net profit about Rs 25 crore) were confirmed only from Screener's quarterly table; the detailed results articles were not opened.",
+  "The capex figure for the Baddi expansion was not confirmed on any page read.",
+  "No broker research or target prices were found, and the valuation ratios are from Screener as of the 4 December 2026 close."
+ ],
+ "latest_results": {
+  "period": "Q2 FY27 (quarter ended 30 September 2026), board approved 3 November 2026",
+  "headline": "Record quarter: total income Rs 358 crore and net profit Rs 47.11 crore",
+  "revenue_growth_yoy": "About +46.9% (Rs 358 crore vs Rs 243.67 crore)",
+  "profit_growth_yoy": "About +55.8% (Rs 47.11 crore vs Rs 30.23 crore)",
+  "margin_comment": "The earnings-call transcript page reports EBITDA margin of 18.4% against 17.6% a year earlier; product gross margin fell about 1.1 percentage points on commodity and currency pressure. Screener shows operating margin of 18% for the quarter.",
+  "source_url": "https://hdfcsky.com/news/timex-q2-net-profit-up-55-8-pc-at-rs-47-cr-revenue-rises-to-rs-358-cr"
+ },
+ "concall": {
+  "quarter": "Q2 FY27",
+  "date": "2026-11-04",
+  "highlights": [
+   "Revenue Rs 359 crore, up 47%; EBITDA Rs 66 crore, up 54%; profit before tax about Rs 64 crore, up 57%.",
+   "E-commerce Rs 190 crore, up 75%; trade Rs 85 crore, up 34%; exclusive retail up 48%.",
+   "Timex brand up 67% and Guess up 57%; mix is roughly 60% own brands, 25% licensed brands and 15% OEM.",
+   "Baddi capacity of 6 million watches a year is near full utilisation; a second building targets 12 million by about May 2027.",
+   "Franchise store plan: from about 44 stores to 200+ over three years, all franchise-owned and operated.",
+   "Gross inventory Rs 358 crore at 30 September, described as a planned build for festive, wedding and Valentine demand; receivables about Rs 120 crore with 19 days of sales outstanding.",
+   "Planned additions: entry-price TMX sub-brand from 2027, an entry-level Swiss brand licence, Guess assembly in India from about April 2027, and a possible movement-manufacturing partnership at an early stage."
+  ],
+  "guidance": "No formal revenue guidance. Management said an EBITDA margin of about 20% is doable over time but market share and revenue growth take priority; it cited industry growth of about 14-15% in the Rs 2,000-10,000 price band and expects Q3 revenue to be lower than Q2.",
+  "order_book": "Not applicable; this is a consumer watch business and no order book is reported.",
+  "risks_mentioned": "Higher gold, silver and copper prices; rupee weakness (dollar at about Rs 95-97); tight movement supply from Japanese makers; possible e-commerce/FDI rule changes; working-capital exposure if demand slows.",
+  "source_url": "https://www.investing.com/news/transcripts/earnings-call-transcript-timex-group-india-posts-record-q2-2026-revenue-93CH-4999040"
+ },
+ "news": [
+  {
+   "date": "2026-11-04",
+   "type": "Results",
+   "headline": "Timex India Q2 net profit up 55.8% at Rs 47 crore; total income rises to Rs 358 crore; share closed 4.91% higher at Rs 671.95 on the BSE",
+   "impact": "Positive, because it was a record quarter with profit growing faster than revenue",
+   "source_name": "HDFC Sky (PTI)",
+   "source_url": "https://hdfcsky.com/news/timex-q2-net-profit-up-55-8-pc-at-rs-47-cr-revenue-rises-to-rs-358-cr"
+  },
+  {
+   "date": "2026-11-05",
+   "type": "Capacity expansion",
+   "headline": "Timex plans 12 million Baddi capacity as movement supply tightens; operating target of 8 million units next year",
+   "impact": "Positive for growth headroom, with the caveat that movement supply and input costs are constraints",
+   "source_name": "Multibagg",
+   "source_url": "https://www.multibagg.ai/market-pulse/articles/timex-baddi-capacity-expansion-plan-concall-cmw3ldirr007z2kqqd1zwkuch"
+  },
+  {
+   "date": "2026-11-05",
+   "type": "Working capital",
+   "headline": "Timex builds Rs 358 crore inventory for Q3 and Valentine sales",
+   "impact": "Neutral, because management calls it a planned buffer in core styles, but it becomes a negative if it does not taper by year-end",
+   "source_name": "Multibagg",
+   "source_url": "https://www.multibagg.ai/market-pulse/articles/timex-inventory-q3-valentine-sales-concall-cmw3le1tv00bpjk2rmenxm3v5"
+  },
+  {
+   "date": "2026-11-23",
+   "type": "Management change",
+   "headline": "Sumeet Shiv Jhunjhunwala appointed VP-Sales, Offline Channels",
+   "impact": "Neutral, a senior sales hire consistent with the push in trade and retail channels",
+   "source_name": "Screener (exchange announcements list)",
+   "source_url": "https://www.screener.in/company/500414/"
+  },
+  {
+   "date": "2026-11-26",
+   "type": "Investor meet",
+   "headline": "Intimation of a one-to-one investor call with White Oak Capital scheduled for 4 December",
+   "impact": "Neutral, it shows institutional interest but carries no business information",
+   "source_name": "Screener (exchange announcements list)",
+   "source_url": "https://www.screener.in/company/500414/"
+  },
+  {
+   "date": "2026-09-30",
+   "type": "Promoter holding",
+   "headline": "Promoter holding stands at 51.00% from December 2025 through September 2026, down from 59.93% in September 2025 and 74.93% in March 2025",
+   "impact": "Neutral to Negative, because the parent has sold twice, though holding has been stable for the last four quarters",
+   "source_name": "Screener",
+   "source_url": "https://www.screener.in/company/500414/"
+  }
+ ]
+}
