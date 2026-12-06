@@ -2,19 +2,19 @@
 // progress.html reloads every 5 seconds and reads this file.
 window.PROGRESS = {
   updated: "2026-12-06 (session 1)",
-  machine: "This system (G:\\stock-intel)",
-  now: "Waiting for your go-ahead and two decisions before stage 1 starts.",
+  machine: "This system (H:\\stock-intel)",
+  now: "Local Git repo is ready. Waiting for the private GitHub repo to exist so the first push can go out.",
   stages: [
     {
       name: "Stage 1: Foundation and portfolio",
       tasks: [
         { t: "Project folder and live progress page", s: "done" },
-        { t: "Install Git and create the repo", s: "blocked", note: "Git is not installed on this system" },
-        { t: "Choose where sync pushes to (private GitHub or USB/shared folder)", s: "blocked", note: "Your decision" },
+        { t: "Local Git repo in H:\\stock-intel", s: "done" },
+        { t: "First push to GitHub", s: "blocked", note: "Needs a private repo named stock-intel on your GitHub account, and a GitHub sign-in on this system" },
         { t: "Two-way sync command", s: "todo" },
+        { t: "Import 31 holdings and reconcile with broker totals", s: "todo" },
         { t: "NSE/BSE security master ingestion", s: "todo" },
         { t: "Daily price (bhavcopy) ingestion", s: "todo" },
-        { t: "Import 31 holdings and reconcile with broker totals", s: "todo" },
         { t: "Technical indicators", s: "todo" },
         { t: "Portfolio page in the app", s: "todo" },
         { t: "Portfolio Excel sheets", s: "todo" },
@@ -50,8 +50,10 @@ window.PROGRESS = {
     }
   ],
   log: [
-    { time: "session 1", text: "Created G:\\stock-intel and this progress page." },
-    { time: "session 1", text: "Checked the system: Python 3.13 and Docker present; Git missing." },
-    { time: "session 1", text: "Agreed design: data stored as files in Git, DuckDB instead of Postgres, sync in both directions." }
+    { time: "session 1", text: "Created the project folder and this progress page." },
+    { time: "session 1", text: "Checked the system: Python 3.13, Docker and Git present." },
+    { time: "session 1", text: "Agreed design: data stored as files in Git, DuckDB instead of Postgres, sync in both directions." },
+    { time: "session 1", text: "Moved the project to H:\\stock-intel and initialised the Git repo with GitHub as the remote." },
+    { time: "session 1", text: "First push not possible yet: the GitHub repo could not be reached from this system." }
   ]
 };
