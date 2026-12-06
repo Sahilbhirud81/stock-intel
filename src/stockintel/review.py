@@ -47,6 +47,69 @@ def build() -> pd.DataFrame:
     return df
 
 
+ACTION_LOG = portfolio.DATA_DIR / "action_log.csv"
+
+
+def analyse(df: pd.DataFrame | None = None) -> tuple[pd.DataFrame, dict]:
+    """Review plus fundamentals, scores and the rule-based research action for every holding.
+
+    Returns the table and, per stock_id, the detail (metrics, red flags, score parts, decision).
+    """
+    from . import config, decisions, fundamentals, indices, scan, sectors
+    df = build() if df is None else df.copy()
+    cfg = config.load()
+    annual, quarterly = fundamentals.load()
+    scan_df = scan.latest()
+    tech_scores = scan_df.set_index("stock_id")["technical_score"].to_dict() if scan_df is not None else {}
+    industry = indices.load_industry().set_index("isin")["industry"].to_dict() if indices.INDUSTRY_FILE.exists() else {}
+    sector_scores = {}
+    if scan_df is not None and indices.INDUSTRY_FILE.exists():
+        sec = sectors.analyse(indices.load(), sectors.breadth(scan_df, indices.load_industry()))
+        sector_scores = sec.dropna(subset=["industry"]).set_index("industry")["momentum_score_of_45"].to_dict()
+    detail, extra = {}, []
+    for row in df.to_dict("records"):
+        sid = row["stock_id"]
+        ind = industry.get(row["isin"])
+        a = annual[annual["stock_id"] == sid] if len(annual) else annual
+        q = quarterly[quarterly["stock_id"] == sid] if len(quarterly) else quarterly
+        m = flags = sc = None
+        if len(a) >= 2:
+            fin = ind == "Financial Services"
+            m = fundamentals.metrics(a, q, fin)
+            flags = fundamentals.red_flags(a, fin)
+            sc = fundamentals.score(m, flags, tech_scores.get(sid), sector_scores.get(ind), row.get("close"))
+        d = decisions.decide(row, m, flags or [], sc, row.get("weight_pct"), cfg["maximum_stock_allocation_pct"])
+        detail[sid] = {"metrics": m, "red_flags": flags, "score": sc, "decision": d, "industry": ind}
+        extra.append({
+            "industry": ind, "technical_score": tech_scores.get(sid),
+            "fundamental_score": sc["fundamental_score"] if sc else None,
+            "overall_score": sc["overall_score"] if sc else None,
+            "red_flag_count": len(flags) if flags is not None else None,
+            "fundamentals_as_of": m.get("latest_quarter", m["latest_fy"]) if m else None,
+            "recommended_action": d["action"], "action_reason": " ".join(d["reasons"]),
+        })
+    out = pd.concat([df.drop(columns=["recommended_action"]).reset_index(drop=True), pd.DataFrame(extra)], axis=1)
+    return out, detail
+
+
+def log_actions(df: pd.DataFrame, path=None) -> int:
+    """Append a row to the action log whenever a holding's research action changes. Never marks
+    anything as executed: user_executed stays blank until the user fills it in."""
+    path = path or ACTION_LOG
+    old = pd.read_csv(path, dtype=str) if path.exists() else pd.DataFrame()
+    last = old.groupby("stock_id")["action_type"].last().to_dict() if len(old) else {}
+    today = df["price_date"].dropna().max()
+    new = [{"action_id": f"ACT-{today}-{r['supplied_symbol']}", "date": today, "stock_id": r["stock_id"],
+            "company_name": r["company_name"], "action_type": r["recommended_action"],
+            "existing_quantity": r["quantity"], "reason": r["action_reason"],
+            "previous_action": last.get(r["stock_id"], ""), "review_status": "Open", "user_executed": "",
+            "actual_execution_price": "", "outcome": ""}
+           for r in df.to_dict("records") if last.get(r["stock_id"]) != r["recommended_action"]]
+    if new:
+        pd.concat([old, pd.DataFrame(new)], ignore_index=True).to_csv(path, index=False)
+    return len(new)
+
+
 def summary(df: pd.DataFrame) -> dict:
     priced = df[df["price_status"] == "Exchange close"]
     invested, value = df["invested"].sum(), priced["market_value"].sum()

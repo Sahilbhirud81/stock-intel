@@ -6,9 +6,16 @@ it never places orders and never guarantees returns.
 ## Status
 
 Built: portfolio import and review, NSE/BSE universe, daily prices, technicals, market-wide
-technical scan, rounding-bottom detection, sector momentum, two-way sync. Not built yet:
-fundamentals, overall scoring, research actions, the 32-sheet workbook, concall and order-book
-research, automation. See `progress/progress.html`.
+technical scan, rounding-bottom detection, sector momentum, financial engine and 100-point score,
+rule-based research actions, AI research notes through Claude Code, the 32-sheet workbook, the
+daily pipeline and two-way sync.
+
+Needs the user's input: financial statements arrive as screener.in exports the user downloads
+(see `docs/USER_GUIDE.md`); until then every holding shows WAIT.
+
+Not built: automatic announcements, results and transcript download; order-book and news tables;
+other chart patterns; backtesting; Telegram and email alerts; Docker packaging; recording trades.
+See `progress/progress.html`, `docs/USER_GUIDE.md` and `docs/CALCULATIONS.md`.
 
 ## Set up on a machine (Windows)
 
@@ -33,7 +40,13 @@ Run as `.venv\Scripts\python -m stockintel <command>` with `PYTHONPATH=src`.
 | `market-scan` | Level 1 technical scan of every eligible NSE/BSE equity, with rounding-bottom detection |
 | `sector-scan` | Sector momentum ranking from NSE sector indices |
 | `portfolio-review` | Holdings with latest stored close, P&L, weights and technicals |
-| `excel-update` | Regenerates `output/Personal_Portfolio_Report.xlsx` |
+| `fundamentals-import` | Imports screener.in export files from `inbox/screener` |
+| `portfolio-risk` | Concentration, volatility, drawdown and correlation |
+| `portfolio-action-history` | Past research actions and what you did about them |
+| `stock-deep-dive SYMBOL` | Research note on a holding, with AI narrative through Claude Code |
+| `concall-review`, `quarterly-review`, `orderbook-review SYMBOL FILE` | AI review of a document you supply |
+| `excel-update` | Rebuilds the 32-sheet workbook and the six focused exports in `output/` |
+| `daily-report` | Full run: data, scan, workbook, post-market report, sync (`--pre` for the pre-market note) |
 | `sync` | Two-way sync with GitHub: commit, pull, push. Refuses while the repo is public |
 
 App: `.venv\Scripts\streamlit run app\app.py`

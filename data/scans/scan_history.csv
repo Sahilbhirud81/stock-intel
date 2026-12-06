@@ -2,3 +2,4 @@ scan_id,scan_date,run_at,scanner_name,exchange,total_eligible,screened,insuffici
 SCAN-2026-12-04-165832,2026-12-04,2026-12-06T16:58:32,Level 1 technical scan,NSE+BSE,5053,1394,817,2700,142,18,74.7,Completed
 SCAN-2026-12-04-170018,2026-12-04,2026-12-06T17:00:18,Level 1 technical scan,NSE+BSE,5053,1394,817,2700,142,14,69.4,Completed
 SCAN-2026-12-04-170250,2026-12-04,2026-12-06T17:02:50,Level 1 technical scan,NSE+BSE,5053,1394,817,2700,142,14,78.6,Completed
+SCAN-2026-12-04-173918,2026-12-04,2026-12-06T17:39:18,Level 1 technical scan,NSE+BSE,5053,1394,817,2700,142,14,69.3,Completed

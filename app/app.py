@@ -14,8 +14,8 @@ st.set_page_config(page_title="Stock Intelligence", layout="wide")
 
 @st.cache_data(ttl=300)
 def load_review():
-    df = review.build()
-    return df, review.summary(df)
+    df, detail = review.analyse()
+    return df, review.summary(df), detail
 
 
 @st.cache_data(ttl=300)
@@ -25,8 +25,9 @@ def load_history(isin: str, nse_symbol) -> pd.DataFrame:
     return prices.adjust_for_corporate_actions(one) if len(one) else one
 
 
-page = st.sidebar.radio("Page", ["My Portfolio", "Holding chart", "Sector Intelligence", "Market Scan",
-                                 "Rounding Bottom Scanner", "All NSE/BSE stocks", "Reconciliation"])
+page = st.sidebar.radio("Page", ["My Portfolio", "Buy/Add/Hold/Sell Decisions", "Holding chart",
+                                 "Sector Intelligence", "Market Scan", "Rounding Bottom Scanner",
+                                 "Reports and Research", "All NSE/BSE stocks", "Reconciliation"])
 st.sidebar.caption("Price-based screening only. Fundamentals, overall scores and research actions "
                    "are not loaded yet.")
 
@@ -115,8 +116,50 @@ if page in ("Market Scan", "Rounding Bottom Scanner"):
         st.dataframe(v, hide_index=True, width="stretch", column_config=two_decimals(v))
     st.stop()
 
+if page == "Buy/Add/Hold/Sell Decisions":
+    df, s, detail = load_review()
+    st.title("Buy / Add / Hold / Sell decisions")
+    st.caption(f"Rule-based research actions on prices of {', '.join(s['price_dates'])}. Decision support only; "
+               "nothing is ever executed. WAIT means the company's financial statements are not loaded, "
+               "so no opinion is given.")
+    counts = df["recommended_action"].value_counts()
+    for col, (name, n) in zip(st.columns(len(counts)), counts.items()):
+        col.metric(name, n)
+    for r in df.sort_values("weight_pct", ascending=False).to_dict("records"):
+        d = detail[r["stock_id"]]["decision"]
+        with st.expander(f"{r['company_name']}  |  {d['action']}  |  {r['weight_pct']:.1f}% of portfolio"):
+            st.write(" ".join(d["reasons"]))
+            a, b = st.columns(2)
+            a.markdown("**Positives**\n\n" + ("\n".join(f"- {x}" for x in d["positives"]) or "- None recorded"))
+            b.markdown("**Negatives**\n\n" + ("\n".join(f"- {x}" for x in d["negatives"]) or "- None recorded"))
+            if d["levels"]:
+                st.dataframe(pd.DataFrame([{"Level": k.replace("_", " ").capitalize(),
+                                            "Value": (f"{v['value'][0]:,.2f} to {v['value'][1]:,.2f}"
+                                                      if isinstance(v["value"], tuple) else
+                                                      (f"{v['value']:,.2f}" if v["value"] is not None else "n/a")),
+                                            "What it is": v["type"], "Method": v["method"]}
+                                           for k, v in d["levels"].items()]), hide_index=True, width="stretch")
+            sc = detail[r["stock_id"]]["score"]
+            if sc:
+                st.write(f"Overall score {sc['overall_score']}/100, fundamental score {sc['fundamental_score']}/100. "
+                         f"Not available: {', '.join(sc['unavailable']) or 'nothing'}.")
+                st.json(sc["parts"])
+    st.stop()
+
+if page == "Reports and Research":
+    st.title("Reports and Research")
+    root = Path(__file__).resolve().parents[1] / "data"
+    files = sorted(list((root / "reports").glob("*.md")) + list((root / "research").glob("*/*.md")),
+                   key=lambda p: p.stat().st_mtime, reverse=True)
+    if not files:
+        st.info("No reports yet. Run: python -m stockintel daily-report")
+        st.stop()
+    pick = st.selectbox("Document", files, format_func=lambda p: f"{p.parent.name}/{p.name}")
+    st.markdown(pick.read_text(encoding="utf-8"))
+    st.stop()
+
 if page == "My Portfolio":
-    df, s = load_review()
+    df, s, _ = load_review()
     st.title("My Portfolio")
     st.caption(f"Prices: exchange close of {', '.join(s['price_dates'])}. Not live prices.")
     a, b, c, d = st.columns(4)
@@ -138,7 +181,7 @@ if page == "My Portfolio":
     st.plotly_chart(fig, width="stretch")
 
 elif page == "Holding chart":
-    df, _ = load_review()
+    df, _, _ = load_review()
     st.title("Holding chart")
     pick = st.selectbox("Holding", df["company_name"].tolist())
     row = df[df["company_name"] == pick].iloc[0]

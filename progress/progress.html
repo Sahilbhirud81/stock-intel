@@ -61,6 +61,11 @@
     </div>
   </div>
 
+  <div class="card" id="jobcard" style="display:none">
+    <h2 id="jobtitle">Latest app job</h2>
+    <ul id="jobsteps"></ul>
+  </div>
+
   <div class="grid section" id="stages"></div>
 
   <div class="card log">
@@ -70,6 +75,28 @@
 </main>
 
 <script src="progress-data.js"></script>
+<script src="job-status.js"></script>
+<script>
+  // Live status of the app's own jobs (daily-report), written by the app while it runs.
+  (function () {
+    var j = window.JOB_STATUS;
+    if (!j) return;
+    document.getElementById('jobcard').style.display = '';
+    document.getElementById('jobtitle').textContent =
+      'Latest app job: ' + j.job + ' (' + j.state + ', updated ' + j.updated + ')';
+    var ul = document.getElementById('jobsteps');
+    var colour = { done: 'var(--done)', failed: 'var(--blocked)', running: 'var(--doing)' };
+    j.steps.forEach(function (s) {
+      var li = document.createElement('li');
+      var dot = document.createElement('span');
+      dot.className = 'dot';
+      dot.style.background = colour[s.status] || 'var(--todo)';
+      var body = document.createElement('div');
+      body.textContent = s.step + ' [' + s.status + ']' + (s.detail ? ': ' + s.detail : '');
+      li.appendChild(dot); li.appendChild(body); ul.appendChild(li);
+    });
+  })();
+</script>
 <script>
   (function () {
     var p = window.PROGRESS;

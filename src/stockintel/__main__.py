@@ -83,9 +83,24 @@ def cmd_sector_scan(args):
     print("Not tracked (no official index):", ", ".join(sectors.NOT_TRACKED))
 
 
+def cmd_fundamentals_import(args):
+    from . import fundamentals, universe
+    fundamentals.INBOX.mkdir(parents=True, exist_ok=True)
+    results = fundamentals.import_inbox(universe.load())
+    if not results:
+        print(f"No .xlsx files in {fundamentals.INBOX}")
+        print("Download each company's 'Export to Excel' file from screener.in and put it there,")
+        print("named with the NSE symbol, for example GLAND.xlsx.")
+    for r in results:
+        print(" ", r)
+
+
 def _review():
     from . import review
-    df = review.build()
+    df, _ = review.analyse()
+    changed = review.log_actions(df)
+    if changed:
+        print(f"Action log: {changed} new or changed research action(s) recorded.")
     return df, review.summary(df)
 
 
@@ -93,20 +108,92 @@ def cmd_portfolio_review(args):
     import pandas as pd
     df, s = _review()
     cols = ["supplied_symbol", "quantity", "average_cost", "close", "price_date", "market_value",
-            "unrealized_pl", "unrealized_return_pct", "weight_pct", "rsi_14", "trend"]
+            "unrealized_pl", "unrealized_return_pct", "weight_pct", "rsi_14", "trend",
+            "fundamental_score", "technical_score", "recommended_action"]
     with pd.option_context("display.width", 250, "display.float_format", "{:,.2f}".format):
         print(df[cols].to_string(index=False))
     print(f"\nPrices: exchange close of {', '.join(s['price_dates'])}  |  priced {s['priced']} of {s['holdings']}")
     print(f"Invested {s['invested']:,.2f}  |  Value {s['market_value']:,.2f}  |  "
           f"P&L {s['unrealized_pl']:,.2f} ({s['return_pct']:.2f}%)  |  Last day P&L {s['day_pl']:,.2f}")
     print(f"Top 5 weight {s['top5_weight_pct']:.1f}%  |  Top 10 weight {s['top10_weight_pct']:.1f}%")
-    print("Research actions: not yet assessed (fundamentals not loaded).")
+    waiting = int((df["recommended_action"] == "WAIT").sum())
+    if waiting:
+        print(f"{waiting} holding(s) show WAIT because their financial statements are not loaded "
+              "(see fundamentals-import).")
 
 
 def cmd_excel_update(args):
-    from . import excel
-    df, s = _review()
-    print("Written:", excel.write_portfolio_report(df, s))
+    from . import workbook
+    out = workbook.update()
+    print("Workbook:", out["workbook"])
+    if out["backup"]:
+        print("Previous version backed up to:", out["backup"])
+    print("Focused exports:", ", ".join(p.name for p in out["exports"]))
+    empty = [k for k, v in out["rows"].items() if v == 0]
+    print(f"Sheets with data: {len(out['rows']) - len(empty)}; empty (no data source yet): {', '.join(empty)}")
+
+
+def cmd_deep_dive(args):
+    from . import research
+    print("Written:", research.deep_dive(args.symbol, use_ai=not args.no_ai))
+
+
+def cmd_document_review(args):
+    from pathlib import Path
+    from . import research
+    print("Written:", research.document_review(args.symbol, Path(args.file), args.kind))
+
+
+def cmd_daily_report(args):
+    from . import report
+    if args.pre:
+        print("Written:", report.pre_market())
+        return
+    for s in report.run_pipeline(sync=not args.no_sync):
+        print(f"  [{s['status']:>6}] {s['step']}: {s['detail']}")
+
+
+def cmd_action_history(args):
+    import pandas as pd
+    from . import review
+    if not review.ACTION_LOG.exists():
+        print("No research actions recorded yet.")
+        return
+    log = pd.read_csv(review.ACTION_LOG, dtype=str).fillna("")
+    with pd.option_context("display.width", 250, "display.max_colwidth", 70):
+        print(log[["date", "company_name", "previous_action", "action_type", "user_executed",
+                   "actual_execution_price", "outcome", "reason"]].to_string(index=False))
+
+
+def cmd_portfolio_risk(args):
+    import pandas as pd
+    from . import config, prices, review
+    df, _ = review.analyse()
+    cfg = config.load()
+    with pd.option_context("display.width", 200, "display.float_format", "{:,.2f}".format):
+        print("Largest positions:")
+        print(df.sort_values("weight_pct", ascending=False).head(10)[["supplied_symbol", "market_value", "weight_pct", "trend"]].to_string(index=False))
+        by = df.assign(industry=df["industry"].fillna("Not classified")).groupby("industry")["weight_pct"].sum().sort_values(ascending=False)
+        print("\nBy industry (% of portfolio):")
+        print(by.to_string())
+    hist = prices.load(df["isin"].tolist(), nse_symbols=df["nse_symbol"].dropna().tolist())
+    series = {}
+    for r in df.to_dict("records"):
+        one = prices.adjust_for_corporate_actions(prices.history_for(hist, r["isin"], r["nse_symbol"]))
+        series[r["supplied_symbol"]] = one.set_index("date")["close"] * r["quantity"]
+    value = pd.DataFrame(series).ffill().dropna().sum(axis=1)
+    returns = value.pct_change().dropna()
+    drawdown = (value / value.cummax() - 1).min() * 100
+    print(f"\nCurrent holdings held constant over {len(value)} trading days (not your actual history):")
+    print(f"  annualised volatility {returns.std() * (252 ** 0.5) * 100:.1f}%, worst drawdown {drawdown:.1f}%")
+    corr = pd.DataFrame(series).ffill().pct_change().corr()
+    import numpy as np
+    upper = np.triu(np.ones(corr.shape, dtype=bool), k=1)          # each pair once, no self-pairs
+    pairs = corr.where(upper).stack().sort_values(ascending=False).head(5)
+    print("  most correlated pairs: " + "; ".join(f"{a}/{b} {v:.2f}" for (a, b), v in pairs.items()))
+    limit = cfg["maximum_stock_allocation_pct"]
+    print(f"\nMaximum allocation per stock: {limit if limit is not None else 'not set (edit the Configuration sheet)'}")
+    print("Available capital and risk tolerance: " + ("set" if cfg["available_capital"] is not None else "not set; position sizing is not calculated"))
 
 
 def cmd_sync(args):
@@ -127,8 +214,24 @@ def main() -> None:
     p.add_argument("--top", type=int, default=15)
     p.set_defaults(fn=cmd_market_scan)
     sub.add_parser("sector-scan", help="Sector momentum from NSE sector indices").set_defaults(fn=cmd_sector_scan)
+    sub.add_parser("fundamentals-import", help="Import screener.in export files from inbox/screener").set_defaults(fn=cmd_fundamentals_import)
     sub.add_parser("portfolio-review", help="Holdings with latest stored prices and technicals").set_defaults(fn=cmd_portfolio_review)
     sub.add_parser("excel-update", help="Regenerate the portfolio Excel report").set_defaults(fn=cmd_excel_update)
+    p = sub.add_parser("stock-deep-dive", help="Research note on one holding (AI narrative via Claude Code)")
+    p.add_argument("symbol")
+    p.add_argument("--no-ai", action="store_true", help="Facts only, skip the AI narrative")
+    p.set_defaults(fn=cmd_deep_dive)
+    for name, kind in (("concall-review", "concall"), ("quarterly-review", "quarterly"), ("orderbook-review", "orderbook")):
+        p = sub.add_parser(name, help=f"AI review of a {kind} document you supply (PDF or text)")
+        p.add_argument("symbol")
+        p.add_argument("file", help="Path to the transcript, results or presentation file")
+        p.set_defaults(fn=cmd_document_review, kind=kind)
+    p = sub.add_parser("daily-report", help="Full post-market run: data, scan, workbook, report, sync")
+    p.add_argument("--pre", action="store_true", help="Write the pre-market note only")
+    p.add_argument("--no-sync", action="store_true")
+    p.set_defaults(fn=cmd_daily_report)
+    sub.add_parser("portfolio-action-history", help="Past research actions and what you did").set_defaults(fn=cmd_action_history)
+    sub.add_parser("portfolio-risk", help="Concentration, volatility, drawdown, correlation").set_defaults(fn=cmd_portfolio_risk)
     p = sub.add_parser("sync", help="Two-way sync with GitHub (pull then push)")
     p.add_argument("-m", "--message", default="Sync")
     p.set_defaults(fn=cmd_sync)

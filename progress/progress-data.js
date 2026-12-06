@@ -1,66 +1,68 @@
-// Rewritten by Claude during the build, and later by the app's own jobs.
-// progress.html reloads every 5 seconds and reads this file.
+// Rewritten by Claude during the build. The app's own jobs write job-status.js.
+// progress.html reloads every 5 seconds and reads both files.
 window.PROGRESS = {
   updated: "2026-12-06 (session 1)",
   machine: "This system (H:\\stock-intel)",
-  now: "Stage 1 done and synced to GitHub. Price-based half of stage 2 done. Next: the 32-sheet workbook, then fundamentals (needs your decision).",
+  now: "Working system in place. Research actions need you to drop screener.in exports into inbox\\screener; until then every holding shows WAIT.",
   stages: [
     {
       name: "Stage 1: Foundation and portfolio",
       tasks: [
-        { t: "Project folder and live progress page", s: "done" },
-        { t: "Git repo, private GitHub remote", s: "done" },
+        { t: "Project, private GitHub repo, live progress page", s: "done" },
         { t: "Import 31 holdings and reconcile with broker totals", s: "done" },
-        { t: "NSE/BSE security universe (5,794 ISINs) and identity check of all 31 holdings", s: "done" },
-        { t: "Daily price ingestion: 290 trading days, 3 Oct 2025 to 4 Dec 2026", s: "done" },
+        { t: "NSE/BSE universe (5,794 ISINs); all 31 holdings identified", s: "done" },
+        { t: "Daily prices: 290 trading days", s: "done" },
         { t: "Technical indicators with inferred split/bonus adjustment", s: "done" },
-        { t: "Portfolio Excel report", s: "done" },
-        { t: "Portfolio pages in the app", s: "done" },
-        { t: "Two-way sync command", s: "doing", note: "Push from this machine works. Pull on the second machine not yet tried." }
+        { t: "Two-way sync command", s: "doing", note: "Push from this machine works. Pull on the second machine not yet tried." },
+        { t: "Recording new purchases and sales", s: "todo" }
       ]
     },
     {
       name: "Stage 2: Market-wide scan",
       tasks: [
-        { t: "NSE index closes (290 days) and industry classification (751 companies)", s: "done" },
-        { t: "Market-wide technical scan: 5,053 eligible, 1,394 liquid and scored", s: "done" },
-        { t: "Rounding-bottom detector", s: "done", note: "" },
-        { t: "Sector momentum ranking (38 sectors, score out of 45)", s: "done" },
-        { t: "App pages: Sector Intelligence, Market Scan, Rounding Bottom Scanner", s: "done" },
-        { t: "Other chart patterns (cup and handle, double bottom, triangles, flags)", s: "todo" },
-        { t: "Full 32-sheet workbook", s: "todo" },
-        { t: "Fundamentals provider", s: "blocked", note: "Your decision: free official filings only, or a paid provider" },
-        { t: "Growth, OPM and EPS scanners; fundamental and overall scores", s: "blocked", note: "Needs fundamentals" }
+        { t: "Index closes and industry classification", s: "done" },
+        { t: "Market-wide technical scan (5,053 eligible, 1,394 scored)", s: "done" },
+        { t: "Rounding-bottom detector", s: "done" },
+        { t: "Sector momentum ranking (score out of 45)", s: "done" },
+        { t: "Financial engine: growth, OPM, EPS, ROE, ROCE, red flags, 100-point score", s: "done", note: "" },
+        { t: "32-sheet workbook and 6 focused exports", s: "done" },
+        { t: "Financial statements for your holdings", s: "blocked", note: "Needs you: export each company from screener.in into inbox\\screener" },
+        { t: "Financial statements for the whole market", s: "blocked", note: "No free legitimate source; needs a paid data provider" },
+        { t: "Other chart patterns (cup and handle, double bottom, triangles, flags)", s: "todo" }
       ]
     },
     {
       name: "Stage 3: Research layer",
       tasks: [
-        { t: "Announcements and results monitoring", s: "todo" },
-        { t: "Quarterly, concall and order-book analysis (Claude API)", s: "blocked", note: "Needs a Claude API key" },
-        { t: "BUY / ADD / HOLD / EXIT decision engine", s: "blocked", note: "Needs fundamentals" }
+        { t: "BUY / ADD / HOLD / EXIT rule engine with price levels", s: "done" },
+        { t: "AI research notes through Claude Code (no API key)", s: "done" },
+        { t: "Concall, results and order-book review of documents you supply", s: "doing", note: "Built; not yet run on a real document" },
+        { t: "Automatic download of announcements, results and transcripts", s: "blocked", note: "Exchange website access was blocked by a safety guard; no alternative source yet" },
+        { t: "Order-book table, guidance tracker, news table", s: "todo" }
       ]
     },
     {
       name: "Stage 4: Automation and validation",
       tasks: [
-        { t: "Pre-market and post-market scheduled jobs", s: "todo" },
-        { t: "Telegram and email alerts, backups", s: "todo" },
+        { t: "daily-report pipeline (data, scan, workbook, report, sync)", s: "done" },
+        { t: "Pre-market and post-market written reports", s: "done" },
+        { t: "Windows Task Scheduler scripts", s: "doing", note: "Written; you run scripts\\register_tasks.ps1 once on one machine" },
+        { t: "Documentation: calculations and user guide", s: "done" },
+        { t: "Telegram and email alerts", s: "todo" },
         { t: "Backtesting", s: "todo" },
-        { t: "Remaining app pages and documentation", s: "todo" }
+        { t: "Docker packaging", s: "todo" }
       ]
     }
   ],
   log: [
-    { time: "session 1", text: "Created the project, progress page and Git repo in H:\\stock-intel." },
-    { time: "session 1", text: "Holdings imported: 31 of 31, totals match the broker within rounding." },
-    { time: "session 1", text: "Universe built: 5,794 ISINs. All 31 holdings matched to a company and ISIN." },
-    { time: "session 1", text: "Price backfill finished. Fixed: weekend special sessions were skipped; BSE returns a web page on holidays." },
-    { time: "session 1", text: "Exchange files are not split-adjusted. Adjustment now inferred; KMEW (2 splits) and RAMRAT (1) correct." },
-    { time: "session 1", text: "Excel report generated. Repo made private by you; first data push done through the sync command." },
-    { time: "session 1", text: "NSE index closes and industry classification downloaded with no errors." },
-    { time: "session 1", text: "First market scan: 5,053 eligible equities, 1,394 scored, 2,700 illiquid, 817 with short history." },
-    { time: "session 1", text: "Rounding-bottom rules tightened after wrong labels on real results (V shapes, stale retests)." },
-    { time: "session 1", text: "Sector ranking live: Healthcare, Real Estate and Private Banks lead on momentum. 42 tests passing; all 7 app pages load." }
+    { time: "session 1", text: "Stage 1 built: holdings, universe, prices, technicals, Excel, app, sync." },
+    { time: "session 1", text: "Price-based stage 2 built: indices, market scan, rounding bottom, sector ranking." },
+    { time: "session 1", text: "Claude Code non-interactive mode tested: works with the existing login, no API key." },
+    { time: "session 1", text: "Reading results from NSE/BSE websites was blocked by a safety guard. Not worked around." },
+    { time: "session 1", text: "Built importer for screener.in company exports, financial engine, red flags and 100-point score." },
+    { time: "session 1", text: "Built rule-based BUY/ADD/HOLD/EXIT engine. All 31 holdings show WAIT until statements are imported." },
+    { time: "session 1", text: "Real AI deep dive generated for Gland Pharma; it stayed within the stored facts." },
+    { time: "session 1", text: "32-sheet workbook generated and opened in Excel: 32 sheets, formulas calculate, 4 dashboard charts." },
+    { time: "session 1", text: "daily-report pipeline ran end to end with every step succeeding." }
   ]
 };

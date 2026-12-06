@@ -64,6 +64,8 @@ def snapshot(df: pd.DataFrame) -> dict:
         "bb_upper": (mid + 2 * sd).iloc[-1], "bb_lower": (mid - 2 * sd).iloc[-1],
         "avg_volume_20": vol20.iloc[-1], "volume": df["volume"].iloc[-1],
         "volume_ratio": (df["volume"] / vol20).iloc[-1],
+        "low_20d": df["low"].tail(20).min() if len(df) >= 20 else None,
+        "high_20d": df["high"].tail(20).max() if len(df) >= 20 else None,
         "high_52w": year["high"].max() if len(df) >= 250 else None,
         "low_52w": year["low"].min() if len(df) >= 250 else None,
     }

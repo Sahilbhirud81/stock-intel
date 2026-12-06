@@ -13,3 +13,6 @@ output/
 ~$*
 *.duckdb
 *.duckdb.wal
+
+# Downloaded company exports (imported into data/fundamentals)
+inbox/
