@@ -1,0 +1,10 @@
+{
+  "note": "User-supplied broker snapshot. Snapshot date and price timestamp were not supplied; LTPs are a historical baseline, not verified current prices. Never overwrite this file.",
+  "total_invested": "336452.51",
+  "current_market_value": "380087.60",
+  "unrealized_profit": "43635.09",
+  "overall_return_pct": "12.97",
+  "daily_pl": "-803.79",
+  "daily_pl_pct": "-0.21",
+  "holdings_count": 31
+}
