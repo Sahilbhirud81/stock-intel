@@ -1,0 +1,10 @@
+{
+  "history_from": "2025-02-10",
+  "history_to": "2026-12-04",
+  "trading_days": 449,
+  "symbols_tested": 3352,
+  "benchmark": "Nifty 50 (price index, no dividends)",
+  "round_trip_cost_pct": 0.4,
+  "trades_excluded_suspect_corporate_action": 28,
+  "benchmark_days_missing": 0
+}

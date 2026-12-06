@@ -1,6 +1,6 @@
 # Post-market report: 2026-12-04
 
-Generated 2026-12-06T17:39:33. Prices are exchange closing prices for 2026-12-04, not live prices. Research support only; nothing here is a guaranteed outcome.
+Generated 2026-12-06T18:14:55. Prices are exchange closing prices for 2026-12-04, not live prices. Research support only; nothing here is a guaranteed outcome.
 
 ## 1. Portfolio summary
 
@@ -38,7 +38,7 @@ Biggest rises: PARAS +7.1%, TIMEX +2.5%, MAHABANK +2.4%
 | DATAPATTNS | 4,409.90 | -0.34 | 2,573.20 | 41.19 | 2.32 | Uptrend |  | 69.50 | WAIT |
 | CPPLUS | 4,194.00 | -3.14 | 362.50 | 4.52 | 2.21 | Uptrend |  | 73.10 | WAIT |
 | FINCABLES | 1,174.20 | -2.83 | -587.16 | -6.67 | 2.16 | Above 200 DMA, mixed |  | 51.30 | WAIT |
-| HSCL | 539.55 | 0.75 | 7,146.75 | 755.07 | 2.13 | Downtrend |  | 14.80 | WAIT |
+| HSCL | 539.55 | 0.75 | 7,146.75 | 755.07 | 2.13 | Downtrend |  | 14.70 | WAIT |
 | ZENTEC | 1,934.40 | -2.44 | 1,381.60 | 21.74 | 2.04 | Uptrend |  | 79.90 | WAIT |
 | GRWRHITECH | 7,504.50 | -0.34 | 2,862.00 | 61.65 | 1.98 | Uptrend |  | 64.00 | WAIT |
 | VINCOFE | 149.18 | -0.20 | -769.12 | -10.08 | 1.81 | Below 200 DMA, mixed |  | 36.20 | WAIT |

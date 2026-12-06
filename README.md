@@ -5,17 +5,23 @@ it never places orders and never guarantees returns.
 
 ## Status
 
-Built: portfolio import and review, NSE/BSE universe, daily prices, technicals, market-wide
-technical scan, rounding-bottom detection, sector momentum, financial engine and 100-point score,
-rule-based research actions, AI research notes through Claude Code, the 32-sheet workbook, the
-daily pipeline and two-way sync.
+Built and tested: portfolio import and review, trade recording (FIFO lots), NSE/BSE universe, daily
+prices, technicals, market-wide technical scan, nine chart patterns, sector momentum, financial
+engine and 100-point score, rule-based research actions, AI research notes and document reviews
+through Claude Code, order-book and concall tables from documents you supply, price-signal
+backtesting, the 32-sheet workbook, the daily pipeline, Telegram/email notifications and two-way sync.
 
 Needs the user's input: financial statements arrive as screener.in exports the user downloads
-(see `docs/USER_GUIDE.md`); until then every holding shows WAIT.
+(see `docs/USER_GUIDE.md`); until then every holding shows WAIT. Concall, results and order-book
+documents must also be downloaded by the user.
 
-Not built: automatic announcements, results and transcript download; order-book and news tables;
-other chart patterns; backtesting; Telegram and email alerts; Docker packaging; recording trades.
-See `progress/progress.html`, `docs/USER_GUIDE.md` and `docs/CALCULATIONS.md`.
+Written but not tested: `Dockerfile` and `docker-compose.yml` (Docker was not running), and real
+Telegram/email delivery (no credentials were available; only the failure and "not configured"
+paths are tested).
+
+Not built: automatic download of announcements, results and transcripts; the news table;
+whole-market financial statements (no free legitimate source); backtests of strategies that need
+financial statements. See `progress/progress.html`, `docs/USER_GUIDE.md` and `docs/CALCULATIONS.md`.
 
 ## Set up on a machine (Windows)
 
@@ -47,6 +53,9 @@ Run as `.venv\Scripts\python -m stockintel <command>` with `PYTHONPATH=src`.
 | `concall-review`, `quarterly-review`, `orderbook-review SYMBOL FILE` | AI review of a document you supply |
 | `excel-update` | Rebuilds the 32-sheet workbook and the six focused exports in `output/` |
 | `daily-report` | Full run: data, scan, workbook, post-market report, sync (`--pre` for the pre-market note) |
+| `trade buy/sell/split/bonus SYMBOL QTY [PRICE]` | Records a trade you have already made. The baseline file is never changed |
+| `backtest` | Tests the price-based signals on the stored history (`--fast` skips the rounding bottom) |
+| `notify` | Sends the daily summary to Telegram/email if configured in `.env` (`--dry-run` to preview) |
 | `sync` | Two-way sync with GitHub: commit, pull, push. Refuses while the repo is public |
 
 App: `.venv\Scripts\streamlit run app\app.py`
@@ -73,9 +82,14 @@ Daily routine: `prices-update`, `indices-update`, `market-scan`, `excel-update`,
 - Prices are end-of-day closes, not live.
 - The exchange price files are not split-adjusted. Splits and large bonus issues are inferred from
   the overnight price gap and ISIN change; small bonus issues and demergers are not detected.
-- No fundamentals yet, so there is no fundamental or overall score and no BUY/HOLD/EXIT research.
+  A stock with a jump too large to be ordinary trading that could not be explained is marked
+  "Price data needs checking" and is not scored.
+- Fundamental and overall scores and BUY/HOLD/EXIT research exist only for companies whose
+  statements you have imported.
 - No market capitalisation (the free files carry no share counts).
 - Sector score is out of 45, not 100: only momentum, relative strength and breadth are measured.
-- Rounding-bottom detection sees about 14 months of history; longer bases are invisible to it.
+- Stored price history starts in February 2025, so patterns longer than that are invisible and
+  the backtest covers less than two years and one market phase.
+- Chart patterns are rule-based shape detection. They describe the past and fail often.
 - BSE membership means "appeared in the BSE daily price file on the last update date".
 - Stocks with median daily turnover under Rs 1 crore are marked Illiquid and not scored.

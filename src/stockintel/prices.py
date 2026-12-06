@@ -140,7 +140,17 @@ def detect_action_ratio(gap: float, isin_changed: bool) -> float | None:
     else:
         return None
     best = min(candidates, key=lambda r: abs(np.log(gap / r)))
-    return best if abs(gap / best - 1) <= tolerance else None
+    if abs(gap / best - 1) <= tolerance:
+        return best
+    if isin_changed and gap < 0.6:
+        # A new ISIN together with a fall this large is a corporate action (for example a split and
+        # a bonus on the same day), but the ratio is not a common one. The gap itself is used as an
+        # approximate ratio: it is wrong by whatever the stock really moved overnight.
+        return float(gap)
+    return None
+
+
+SUSPECT_GAP = (0.65, 1.5)    # an overnight move outside this range that was not adjusted is not believable
 
 
 def adjust_for_corporate_actions(one: pd.DataFrame) -> pd.DataFrame:
@@ -165,4 +175,7 @@ def adjust_for_corporate_actions(one: pd.DataFrame) -> pd.DataFrame:
     one["adj_factor"] = factor
     one["adj_ratio"] = step.where(event)
     one["adj_event"] = event
+    # Left unadjusted but too large to be ordinary trading: probably a bonus, demerger or capital
+    # reduction the rules above cannot identify. Flagged so that callers can exclude the period.
+    one["adj_suspect"] = ~event & ((gap < SUSPECT_GAP[0]) | (gap > SUSPECT_GAP[1])) & gap.notna()
     return one

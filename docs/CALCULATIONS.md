@@ -82,10 +82,49 @@ Exchange price files are unadjusted. An adjustment is inferred when the overnigh
 12% of a common ratio; without one, only falls beyond 28% within 8% of a ratio of 2/3 or less.
 Small bonus issues and demergers are not detected.
 
+With an ISIN change and a fall of more than 40% that matches no common ratio (for example a split
+and a bonus on the same day), the gap itself is used as the ratio. That is approximate: it is wrong
+by whatever the share really moved overnight.
+
+A gap below 0.65 or above 1.5 that was not adjusted is flagged (`adj_suspect`). The scan marks such
+a stock "Price data needs checking" and does not score it; the backtest drops any trade whose
+signal window or holding period contains one.
+
 ## Rounding bottom (`patterns.rounding_bottom`)
 
 See the function's docstring for the six rules. Target = neckline + (neckline - base low).
 Invalidation = lowest low of the last 20 days. Both are scenarios, not forecasts.
+
+## Other chart patterns (`patterns.detect_all`)
+
+Double bottom, cup and handle, ascending triangle, symmetrical triangle, bullish flag, flat base
+(rectangle breakout), higher highs and higher lows, inverse head and shoulders. Each is built from
+swing highs and lows (`patterns.pivots`); the exact rules are in each function's docstring. Status
+is Forming, Near Breakout (within 3% below the level) or Breakout (close above the level). Target is
+the measured move and invalidation is the pattern's low: scenarios, not forecasts. Confidence is a
+0-100 rule score for how cleanly the shape fits, not a probability of success. Illiquid stocks are
+not checked.
+
+## Backtest (`backtest`)
+
+Signals, each using only data up to the signal day's close:
+
+- BRK: close above the highest close of the previous 60 days, volume at least 1.5x the 20-day
+  average, close above the 200-day average.
+- TRD: close crosses above the 50-day average while the 50-day is above the 200-day.
+- RB: rounding bottom reaching "Breakout Confirmed" (checked every 5 trading days).
+
+Liquidity: median turnover of the 20 days before the signal at least Rs 1 crore. Entry: next
+trading day's open. Exit: close after 21, 63, 126 or 250 trading days. A horizon that has not been
+reached yet is not counted. Cost: 0.4% per round trip. Benchmark: Nifty 50 price index over the
+same dates. At most one signal per strategy per stock in 20 trading days. All NSE symbols in the
+stored files are tested, including ones that later stopped trading (last available close is used,
+marked "Exit data missing").
+
+Limits: under two years of history and one market phase; no dividends on either side; a fixed cost
+instead of real slippage and impact, which understates the cost in small stocks; overlapping trades
+are not a portfolio, so averages are per trade and not a portfolio return; a renamed symbol looks
+like a stock that stopped trading; fundamentals-based strategies are not tested.
 
 ## Research action (`decisions.decide`)
 

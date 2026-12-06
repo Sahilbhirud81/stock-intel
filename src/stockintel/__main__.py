@@ -196,6 +196,60 @@ def cmd_portfolio_risk(args):
     print("Available capital and risk tolerance: " + ("set" if cfg["available_capital"] is not None else "not set; position sizing is not calculated"))
 
 
+def cmd_trade(args):
+    from . import portfolio, universe
+    symbol = args.symbol.upper()
+    if args.side.upper() == "BUY":
+        known = {h.supplied_symbol for h in portfolio.current_holdings()}
+        if symbol not in known:
+            hit = universe.resolve([symbol], universe.load()).iloc[0]
+            if hit["status"] != "RESOLVED":
+                raise SystemExit(f"{symbol} is not an exact NSE or BSE symbol in the universe. Nothing recorded.")
+            print(f"New holding: {hit['company_name']} ({hit['isin']})")
+    try:
+        row = portfolio.record_transaction(symbol, args.side, args.quantity, args.price, args.date, args.note or "")
+    except ValueError as exc:
+        raise SystemExit(f"Not recorded: {exc}")
+    print("Recorded:", {k: v for k, v in row.items() if v != ""})
+    pos = portfolio.positions().get(symbol)
+    qty = sum(lot["quantity"] for lot in pos["lots"])
+    print(f"{symbol} now: {qty} shares in {len(pos['lots'])} lot(s); realised P&L so far {pos['realized_pl']:.2f}")
+
+
+def cmd_backtest(args):
+    import pandas as pd
+    from . import backtest
+    print("Backtesting every NSE equity in the stored price files. This takes a few minutes.")
+    trades, summary, meta = backtest.run(with_patterns=not args.fast,
+                                         progress=lambda n, total: print(f"  {n}/{total}", flush=True))
+    backtest.save(trades, summary, meta)
+    print(f"\nHistory: {meta['history_from']} to {meta['history_to']} ({meta['trading_days']} trading days). "
+          f"Benchmark: {meta['benchmark']}. Cost: {meta['round_trip_cost_pct']}% per round trip.")
+    if summary.empty:
+        print("No completed trades: the stored history is too short.")
+        return
+    with pd.option_context("display.width", 250, "display.float_format", "{:,.2f}".format):
+        print(summary[["strategy_id", "horizon", "trades", "win_rate_pct", "avg_net_return_pct", "median_net_return_pct",
+                       "avg_benchmark_return_pct", "avg_excess_return_pct", "share_beating_benchmark_pct",
+                       "avg_max_drawdown_pct", "worst_trade_pct"]].to_string(index=False))
+    for code, name in backtest.STRATEGIES.items():
+        print(f"  {code}: {name}")
+    print("Past signals over a short period. This says nothing certain about future returns.")
+
+
+def cmd_notify(args):
+    from . import notify
+    ch = notify.channels()
+    if not ch:
+        print("No notification channel is configured. Copy .env.example to .env and fill it in.")
+        return
+    subject, text = notify.daily_message()
+    if args.dry_run:
+        print(f"Would send on: {', '.join(ch)}\n\n{subject}\n\n{text}")
+        return
+    print(notify.send(subject, text))
+
+
 def cmd_sync(args):
     from . import sync
     print(sync.sync(args.message))
@@ -232,6 +286,20 @@ def main() -> None:
     p.set_defaults(fn=cmd_daily_report)
     sub.add_parser("portfolio-action-history", help="Past research actions and what you did").set_defaults(fn=cmd_action_history)
     sub.add_parser("portfolio-risk", help="Concentration, volatility, drawdown, correlation").set_defaults(fn=cmd_portfolio_risk)
+    p = sub.add_parser("trade", help="Record a trade you have already made: trade buy GLAND 2 3400 --date 2026-12-08")
+    p.add_argument("side", choices=["buy", "sell", "split", "bonus"])
+    p.add_argument("symbol")
+    p.add_argument("quantity", help="Shares; for split, new shares per old; for bonus, bonus shares per share held")
+    p.add_argument("price", nargs="?", help="Price per share (buy and sell only)")
+    p.add_argument("--date", help="YYYY-MM-DD, default today")
+    p.add_argument("--note")
+    p.set_defaults(fn=cmd_trade)
+    p = sub.add_parser("backtest", help="Test the price-based signals on stored history")
+    p.add_argument("--fast", action="store_true", help="Skip the slower rounding-bottom strategy")
+    p.set_defaults(fn=cmd_backtest)
+    p = sub.add_parser("notify", help="Send the daily summary to Telegram/email (if configured in .env)")
+    p.add_argument("--dry-run", action="store_true", help="Show the message without sending it")
+    p.set_defaults(fn=cmd_notify)
     p = sub.add_parser("sync", help="Two-way sync with GitHub (pull then push)")
     p.add_argument("-m", "--message", default="Sync")
     p.set_defaults(fn=cmd_sync)

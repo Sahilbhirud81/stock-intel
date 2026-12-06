@@ -13,8 +13,14 @@ ACTION_PLACEHOLDER = "Not yet assessed"
 
 
 def build() -> pd.DataFrame:
-    holdings = portfolio.load_holdings()
-    ident = pd.read_csv(universe.IDENTITY_FILE, dtype=str).set_index("supplied_symbol")
+    holdings = portfolio.current_holdings()
+    ident = pd.read_csv(universe.IDENTITY_FILE, dtype=str)
+    unknown = [h.supplied_symbol for h in holdings if h.supplied_symbol not in set(ident["supplied_symbol"])]
+    if unknown:                                   # a newly bought stock: verify it against the universe
+        ident = pd.concat([ident, universe.resolve(unknown, universe.load()).astype(str).replace("nan", None)],
+                          ignore_index=True)
+        ident.to_csv(universe.IDENTITY_FILE, index=False)
+    ident = ident.set_index("supplied_symbol")
     isins = [i for i in ident["isin"].dropna()]
     history = prices.load(isins, nse_symbols=[s for s in ident["nse_symbol"].dropna()])
     rows = []

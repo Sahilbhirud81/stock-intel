@@ -73,6 +73,107 @@ def load_holdings(path: Path = HOLDINGS_FILE) -> list[Holding]:
     return rows
 
 
+# ---- transactions after the baseline -------------------------------------------
+# The baseline file is never edited. Purchases, sales, splits and bonuses are appended to
+# transactions.csv, and current holdings are worked out from baseline + transactions.
+
+TRANSACTIONS_FILE = DATA_DIR / "transactions.csv"
+TXN_COLUMNS = ["date", "symbol", "side", "quantity", "price", "note", "recorded_at"]
+SIDES = ("BUY", "SELL", "SPLIT", "BONUS")
+
+
+def load_transactions(path: Path | None = None) -> list[dict]:
+    path = path or TRANSACTIONS_FILE
+    if not path.exists():
+        return []
+    with path.open(newline="", encoding="utf-8") as f:
+        rows = list(csv.DictReader(f))
+    return sorted(rows, key=lambda r: (r["date"], r["recorded_at"]))
+
+
+def record_transaction(symbol: str, side: str, quantity, price=None, date: str | None = None,
+                       note: str = "", path: Path | None = None, holdings_path: Path | None = None) -> dict:
+    """Append one confirmed transaction. Rejects anything that cannot be true.
+
+    BUY/SELL: quantity = shares, price = price per share.
+    SPLIT:    quantity = new shares per old share (5 for a 1-into-5 split); price ignored.
+    BONUS:    quantity = bonus shares per share held (1 for a 1:1 bonus); price ignored.
+    """
+    import datetime as dt
+    path = path or TRANSACTIONS_FILE
+    side, symbol = side.upper(), symbol.strip().upper()
+    if side not in SIDES:
+        raise ValueError(f"side must be one of {SIDES}")
+    qty = Decimal(str(quantity))
+    if qty <= 0:
+        raise ValueError("quantity must be positive")
+    if side in ("BUY", "SELL"):
+        if price is None or Decimal(str(price)) <= 0:
+            raise ValueError("price per share is required for BUY and SELL")
+        if qty != qty.to_integral_value():
+            raise ValueError("share quantity must be a whole number")
+    held = {h.supplied_symbol: h for h in current_holdings(path, holdings_path)}
+    if side != "BUY" and symbol not in held:
+        raise ValueError(f"{symbol} is not a current holding")
+    if side == "SELL" and qty > held[symbol].quantity:
+        raise ValueError(f"cannot sell {qty} of {symbol}: only {held[symbol].quantity} held")
+    row = {"date": date or dt.date.today().isoformat(), "symbol": symbol, "side": side, "quantity": str(qty),
+           "price": "" if price is None or side in ("SPLIT", "BONUS") else str(Decimal(str(price))),
+           "note": note, "recorded_at": dt.datetime.now().isoformat(timespec="seconds")}
+    dt.date.fromisoformat(row["date"])
+    path.parent.mkdir(parents=True, exist_ok=True)
+    new_file = not path.exists()
+    with path.open("a", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, fieldnames=TXN_COLUMNS)
+        if new_file:
+            w.writeheader()
+        w.writerow(row)
+    return row
+
+
+def positions(txn_path: Path | None = None, holdings_path: Path | None = None) -> dict:
+    """Per symbol: open purchase lots (first in, first out) and realised profit from sales.
+
+    The baseline is one lot per holding at its average cost, with no purchase date.
+    """
+    book = {h.supplied_symbol: {"lots": [{"date": "baseline", "quantity": Decimal(h.quantity), "cost": h.average_cost}],
+                                "realized_pl": Decimal(0), "supplied_ltp": h.supplied_ltp}
+            for h in load_holdings(holdings_path or HOLDINGS_FILE)}
+    for t in load_transactions(txn_path):
+        entry = book.setdefault(t["symbol"], {"lots": [], "realized_pl": Decimal(0), "supplied_ltp": None})
+        qty = Decimal(t["quantity"])
+        if t["side"] == "BUY":
+            entry["lots"].append({"date": t["date"], "quantity": qty, "cost": Decimal(t["price"])})
+        elif t["side"] == "SELL":
+            price, left = Decimal(t["price"]), qty
+            for lot in entry["lots"]:
+                take = min(lot["quantity"], left)
+                entry["realized_pl"] += take * (price - lot["cost"])
+                lot["quantity"] -= take
+                left -= take
+                if left == 0:
+                    break
+            entry["lots"] = [lot for lot in entry["lots"] if lot["quantity"] > 0]
+        else:
+            factor = qty if t["side"] == "SPLIT" else 1 + qty
+            for lot in entry["lots"]:
+                lot["quantity"] *= factor
+                lot["cost"] /= factor
+    return book
+
+
+def current_holdings(txn_path: Path | None = None, holdings_path: Path | None = None) -> list[Holding]:
+    """Holdings today: baseline plus recorded transactions. Fully sold positions drop out."""
+    out = []
+    for symbol, entry in positions(txn_path, holdings_path).items():
+        qty = sum((lot["quantity"] for lot in entry["lots"]), Decimal(0))
+        if qty <= 0:
+            continue
+        cost = sum((lot["quantity"] * lot["cost"] for lot in entry["lots"]), Decimal(0)) / qty
+        out.append(Holding(symbol, int(qty), cost, entry["supplied_ltp"]))
+    return out
+
+
 def load_broker_totals(path: Path = BROKER_FILE) -> dict:
     return json.loads(path.read_text(encoding="utf-8"))
 

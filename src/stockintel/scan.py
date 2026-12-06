@@ -76,11 +76,18 @@ def scan_instrument(one: pd.DataFrame) -> dict:
     row.update(snap)
     row["trend"] = technicals.trend_label(snap)
     row["adjustments_applied"] = int(adjusted["adj_event"].sum())
+    row["unexplained_price_jumps"] = int(adjusted["adj_suspect"].sum())   # indicators may be distorted if > 0
     score, parts = technical_score(snap)
     row["score_ex_rs"] = score
     row.update({f"score_{k}": v for k, v in parts.items()})
     rb = patterns.rounding_bottom(adjusted) if row["liquidity_status"] != "Illiquid" else None
-    if rb:
+    others = patterns.detect_all(adjusted) if row["liquidity_status"] != "Illiquid" else []
+    if others:
+        row["other_patterns"] = "; ".join(f"{p['pattern']} ({p['status']})" for p in others)
+        row["pattern"] = others[0]["pattern"]
+        row["pattern_status"], row["pattern_level"] = others[0]["status"], others[0]["level"]
+        row["pattern_confidence"] = others[0]["confidence"]
+    if rb:                                           # the rounding bottom takes precedence as the headline
         row.update({f"rb_{k}": v for k, v in rb.items() if k != "pattern"})
         row["pattern"] = "Rounding Bottom"
     hi = snap.get("high_52w")
@@ -89,6 +96,12 @@ def scan_instrument(one: pd.DataFrame) -> dict:
         else "At 52W high" if hi and snap["close"] >= hi * 0.999
         else "Within 5% of 52W high" if hi and snap["close"] >= hi * 0.95 else "None")
     row["screening_status"] = "Illiquid" if row["liquidity_status"] == "Illiquid" else "Screened"
+    if row["screening_status"] == "Screened" and bool(adjusted["adj_suspect"].tail(260).any()):
+        # A jump too large for ordinary trading that could not be explained as a split or bonus.
+        # Averages, returns and patterns would be distorted, so the stock is not scored.
+        row["screening_status"] = "Price data needs checking"
+        for key in [k for k in row if k.startswith(("pattern", "rb_", "other_patterns"))]:
+            row.pop(key)
     return row
 
 

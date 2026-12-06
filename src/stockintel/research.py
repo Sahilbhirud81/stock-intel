@@ -157,4 +157,114 @@ def document_review(symbol: str, path: Path, kind: str) -> Path:
             f"- Source document: {path.name} (supplied by the user; {len(text):,} characters of text"
             f"{', only the first ' + format(MAX_DOCUMENT_CHARS, ',') + ' analysed' if truncated else ''})",
             "- AI interpretation of that document only. Verify figures against the original.", "", note, ""]
-    return _save(symbol, f"{kind}-review", "\n".join(head))
+    saved = _save(symbol, f"{kind}-review", "\n".join(head))
+    if kind in TABLE_FIELDS:
+        try:
+            n = extract_table(symbol, path.name, text[:MAX_DOCUMENT_CHARS], kind)
+            print(f"Table rows stored for the workbook: {n}")
+        except Exception as exc:                      # the written review is still kept
+            print(f"Table extraction failed ({exc}); the written review was saved.")
+    return saved
+
+
+# ---- structured rows for the Order_Book_Analysis and Concall_Analysis sheets ---------
+
+TABLE_DIR = RESEARCH_DIR / "tables"
+TABLE_FIELDS = {
+    "orderbook": ["previous_order_book", "current_order_book", "new_orders_received", "cancelled_orders",
+                  "executed_orders", "annual_revenue", "unit", "order_book_as_of", "order_award_status",
+                  "customer_concentration", "government_orders_pct", "private_orders_pct", "export_orders_pct",
+                  "expected_execution_period", "management_guidance", "execution_risk", "evidence_quote"],
+    "concall": ["concall_quarter", "call_date", "speaker", "discussion_topic", "management_statement", "guidance",
+                "order_book_update", "revenue_outlook", "margin_outlook", "capex_outlook", "risk_identified"],
+}
+NUMERIC_FIELDS = {"previous_order_book", "current_order_book", "new_orders_received", "cancelled_orders",
+                  "executed_orders", "annual_revenue", "government_orders_pct", "private_orders_pct", "export_orders_pct"}
+
+
+def parse_rows(answer: str, kind: str) -> list[dict]:
+    """Pull the JSON array out of Claude's answer. Unknown keys are dropped; missing ones stay empty."""
+    start, end = answer.find("["), answer.rfind("]")
+    if start < 0 or end <= start:
+        raise ValueError("no JSON array in the answer")
+    rows = json.loads(answer[start: end + 1])
+    out = []
+    for r in rows if isinstance(rows, list) else []:
+        if not isinstance(r, dict):
+            continue
+        row = {}
+        for k in TABLE_FIELDS[kind]:
+            v = r.get(k)
+            if k in NUMERIC_FIELDS:
+                v = v if isinstance(v, (int, float)) and not isinstance(v, bool) else None   # text is never coerced into a number
+            elif v is not None:
+                v = str(v).strip() or None
+            row[k] = v
+        if any(v is not None for v in row.values()):
+            out.append(row)
+    return out
+
+
+def numbers_in_document(rows: list[dict], text: str) -> list[dict]:
+    """Blank any extracted number whose digits do not appear in the document, and say so."""
+    digits = text.replace(",", "")
+    for row in rows:
+        dropped = []
+        for k in NUMERIC_FIELDS & row.keys():
+            v = row[k]
+            if v is None:
+                continue
+            forms = {f"{v:g}", f"{v:.1f}", f"{v:.2f}", str(int(v)) if float(v).is_integer() else f"{v}"}
+            if not any(f in digits for f in forms):
+                row[k] = None
+                dropped.append(k)
+        row["check"] = ("Removed, not found in the document: " + ", ".join(sorted(dropped))) if dropped \
+            else "Numbers found in the document text"
+    return rows
+
+
+def extract_table(symbol: str, document_name: str, text: str, kind: str) -> int:
+    fields = TABLE_FIELDS[kind]
+    what = ("ONE row describing the confirmed order book. Confirmed orders only: never add letters of intent, "
+            "bids, tenders, MoUs or prospects to any order-book number. Numbers exactly as stated, in the unit "
+            "the document uses (put that unit in \"unit\"). evidence_quote = a short exact quote for the current "
+            "order book. order_award_status = Confirmed, or what the document says."
+            if kind == "orderbook" else
+            "one row per distinct topic management spoke about (at most 15). speaker only if the document names "
+            "them. guidance = forward-looking statements only. Keep each field under 300 characters.")
+    prompt = (f"Extract facts from the document below into JSON.\n\n{RULES}\n\n"
+              f"Return ONLY a JSON array with {what}\nKeys, exactly: {json.dumps(fields)}.\n"
+              "Use null for anything the document does not state. Do not estimate or calculate missing values.\n\n"
+              f"<document name=\"{document_name}\">\n{text}\n</document>")
+    answer, status = run_claude(prompt, timeout=900)
+    if answer is None:
+        raise RuntimeError(status)
+    rows = parse_rows(answer, kind)
+    if kind == "orderbook":
+        rows = numbers_in_document(rows, text)
+    return store_rows(symbol, document_name, kind, rows)
+
+
+def store_rows(symbol: str, document_name: str, kind: str, rows: list[dict], base: Path | None = None) -> int:
+    """Add-only, except that re-running the same document for the same company replaces its rows."""
+    if not rows:
+        return 0
+    base = base or TABLE_DIR
+    base.mkdir(parents=True, exist_ok=True)
+    path = base / f"{kind}.csv"
+    new = pd.DataFrame(rows)
+    new.insert(0, "symbol", symbol.upper())
+    new["source_document"] = document_name
+    new["extracted_on"] = dt.date.today().isoformat()
+    new["extraction"] = "AI extraction from a user-supplied document; verify against the original"
+    if path.exists():
+        old = pd.read_csv(path, dtype=object)
+        old = old[~((old["symbol"] == symbol.upper()) & (old["source_document"] == document_name))]
+        new = pd.concat([old, new], ignore_index=True)
+    new.to_csv(path, index=False)
+    return len(rows)
+
+
+def load_table(kind: str, base: Path | None = None) -> pd.DataFrame:
+    path = (base or TABLE_DIR) / f"{kind}.csv"
+    return pd.read_csv(path) if path.exists() else pd.DataFrame()

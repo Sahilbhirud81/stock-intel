@@ -26,10 +26,10 @@ def load_history(isin: str, nse_symbol) -> pd.DataFrame:
 
 
 page = st.sidebar.radio("Page", ["My Portfolio", "Buy/Add/Hold/Sell Decisions", "Holding chart",
-                                 "Sector Intelligence", "Market Scan", "Rounding Bottom Scanner",
-                                 "Reports and Research", "All NSE/BSE stocks", "Reconciliation"])
-st.sidebar.caption("Price-based screening only. Fundamentals, overall scores and research actions "
-                   "are not loaded yet.")
+                                 "Sector Intelligence", "Market Scan", "Rounding Bottom Scanner", "Chart Patterns",
+                                 "Backtesting", "Reports and Research", "All NSE/BSE stocks", "Reconciliation"])
+st.sidebar.caption("Exchange closing prices, not live. Research support only: nothing is guaranteed "
+                   "and no order is ever placed.")
 
 
 @st.cache_data(ttl=300)
@@ -71,6 +71,61 @@ if page == "Sector Intelligence":
     st.caption("No official index, not tracked yet: " + ", ".join(sectors.NOT_TRACKED))
     st.stop()
 
+if page == "Chart Patterns":
+    st.title("Chart Patterns")
+    s = load_scan()
+    if s is None or "pattern_status" not in s:
+        st.warning("No pattern scan stored yet. Run: python -m stockintel market-scan")
+        st.stop()
+    st.caption(f"Rule-based shape detection on split-adjusted prices as of {s['scan_date'].iloc[0]}, liquid stocks only. "
+               "A pattern describes past prices; patterns fail often and are not forecasts. Level is the breakout "
+               "level, target is the measured move (a scenario), invalidation is where the pattern is void.")
+    p = s[s["pattern_status"].notna() & s["pattern"].notna() & (s["screening_status"] == "Screened")].copy()
+    kinds = sorted(p["pattern"].unique())
+    pick = st.multiselect("Pattern", kinds, default=kinds)
+    status = st.multiselect("Status", sorted(p["pattern_status"].unique()), default=sorted(p["pattern_status"].unique()))
+    p = p[p["pattern"].isin(pick) & p["pattern_status"].isin(status)]
+    v = p[["company_name", "nse_symbol", "close", "pattern", "pattern_status", "pattern_level", "pattern_confidence",
+           "other_patterns", "technical_score", "trend", "median_turnover_cr"]] \
+        .sort_values(["pattern_confidence", "technical_score"], ascending=False)
+    st.write(f"{len(v):,} stocks")
+    st.dataframe(v, hide_index=True, width="stretch", column_config=two_decimals(v))
+    st.stop()
+
+if page == "Backtesting":
+    st.title("Backtesting")
+    folder = Path(__file__).resolve().parents[1] / "data" / "backtests"
+    if not (folder / "summary.csv").exists():
+        st.warning("No backtest stored yet. Run: python -m stockintel backtest")
+        st.stop()
+    import json
+    meta = json.loads((folder / "meta.json").read_text(encoding="utf-8"))
+    summary = pd.read_csv(folder / "summary.csv")
+    st.caption(f"Past signals on stored prices from {meta['history_from']} to {meta['history_to']} "
+               f"({meta['trading_days']} trading days, {meta['symbols_tested']:,} NSE symbols including ones that later "
+               f"stopped trading). Entry at the next day's open, {meta['round_trip_cost_pct']}% cost per round trip, "
+               f"benchmark {meta['benchmark']}. The period is short and covers one market phase, so this is weak "
+               "evidence and says nothing certain about future returns. Results over 2, 3 and 5 years do not exist. "
+               "Strategies that need financial statements are not tested.")
+    names = summary.drop_duplicates("strategy_id").set_index("strategy_id")["strategy_name"]
+    for code, name in names.items():
+        st.write(f"**{code}**: {name}")
+    show = summary.drop(columns=["strategy_name"])
+    st.dataframe(show, hide_index=True, width="stretch", column_config=two_decimals(show))
+    trades = pd.read_parquet(folder / "trades.parquet")
+    a, b = st.columns(2)
+    code = a.selectbox("Strategy", list(names.index))
+    horizon = b.selectbox("Holding period", [h for h in ("1M", "3M", "6M", "1Y") if h in set(trades["horizon"])])
+    t = trades[(trades["strategy_id"] == code) & (trades["horizon"] == horizon)]
+    if len(t):
+        fig = go.Figure(go.Histogram(x=t["net_return_pct"].clip(-60, 150), nbinsx=60))
+        fig.update_layout(title=f"Net return per trade, % ({len(t):,} trades; clipped to -60..150)", height=350,
+                          margin=dict(l=10, r=10, t=40, b=10))
+        st.plotly_chart(fig, width="stretch")
+        v = t.sort_values("signal_date", ascending=False).drop(columns=["strategy_id", "strategy_name", "isin"]).head(2000)
+        st.dataframe(v, hide_index=True, width="stretch", column_config=two_decimals(v))
+    st.stop()
+
 if page in ("Market Scan", "Rounding Bottom Scanner"):
     s = load_scan()
     if s is None:
@@ -102,8 +157,8 @@ if page in ("Market Scan", "Rounding Bottom Scanner"):
         st.dataframe(v, hide_index=True, width="stretch", column_config=two_decimals(v))
     else:
         st.title("Rounding Bottom Scanner")
-        st.caption("Rule-based detection on about 14 months of split-adjusted prices, so bases longer than about "
-                   "a year cannot be seen. A detected pattern describes past prices; it is not a forecast. "
+        st.caption("Rule-based detection on the stored split-adjusted prices; bases longer than the stored history "
+                   "cannot be seen. A detected pattern describes past prices; it is not a forecast. "
                    "Target is the measured move (neckline plus base depth), a scenario and not a prediction.")
         rb = s[s.get("pattern") == "Rounding Bottom"] if "pattern" in s else s.iloc[0:0]
         stages = st.multiselect("Stage", sorted(rb["rb_stage"].unique()), default=sorted(rb["rb_stage"].unique()))

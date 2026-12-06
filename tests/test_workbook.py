@@ -23,7 +23,7 @@ def test_every_data_sheet_has_exact_headers_and_a_table(built):
     _, _, wb = built
     for name in workbook.ORDER[1:]:
         ws = wb[name]
-        header_row = 3 if name in workbook.NOT_BUILT else 1
+        header_row = 3 if name in workbook.NOT_BUILT or name in workbook.SHEET_NOTES else 1
         headers = [c.value for c in ws[header_row]][: len(workbook.SCHEMA[name])]
         assert headers == workbook.SCHEMA[name], name
         assert len(ws.tables) == 1, name

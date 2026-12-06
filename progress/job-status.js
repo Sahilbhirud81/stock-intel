@@ -1,7 +1,7 @@
 window.JOB_STATUS = {
   "job": "daily-report",
   "state": "done",
-  "updated": "2026-12-06T17:39:33",
+  "updated": "2026-12-06T18:14:55",
   "steps": [
     {
       "step": "Download prices",
@@ -21,7 +21,7 @@ window.JOB_STATUS = {
     {
       "step": "Market scan",
       "status": "done",
-      "detail": "1394 scored of 5053 eligible; 14 rounding bottoms"
+      "detail": "1390 scored of 5053 eligible; 14 rounding bottoms"
     },
     {
       "step": "Excel workbook and exports",
@@ -32,6 +32,11 @@ window.JOB_STATUS = {
       "step": "Post-market report",
       "status": "done",
       "detail": "2026-12-04_post-market.md"
+    },
+    {
+      "step": "Notifications",
+      "status": "done",
+      "detail": "not configured (see .env.example)"
     }
   ]
 };

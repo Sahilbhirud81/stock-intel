@@ -70,6 +70,16 @@ def run_pipeline(sync: bool = True) -> list[dict]:
     step("Market scan", do_scan)
     step("Excel workbook and exports", do_workbook)
     step("Post-market report", lambda: post_market().name)
+    def do_notify():
+        from . import notify
+        if not notify.channels():
+            return "not configured (see .env.example)"
+        result = notify.send(*notify.daily_message())
+        if any(v != "sent" for v in result.values()):
+            raise RuntimeError("; ".join(f"{k}: {v}" for k, v in result.items()))
+        return ", ".join(result)
+
+    step("Notifications", do_notify)
     if sync:
         step("Sync with GitHub", lambda: sync_mod.sync(f"Daily run {dt.date.today()}"))
     _status("daily-report", steps, "failed" if any(s["status"] == "failed" for s in steps) else "done")

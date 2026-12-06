@@ -1,0 +1,17 @@
+# Optional and NOT TESTED (Docker was not running when this was written).
+#   docker compose up app                                   -> dashboard on http://localhost:8501
+#   docker compose run --rm job daily-report --no-sync      -> daily run inside the container
+# AI research (claude -p) and Git sync use programs and logins on Windows itself, so run those
+# two outside Docker:  python -m stockintel stock-deep-dive ...  /  python -m stockintel sync
+services:
+  app:
+    build: .
+    ports: ["8501:8501"]
+    volumes: [".:/app"]
+    env_file: [{path: .env, required: false}]
+  job:
+    build: .
+    volumes: [".:/app"]
+    env_file: [{path: .env, required: false}]
+    entrypoint: ["python", "-m", "stockintel"]
+    profiles: ["job"]

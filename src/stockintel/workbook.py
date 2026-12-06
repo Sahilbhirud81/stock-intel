@@ -8,6 +8,7 @@ are created with their headers and left empty, never filled with invented values
 from __future__ import annotations
 
 import datetime as dt
+import json
 import shutil
 from pathlib import Path
 
@@ -139,11 +140,92 @@ ORDER = ["Dashboard", "Sector_Analysis", "Sector_Stock_Ranking", "NSE_BSE_Univer
          "Concall_Analysis", "Market_Wide_Scan", "Market_Top_Rankings", "Portfolio_Peer_Comparison",
          "Market_Coverage_Log"]
 NOT_BUILT = {
-    "Order_Book_Analysis": "No order-book data source yet. Use orderbook-review on a document for a written review.",
-    "Historical_Backtesting": "Backtesting is not built yet.",
-    "News_Announcements": "No announcements feed yet.",
-    "Concall_Analysis": "Concall reviews are saved as written notes under data/research; not tabulated yet.",
+    "News_Announcements": "No announcements feed is connected, so this sheet is empty. Nothing is invented to fill it.",
 }
+SHEET_NOTES: dict = {}          # one-line note shown above a table; filled by build_frames
+BACKTEST_SHEET_ROWS = 5000
+
+
+def _document_frames(u: pd.DataFrame, industry_of: dict) -> tuple[pd.DataFrame, pd.DataFrame]:
+    """Order-book and concall rows extracted from documents the user supplied."""
+    from . import research
+    by_symbol = u.dropna(subset=["nse_symbol"]).drop_duplicates("nse_symbol").set_index("nse_symbol")
+
+    def identify(t: pd.DataFrame) -> pd.DataFrame:
+        t = t.copy()
+        t["stock_id"] = t["symbol"].map(by_symbol["stock_id"])
+        t["company_name"] = t["symbol"].map(by_symbol["company_name"]).fillna(t["symbol"])
+        t["sector"] = t["symbol"].map(by_symbol["isin"]).map(industry_of)
+        t["source"] = t["source_document"].astype(str) + " (" + t["extraction"].astype(str) + ")"
+        return t
+
+    ob = research.load_table("orderbook")
+    if len(ob):
+        ob = identify(ob)
+        num = lambda c: pd.to_numeric(ob.get(c), errors="coerce")
+        prev, cur, rev = num("previous_order_book"), num("current_order_book"), num("annual_revenue")
+        ob["growth"] = ((cur / prev - 1) * 100).where((prev > 0) & cur.notna())
+        ob["to_revenue"] = (cur / rev).where((rev > 0) & cur.notna())
+        ob["guidance_note"] = ob["management_guidance"].fillna("").astype(str) + \
+            ob["unit"].map(lambda v: f" [amounts in {v}]" if isinstance(v, str) else " [unit not stated]")
+    cc = research.load_table("concall")
+    if len(cc):
+        cc = identify(cc)
+    SHEET_NOTES["Order_Book_Analysis"] = (
+        "Extracted by AI from documents you supplied (orderbook-review). Confirmed orders only. Verify every figure "
+        "against the original. Order_Book_Score is not calculated." if len(ob) else
+        "Empty: no order-book document has been reviewed yet. Run: orderbook-review SYMBOL file.pdf")
+    SHEET_NOTES["Concall_Analysis"] = (
+        "Extracted by AI from transcripts you supplied (concall-review). No recording was listened to. Verify "
+        "against the transcript." if len(cc) else
+        "Empty: no concall transcript has been reviewed yet. Run: concall-review SYMBOL transcript.pdf")
+    return (fit(ob, "Order_Book_Analysis", {
+        "Stock_ID": "stock_id", "Company_Name": "company_name", "Sector": "sector",
+        "Previous_Order_Book": "previous_order_book", "Current_Order_Book": "current_order_book",
+        "Order_Book_Growth_%": "growth", "New_Orders_Received": "new_orders_received",
+        "Cancelled_Orders": "cancelled_orders", "Executed_Orders": "executed_orders", "Annual_Revenue": "annual_revenue",
+        "Order_Book_to_Revenue": "to_revenue", "Order_Book_As_Of": "order_book_as_of",
+        "Order_Award_Status": "order_award_status", "Customer_Concentration": "customer_concentration",
+        "Government_Orders_%": "government_orders_pct", "Private_Orders_%": "private_orders_pct",
+        "Export_Orders_%": "export_orders_pct", "Expected_Execution_Period": "expected_execution_period",
+        "Management_Guidance": "guidance_note", "Execution_Risk": "execution_risk", "Source": "source"}),
+        fit(cc, "Concall_Analysis", {
+            "Stock_ID": "stock_id", "Company_Name": "company_name", "Concall_Quarter": "concall_quarter",
+            "Call_Date": "call_date", "Speaker": "speaker", "Discussion_Topic": "discussion_topic",
+            "Management_Statement": "management_statement", "Guidance": "guidance",
+            "Order_Book_Update": "order_book_update", "Revenue_Outlook": "revenue_outlook",
+            "Margin_Outlook": "margin_outlook", "Capex_Outlook": "capex_outlook", "Risk_Identified": "risk_identified",
+            "Transcript_URL": "source"}))
+
+
+def _backtest_frame(u: pd.DataFrame) -> pd.DataFrame:
+    from . import backtest
+    path = backtest.BT_DIR / "trades.parquet"
+    if not path.exists():
+        SHEET_NOTES["Historical_Backtesting"] = "Empty: no backtest has been run yet. Run: python -m stockintel backtest"
+        return fit(None, "Historical_Backtesting", {})
+    t = pd.read_parquet(path)
+    meta = json.loads((backtest.BT_DIR / "meta.json").read_text(encoding="utf-8"))
+    total = len(t)
+    t = t.sort_values(["signal_date", "symbol", "horizon"], ascending=[False, True, True]).head(BACKTEST_SHEET_ROWS).copy()
+    ids = u.drop_duplicates("isin").set_index("isin")
+    t["stock_id"] = t["isin"].map(ids["stock_id"])
+    t["company_name"] = t["isin"].map(ids["company_name"]).fillna(t["symbol"])
+    t["quality"] = "Official exchange prices; split adjustment inferred"
+    t["notes"] = "Horizon " + t["horizon"] + "; entry at next day's open on " + t["entry_date"].astype(str)
+    SHEET_NOTES["Historical_Backtesting"] = (
+        f"Past signals only, not a forecast. History {meta['history_from']} to {meta['history_to']} "
+        f"({meta['trading_days']} trading days), so results over 2, 3 and 5 years do not exist. Benchmark: "
+        f"{meta['benchmark']}. Costs {meta['round_trip_cost_pct']}% per round trip. Showing the latest {len(t):,} of "
+        f"{total:,} trades; all are in data/backtests/trades.parquet, summary in data/backtests/summary.csv.")
+    return fit(t, "Historical_Backtesting", {
+        "Strategy_ID": "strategy_id", "Strategy_Name": "strategy_name", "Stock_ID": "stock_id",
+        "Company_Name": "company_name", "Signal_Date": "signal_date", "Entry_Price": "entry_price",
+        "Exit_Date": "exit_date", "Exit_Price": "exit_price", "Holding_Period_Days": "holding_days",
+        "Gross_Return_%": "gross_return_pct", "Transaction_Cost": "cost_pct", "Net_Return_%": "net_return_pct",
+        "Benchmark_Return_%": "benchmark_return_pct", "Excess_Return_%": "excess_return_pct",
+        "Maximum_Drawdown": "max_drawdown_pct", "Signal_Status": "status", "Data_Quality": "quality",
+        "Backtest_Notes": "notes"})
 SOURCES = {
     "prices": ("NSE and BSE daily bhavcopy", "https://www.nseindia.com/all-reports", "Daily"),
     "universe": ("NSE equity lists; BSE daily bhavcopy", "https://www.nseindia.com/market-data/securities-available-for-trading", "Daily"),
@@ -497,7 +579,12 @@ def build_frames() -> dict:
             lambda r: f"{r['trend']}; 6M return {r['chg_6m_pct']:.0f}%" if fc.ok(r.get("chg_6m_pct")) else r["trend"],
             "Price strength only; no financial check done")
         if rb is not None and len(rb):
-            add("Rounding Bottom", rb, "rb_confidence", lambda r: f"Stage: {r['rb_stage']}", "Pattern describes the past; base history limited to about 14 months")
+            add("Rounding Bottom", rb, "rb_confidence", lambda r: f"Stage: {r['rb_stage']}", "Pattern describes the past; long bases need long history")
+        if "pattern_confidence" in screened:
+            near = screened[screened["pattern_status"].isin(["Breakout", "Near Breakout"]) & (screened["pattern"] != "Rounding Bottom")]
+            add("Chart patterns at or near breakout", near.sort_values(["pattern_confidence", "technical_score"], ascending=False),
+                "pattern_confidence", lambda r: f"{r['pattern']} ({r['pattern_status']}), level {r['pattern_level']:,.2f}",
+                "Rule-based shape detection; patterns fail often; no financial check done")
     for n, r in enumerate(sec.dropna(subset=["momentum_score_of_45"]).head(10).to_dict("records"), start=1):
         rankings.append({"date": r["as_of"], "strategy": "Strongest sectors", "rank": n, "company_name": r["sector_name"],
                          "sector": r["sector_name"], "price": r["index_value"], "score": r["momentum_score_of_45"],
@@ -617,6 +704,8 @@ def build_frames() -> dict:
     F["Watchlist"] = wl.reindex(columns=SCHEMA["Watchlist"]) if wl is not None else fit(None, "Watchlist", {})
     for name in NOT_BUILT:
         F[name] = fit(None, name, {})
+    F["Order_Book_Analysis"], F["Concall_Analysis"] = _document_frames(u, industry_of)
+    F["Historical_Backtesting"] = _backtest_frame(u)
 
     refresh = {"Portfolio": "Each review", "Financial": "On import", "Sector": "Daily", "Configuration": "User edit"}
     F["Data_Dictionary"] = pd.DataFrame([
@@ -676,8 +765,9 @@ PORTFOLIO_FORMULAS = {
 def _write_table(book, name: str, df: pd.DataFrame, formats: dict, formulas: dict | None = None):
     ws = book.add_worksheet(name)
     start = 0
-    if name in NOT_BUILT:
-        ws.write(0, 0, NOT_BUILT[name], formats["note"])
+    note = NOT_BUILT.get(name) or SHEET_NOTES.get(name)
+    if note:
+        ws.write(0, 0, note, formats["note"])
         start = 2
     data = df.astype(object).where(df.notna(), None)
     data = data.apply(lambda col: col.map(lambda v: ("Yes" if v else "No") if isinstance(v, (bool, np.bool_)) else v))

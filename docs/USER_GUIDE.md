@@ -37,9 +37,40 @@ you supply; verify figures against the original.
 
 ## Changing holdings
 
-Recording purchases and sales is not built yet. `data\portfolio\baseline_holdings.csv` is the
-original record and must stay as it is, so do not edit it by hand. Until a transactions file
-exists, tell Claude Code about a trade and ask for the holdings to be updated.
+After you have made a trade with your broker, record it:
+
+- `trade buy GLAND 2 3400 --date 2026-12-08`
+- `trade sell KMEW 10 1250`
+- `trade split KMEW 5` (each share became 5) or `trade bonus KMEW 1` (1 bonus share per share held)
+
+Trades go to `data\portfolio\transactions.csv`. Sales use the oldest shares first (FIFO) and the
+realised profit is kept. `data\portfolio\baseline_holdings.csv` is the original record and is
+never changed, so do not edit it by hand. The app never places an order: a research action in a
+report stays a suggestion until you record what you actually did.
+
+## Order-book and concall tables
+
+`orderbook-review` and `concall-review` also store rows for the Order_Book_Analysis and
+Concall_Analysis sheets (`data\research\tables\`). Only confirmed orders count as order book. An
+order-book number that cannot be found in the document's text is removed rather than kept.
+Running the same document again replaces its rows. Verify the figures against the original.
+
+## Backtesting
+
+`backtest` tests three price-based signals on the stored history and writes
+`data\backtests\`. See the Backtesting page of the app. Read the limits printed with the result:
+the period is short, so treat it as weak evidence.
+
+## Notifications (optional)
+
+Copy `.env.example` to `.env`, fill in Telegram and/or email settings, then `notify --dry-run` to
+preview and `notify` to send. `daily-report` sends the summary automatically once configured.
+`.env` never goes to GitHub, so set it up on each machine.
+
+## Docker (optional, untested)
+
+`docker compose up app` should serve the app on http://localhost:8501. This was written without a
+running Docker engine and has not been tested. The virtual environment is the supported way.
 
 ## Excel
 
