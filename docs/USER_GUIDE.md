@@ -67,10 +67,25 @@ Copy `.env.example` to `.env`, fill in Telegram and/or email settings, then `not
 preview and `notify` to send. `daily-report` sends the summary automatically once configured.
 `.env` never goes to GitHub, so set it up on each machine.
 
-## Docker (optional, untested)
+## Docker (optional)
 
-`docker compose up app` should serve the app on http://localhost:8501. This was written without a
-running Docker engine and has not been tested. The virtual environment is the supported way.
+Start Docker Desktop, then:
+
+- `docker compose up -d app` serves the app on http://localhost:8501 (`docker compose down` stops it).
+- `docker compose run --rm job portfolio-review` runs any command inside the container.
+
+Data stays in the project folder. AI research notes and `sync` use Claude Code and Git on Windows
+itself, so run those two outside Docker. Docker is not needed: the virtual environment does everything.
+
+## Setting up Telegram alerts (about 3 minutes)
+
+1. In Telegram, open a chat with `@BotFather`, send `/newbot`, follow the prompts. It gives you a token.
+2. Open a chat with your new bot and send it any message.
+3. In a browser open `https://api.telegram.org/bot<TOKEN>/getUpdates` and note the number after `"chat":{"id":`.
+4. Copy `.env.example` to `.env`, put the token in `TELEGRAM_BOT_TOKEN` and the number in `TELEGRAM_CHAT_ID`.
+5. Run `notify --dry-run`, then `notify`.
+
+Keep the token private: anyone holding it can send messages as your bot.
 
 ## Excel
 

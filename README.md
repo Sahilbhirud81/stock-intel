@@ -15,9 +15,10 @@ Needs the user's input: financial statements arrive as screener.in exports the u
 (see `docs/USER_GUIDE.md`); until then every holding shows WAIT. Concall, results and order-book
 documents must also be downloaded by the user.
 
-Written but not tested: `Dockerfile` and `docker-compose.yml` (Docker was not running), and real
-Telegram/email delivery (no credentials were available; only the failure and "not configured"
-paths are tested).
+Docker (optional): `docker compose up app` serves the app on http://localhost:8501; tested.
+
+Written but not tested: real Telegram/email delivery (no credentials were available; only the
+failure and "not configured" paths are tested).
 
 Not built: automatic download of announcements, results and transcripts; the news table;
 whole-market financial statements (no free legitimate source); backtests of strategies that need

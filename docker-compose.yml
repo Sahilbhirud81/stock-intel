@@ -1,4 +1,4 @@
-# Optional and NOT TESTED (Docker was not running when this was written).
+# Optional. Docker Desktop must be running first.
 #   docker compose up app                                   -> dashboard on http://localhost:8501
 #   docker compose run --rm job daily-report --no-sync      -> daily run inside the container
 # AI research (claude -p) and Git sync use programs and logins on Windows itself, so run those

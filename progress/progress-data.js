@@ -50,7 +50,7 @@ window.PROGRESS = {
         { t: "Backtesting of 3 price signals (11,900 trades, costs, Nifty 50 benchmark)", s: "done", note: "Under 2 years of history: weak evidence. Fundamentals-based strategies not tested" },
         { t: "Telegram and email alerts", s: "doing", note: "Built; not sent for real yet. Needs you: copy .env.example to .env and fill it in" },
         { t: "Windows Task Scheduler scripts", s: "doing", note: "Written; you run scripts\\register_tasks.ps1 once on one machine" },
-        { t: "Docker packaging", s: "doing", note: "Files written but NOT tested: Docker is not running on this PC" },
+        { t: "Docker packaging", s: "done", note: "Tested: image builds, app serves on port 8501, 102 tests pass inside the container" },
         { t: "Documentation: calculations and user guide", s: "done" },
         { t: "Automated tests: 102 passing", s: "done" }
       ]
@@ -69,6 +69,8 @@ window.PROGRESS = {
     { time: "session 2", text: "Backtest built. First run showed fake -95% losses from a split plus bonus on one day; adjustment fixed and unexplained jumps are now excluded." },
     { time: "session 2", text: "Order-book and concall table extraction built; tested on a made-up document: bids and MoUs were kept out of the order book." },
     { time: "session 2", text: "Telegram/email notifications and Docker files written. Docker untested." },
-    { time: "session 2", text: "102 tests pass; all 11 app pages load; daily pipeline ran with every step succeeding." }
+    { time: "session 2", text: "102 tests pass; all 11 app pages load; daily pipeline ran with every step succeeding." },
+    { time: "session 2", text: "Docker Desktop started and the Docker setup tested end to end. It works." },
+    { time: "session 2", text: "Still waiting on you: screener.in exports for research actions, and Telegram/email details for alerts." }
   ]
 };
