@@ -25,8 +25,95 @@ def load_history(isin: str, nse_symbol) -> pd.DataFrame:
     return prices.adjust_for_corporate_actions(one) if len(one) else one
 
 
-page = st.sidebar.radio("Page", ["My Portfolio", "Holding chart", "All NSE/BSE stocks", "Reconciliation"])
-st.sidebar.caption("Stage 1 build. Fundamentals, scoring and research actions are not loaded yet.")
+page = st.sidebar.radio("Page", ["My Portfolio", "Holding chart", "Sector Intelligence", "Market Scan",
+                                 "Rounding Bottom Scanner", "All NSE/BSE stocks", "Reconciliation"])
+st.sidebar.caption("Price-based screening only. Fundamentals, overall scores and research actions "
+                   "are not loaded yet.")
+
+
+@st.cache_data(ttl=300)
+def load_scan():
+    from stockintel import scan
+    return scan.latest()
+
+
+@st.cache_data(ttl=300)
+def load_sectors():
+    from stockintel import indices, sectors
+    s = load_scan()
+    b = sectors.breadth(s, indices.load_industry()) if s is not None else None
+    return sectors.analyse(indices.load(), b)
+
+
+def two_decimals(df):
+    return {c: st.column_config.NumberColumn(format="%.2f") for c in df.select_dtypes("number").columns}
+
+
+if page == "Sector Intelligence":
+    from stockintel import sectors
+    st.title("Sector Intelligence")
+    sec = load_sectors()
+    st.caption(f"NSE sector index closes to {sec['as_of'].dropna().max()}. Score is out of 45: price momentum (20), "
+               "relative strength against Nifty 500 (15) and breadth (10). Earnings growth, long-term growth, "
+               "government support and valuation (55 points) are not measured yet.")
+    show = sec[["sector_rank", "sector_name", "classification", "ret_1w", "ret_1m", "ret_3m", "ret_6m", "ret_1y",
+                "rs_n50_3m", "rs_n500_3m", "breadth_pct", "new_52w_highs", "pe", "momentum_score_of_45",
+                "score_parts_available", "sector_index"]]
+    show.columns = ["Rank", "Sector", "Classification", "1W %", "1M %", "3M %", "6M %", "1Y %", "RS vs Nifty 50 (3M)",
+                    "RS vs Nifty 500 (3M)", "Breadth % above 200 DMA", "New 52W highs", "P/E", "Score / 45",
+                    "Score parts available (of 3)", "Index"]
+    st.dataframe(show, hide_index=True, width="stretch", height=38 * (len(show) + 1), column_config=two_decimals(show))
+    top = sec.dropna(subset=["ret_3m"]).sort_values("ret_3m")
+    fig = go.Figure(go.Bar(x=top["ret_3m"], y=top["sector_name"], orientation="h"))
+    fig.update_layout(title="3-month return by sector index (%)", height=900, margin=dict(l=10, r=10, t=40, b=10))
+    st.plotly_chart(fig, width="stretch")
+    st.caption("No official index, not tracked yet: " + ", ".join(sectors.NOT_TRACKED))
+    st.stop()
+
+if page in ("Market Scan", "Rounding Bottom Scanner"):
+    s = load_scan()
+    if s is None:
+        st.warning("No scan stored yet. Run: python -m stockintel market-scan")
+        st.stop()
+    counts = s["screening_status"].value_counts()
+    if page == "Market Scan":
+        st.title("Market Scan")
+        st.caption(f"Level 1 automated price screening as of {s['scan_date'].iloc[0]}. Not company research. "
+                   "Technical score is 0-100 from trend (30), relative strength (25), momentum (15), "
+                   "distance from 52-week high (15), volume (10) and trend strength (5).")
+        cols = st.columns(len(counts) + 1)
+        cols[0].metric("Eligible equities", f"{len(s):,}")
+        for col, (name, n) in zip(cols[1:], counts.items()):
+            col.metric(name, f"{n:,}")
+        only = st.multiselect("Screening status", list(counts.index), default=["Screened"])
+        text = st.text_input("Search company or symbol")
+        minimum = st.slider("Minimum technical score", 0, 100, 0)
+        v = s[s["screening_status"].isin(only)]
+        if text:
+            v = v[v["company_name"].str.contains(text, case=False, regex=False, na=False)
+                  | v["nse_symbol"].astype(str).str.contains(text, case=False, regex=False)]
+        if minimum:
+            v = v[v["technical_score"] >= minimum]
+        v = v[["company_name", "nse_symbol", "bse_code", "close", "technical_score", "rs_percentile", "chg_1m_pct",
+               "chg_6m_pct", "chg_1y_pct", "rsi_14", "median_turnover_cr", "liquidity_status", "trend",
+               "breakout_status", "sme_flag", "screening_status"]].sort_values("technical_score", ascending=False)
+        st.write(f"{len(v):,} stocks")
+        st.dataframe(v, hide_index=True, width="stretch", column_config=two_decimals(v))
+    else:
+        st.title("Rounding Bottom Scanner")
+        st.caption("Rule-based detection on about 14 months of split-adjusted prices, so bases longer than about "
+                   "a year cannot be seen. A detected pattern describes past prices; it is not a forecast. "
+                   "Target is the measured move (neckline plus base depth), a scenario and not a prediction.")
+        rb = s[s.get("pattern") == "Rounding Bottom"] if "pattern" in s else s.iloc[0:0]
+        stages = st.multiselect("Stage", sorted(rb["rb_stage"].unique()), default=sorted(rb["rb_stage"].unique()))
+        rb = rb[rb["rb_stage"].isin(stages)]
+        v = rb[["company_name", "nse_symbol", "close", "rb_stage", "rb_confidence", "rb_formation_date",
+                "rb_duration_days", "rb_neckline", "rb_base_low", "rb_depth_pct", "rb_breakout_date",
+                "rb_volume_confirmation", "rb_retest_status", "rb_measured_target", "rb_invalidation_level",
+                "rb_risk_reward", "technical_score", "median_turnover_cr"]].sort_values("rb_confidence", ascending=False)
+        st.write(f"{len(v)} candidates")
+        st.dataframe(v, hide_index=True, width="stretch", column_config=two_decimals(v))
+    st.stop()
 
 if page == "My Portfolio":
     df, s = load_review()

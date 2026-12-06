@@ -5,8 +5,10 @@ it never places orders and never guarantees returns.
 
 ## Status
 
-Stage 1 (foundation and portfolio) is built. Fundamentals, scoring, sector analysis, research
-actions, the 32-sheet workbook and automation are not built yet. See `progress/progress.html`.
+Built: portfolio import and review, NSE/BSE universe, daily prices, technicals, market-wide
+technical scan, rounding-bottom detection, sector momentum, two-way sync. Not built yet:
+fundamentals, overall scoring, research actions, the 32-sheet workbook, concall and order-book
+research, automation. See `progress/progress.html`.
 
 ## Set up on a machine (Windows)
 
@@ -27,6 +29,9 @@ Run as `.venv\Scripts\python -m stockintel <command>` with `PYTHONPATH=src`.
 | `reconcile` | Checks the baseline holdings against the broker totals |
 | `prices-update` | Downloads missing daily NSE and BSE price files |
 | `universe-update` | Rebuilds the NSE/BSE universe and re-verifies the holdings' identities |
+| `indices-update` | Downloads NSE index closes and the industry classification |
+| `market-scan` | Level 1 technical scan of every eligible NSE/BSE equity, with rounding-bottom detection |
+| `sector-scan` | Sector momentum ranking from NSE sector indices |
 | `portfolio-review` | Holdings with latest stored close, P&L, weights and technicals |
 | `excel-update` | Regenerates `output/Personal_Portfolio_Report.xlsx` |
 | `sync` | Two-way sync with GitHub: commit, pull, push. Refuses while the repo is public |
@@ -44,6 +49,20 @@ Tests: `.venv\Scripts\python -m pytest`
 | `data/universe/universe.csv` | One row per ISIN | NSE equity lists, BSE daily price file |
 | `data/prices/YYYY/YYYY-MM-DD.parquet` | Daily prices, both exchanges. Add-only | NSE and BSE bhavcopy |
 
-Known limits: prices are end-of-day closes, not live. Split and bonus adjustments are derived from
-the exchanges' adjusted previous-close values, not from an official corporate-action feed. BSE
-membership means "appeared in the BSE daily price file on the last update date".
+| `data/indices/YYYY/YYYY-MM-DD.parquet` | Daily closes, P/E and P/B of all NSE indices. Add-only | NSE index close file |
+| `data/universe/industry.csv` | Industry of about 750 companies | NSE Nifty Total Market list |
+| `data/scans/YYYY-MM-DD.parquet`, `scan_history.csv` | Market scan results and run log | Calculated |
+
+Daily routine: `prices-update`, `indices-update`, `market-scan`, `excel-update`, `sync`.
+
+## Known limits
+
+- Prices are end-of-day closes, not live.
+- The exchange price files are not split-adjusted. Splits and large bonus issues are inferred from
+  the overnight price gap and ISIN change; small bonus issues and demergers are not detected.
+- No fundamentals yet, so there is no fundamental or overall score and no BUY/HOLD/EXIT research.
+- No market capitalisation (the free files carry no share counts).
+- Sector score is out of 45, not 100: only momentum, relative strength and breadth are measured.
+- Rounding-bottom detection sees about 14 months of history; longer bases are invisible to it.
+- BSE membership means "appeared in the BSE daily price file on the last update date".
+- Stocks with median daily turnover under Rs 1 crore are marked Illiquid and not scored.

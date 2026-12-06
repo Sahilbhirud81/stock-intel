@@ -37,6 +37,52 @@ def cmd_prices_update(args):
         print("  ERROR", e)
 
 
+def cmd_indices_update(args):
+    from . import indices
+    s = indices.update()
+    print(f"Index closes: saved {s['saved']} days, {s['already_present']} already present, "
+          f"{len(s['no_data'])} days without a file, {len(s['errors'])} errors")
+    for e in s["errors"] + [f"no file: {d}" for d in s["no_data"]]:
+        print("  ", e)
+    ind = indices.update_industry()
+    print(f"Industry classification saved for {len(ind)} companies ({ind['industry'].nunique()} industries)")
+
+
+def cmd_market_scan(args):
+    import pandas as pd
+    from . import scan
+    df, s = scan.run(progress=lambda n, total: print(f"  scanned {n} of {total}", flush=True))
+    path = scan.save(df, s)
+    print(f"Scan date {s['scan_date']}: eligible {s['eligible']}, screened {s['screened']}, "
+          f"illiquid {s['illiquid']}, insufficient history {s['insufficient_history']}, "
+          f"no price {s['no_price']}, rounding bottoms {s['rounding_bottoms']}, {s['duration_s']}s")
+    print("Saved:", path)
+    print("This is automated price screening only; no company research and no fundamentals.")
+    top = df[df.screening_status == "Screened"].sort_values("technical_score", ascending=False).head(args.top)
+    with pd.option_context("display.width", 250, "display.float_format", "{:,.2f}".format):
+        print(top[["company_name", "nse_symbol", "close", "technical_score", "rs_percentile", "chg_6m_pct",
+                   "median_turnover_cr", "trend", "breakout_status"]].to_string(index=False))
+        if "pattern" in df:
+            rb = df[df["pattern"] == "Rounding Bottom"].sort_values("rb_confidence", ascending=False).head(args.top)
+            print("\nRounding bottoms (rule-based, by confidence):")
+            print(rb[["company_name", "nse_symbol", "close", "rb_stage", "rb_neckline", "rb_base_low",
+                      "rb_duration_days", "rb_confidence", "technical_score"]].to_string(index=False))
+
+
+def cmd_sector_scan(args):
+    import pandas as pd
+    from . import indices, scan, sectors
+    latest = scan.latest()
+    b = sectors.breadth(latest, indices.load_industry()) if latest is not None else None
+    df = sectors.analyse(indices.load(), b)
+    cols = ["sector_rank", "sector_name", "classification", "ret_1m", "ret_3m", "ret_6m", "ret_1y",
+            "rs_n500_3m", "breadth_pct", "pe", "momentum_score_of_45"]
+    with pd.option_context("display.width", 250, "display.float_format", "{:,.2f}".format):
+        print(df[[c for c in cols if c in df]].to_string(index=False))
+    print("\nScore is out of 45: only price momentum, relative strength and breadth are measured.")
+    print("Not tracked (no official index):", ", ".join(sectors.NOT_TRACKED))
+
+
 def _review():
     from . import review
     df = review.build()
@@ -76,6 +122,11 @@ def main() -> None:
     p = sub.add_parser("prices-update", help="Download missing daily price files")
     p.add_argument("--days", type=int, default=420, help="How many calendar days back to check")
     p.set_defaults(fn=cmd_prices_update)
+    sub.add_parser("indices-update", help="Download NSE index closes and industry classification").set_defaults(fn=cmd_indices_update)
+    p = sub.add_parser("market-scan", help="Level 1 technical scan of all eligible NSE/BSE equities")
+    p.add_argument("--top", type=int, default=15)
+    p.set_defaults(fn=cmd_market_scan)
+    sub.add_parser("sector-scan", help="Sector momentum from NSE sector indices").set_defaults(fn=cmd_sector_scan)
     sub.add_parser("portfolio-review", help="Holdings with latest stored prices and technicals").set_defaults(fn=cmd_portfolio_review)
     sub.add_parser("excel-update", help="Regenerate the portfolio Excel report").set_defaults(fn=cmd_excel_update)
     p = sub.add_parser("sync", help="Two-way sync with GitHub (pull then push)")

@@ -67,7 +67,8 @@ def snapshot(df: pd.DataFrame) -> dict:
         "high_52w": year["high"].max() if len(df) >= 250 else None,
         "low_52w": year["low"].min() if len(df) >= 250 else None,
     }
-    for days, name in ((1, "chg_1d_pct"), (5, "chg_1w_pct"), (21, "chg_1m_pct"), (250, "chg_1y_pct")):
+    for days, name in ((1, "chg_1d_pct"), (5, "chg_1w_pct"), (21, "chg_1m_pct"), (63, "chg_3m_pct"),
+                       (126, "chg_6m_pct"), (250, "chg_1y_pct")):
         values[name] = (close.iloc[-1] / close.iloc[-1 - days] - 1) * 100 if len(df) > days else None
     return {k: (None if isinstance(v, float) and not np.isfinite(v) else v) for k, v in values.items()}
 
