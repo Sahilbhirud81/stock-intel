@@ -59,7 +59,12 @@ Run as `.venv\Scripts\python -m stockintel <command>` with `PYTHONPATH=src`.
 | `notify` | Sends the daily summary to Telegram/email if configured in `.env` (`--dry-run` to preview) |
 | `sync` | Two-way sync with GitHub: commit, pull, push. Refuses while the repo is public |
 
-App: `.venv\Scripts\streamlit run app\app.py`
+| `dashboard` | Rebuilds the HTML dashboard page `dashboard/dashboard.html` (`--open` to open it) |
+
+Start everything: `powershell -ExecutionPolicy Bypass -File scripts\start_app.ps1` (starts the app
+and opens it and the HTML dashboard).
+
+App only: `.venv\Scripts\streamlit run app\app.py`
 
 Tests: `.venv\Scripts\python -m pytest`
 

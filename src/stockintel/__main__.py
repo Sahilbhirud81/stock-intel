@@ -250,6 +250,15 @@ def cmd_notify(args):
     print(notify.send(subject, text))
 
 
+def cmd_dashboard(args):
+    from . import dashboard
+    path = dashboard.build()
+    print("Written:", path)
+    if args.open:
+        import webbrowser
+        webbrowser.open(path.as_uri())
+
+
 def cmd_sync(args):
     from . import sync
     print(sync.sync(args.message))
@@ -300,6 +309,9 @@ def main() -> None:
     p = sub.add_parser("notify", help="Send the daily summary to Telegram/email (if configured in .env)")
     p.add_argument("--dry-run", action="store_true", help="Show the message without sending it")
     p.set_defaults(fn=cmd_notify)
+    p = sub.add_parser("dashboard", help="Rebuild the HTML dashboard page (dashboard/dashboard.html)")
+    p.add_argument("--open", action="store_true", help="Open it in the browser")
+    p.set_defaults(fn=cmd_dashboard)
     p = sub.add_parser("sync", help="Two-way sync with GitHub (pull then push)")
     p.add_argument("-m", "--message", default="Sync")
     p.set_defaults(fn=cmd_sync)

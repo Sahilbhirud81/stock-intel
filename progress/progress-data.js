@@ -51,6 +51,7 @@ window.PROGRESS = {
         { t: "Telegram and email alerts", s: "doing", note: "Built; not sent for real yet. Needs you: copy .env.example to .env and fill it in" },
         { t: "Windows Task Scheduler scripts", s: "doing", note: "Written; you run scripts\\register_tasks.ps1 once on one machine" },
         { t: "Docker packaging", s: "done", note: "Tested: image builds, app serves on port 8501, 102 tests pass inside the container" },
+        { t: "HTML dashboard page (dashboard\\dashboard.html) and one-click start script", s: "done" },
         { t: "Documentation: calculations and user guide", s: "done" },
         { t: "Automated tests: 102 passing", s: "done" }
       ]

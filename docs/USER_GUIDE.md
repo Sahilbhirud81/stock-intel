@@ -12,6 +12,15 @@ report and syncs with GitHub. `daily-report --pre` writes the short pre-market n
 To run it automatically, run `scripts\register_tasks.ps1` once, on one machine only. The tasks
 run only while that PC is on.
 
+## Two ways to look at the results
+
+- HTML dashboard: `dashboard\dashboard.html`. One file, opens by double-click, needs nothing running,
+  and travels through Git to the other machine. Tabs: portfolio, decisions, sectors, market scan,
+  chart patterns, backtest. Click a column heading to sort; type in the box to filter. It is rebuilt by
+  `daily-report` and by `dashboard`, so it is as fresh as the last run.
+- Interactive app (price charts, more filters): `scripts\start_app.ps1` starts it and opens
+  http://localhost:8501. It runs only while its window is open.
+
 ## Getting research actions (BUY / ADD / HOLD / EXIT)
 
 Every holding shows WAIT until its financial statements are loaded. To load them:

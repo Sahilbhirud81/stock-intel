@@ -79,6 +79,11 @@ def run_pipeline(sync: bool = True) -> list[dict]:
             raise RuntimeError("; ".join(f"{k}: {v}" for k, v in result.items()))
         return ", ".join(result)
 
+    def do_dashboard():
+        from . import dashboard
+        return dashboard.build().name
+
+    step("HTML dashboard", do_dashboard)
     step("Notifications", do_notify)
     if sync:
         step("Sync with GitHub", lambda: sync_mod.sync(f"Daily run {dt.date.today()}"))
