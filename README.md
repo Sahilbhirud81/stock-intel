@@ -62,8 +62,9 @@ Run as `.venv\Scripts\python -m stockintel <command>` with `PYTHONPATH=src`.
 | `ai-review [SYMBOLS]` | AI analyst view of each holding with web research: action, reasons, results, concall, news with source links |
 | `dashboard` | Rebuilds the HTML dashboard page `dashboard/dashboard.html` (`--open` to open it) |
 
-Start everything: `powershell -ExecutionPolicy Bypass -File scripts\start_app.ps1` (starts the app
-and opens it and the HTML dashboard).
+Start everything: double-click `Run Application.bat` (rebuilds the HTML dashboard, starts the app and
+opens both; on a new machine the first run also installs the Python packages). Stop the app:
+double-click `Stop Application.bat`.
 
 App only: `.venv\Scripts\streamlit run app\app.py`
 

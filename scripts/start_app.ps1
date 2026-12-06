@@ -16,6 +16,10 @@ if (-not $running) {
         try { if ((Invoke-WebRequest 'http://localhost:8501/_stcore/health' -UseBasicParsing -TimeoutSec 3).StatusCode -eq 200) { $running = $true; break } } catch {}
     }
 }
-if ($running) { Start-Process 'http://localhost:8501' } else { Write-Host 'The app did not start. Run: .venv\Scripts\streamlit run app\app.py' }
-Start-Process "$root\dashboard\dashboard.html"
-Write-Host "App: http://localhost:8501 (stops when its minimised window is closed). Dashboard: $root\dashboard\dashboard.html"
+if (Test-Path "$root\dashboard\dashboard.html") { Start-Process "$root\dashboard\dashboard.html" }
+if (-not $running) {
+    Write-Host 'The app did not start. Run: .venv\Scripts\streamlit run app\app.py'
+    exit 1
+}
+Start-Process 'http://localhost:8501'
+Write-Host "App: http://localhost:8501 (stop it with 'Stop Application.bat'). Dashboard: $root\dashboard\dashboard.html"
