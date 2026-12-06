@@ -25,7 +25,8 @@ def load_history(isin: str, nse_symbol) -> pd.DataFrame:
     return prices.adjust_for_corporate_actions(one) if len(one) else one
 
 
-page = st.sidebar.radio("Page", ["My Portfolio", "AI Suggestions", "Buy/Add/Hold/Sell Decisions", "Holding chart",
+page = st.sidebar.radio("Page", ["My Portfolio", "AI Suggestions", "Concalls and News", "Crossovers and Volume",
+                                 "Buy/Add/Hold/Sell Decisions", "Holding chart",
                                  "Sector Intelligence", "Market Scan", "Rounding Bottom Scanner", "Chart Patterns",
                                  "Backtesting", "Reports and Research", "All NSE/BSE stocks", "Reconciliation"])
 st.sidebar.caption("Exchange closing prices, not live. Research support only: nothing is guaranteed "
@@ -109,6 +110,89 @@ if page == "AI Suggestions":
             st.markdown("**Could not find or confirm**\n\n" + "\n".join(f"- {x}" for x in v["data_gaps"]))
     st.stop()
 
+if page == "Concalls and News":
+    from stockintel import ai
+    st.title("Concalls and News")
+    df, _, _ = load_review()
+    reviews = {k: v for k, v in ai.load_all().items() if k in set(df["supplied_symbol"])}
+    st.caption("Found by the AI review through web search; each item has its source link and items without one were "
+               "dropped. Concall summaries come from written reports of the call: no recording was listened to and "
+               "the full transcript may not have been read. Not an official exchange feed, so it can miss things. "
+               "Refresh: python -m stockintel ai-review")
+    if not reviews:
+        st.warning("No AI review yet. Run: python -m stockintel ai-review")
+        st.stop()
+    names = df.set_index("supplied_symbol")["company_name"].to_dict()
+    pick = st.selectbox("Holding", ["All holdings"] + sorted(reviews, key=lambda k: names.get(k, k)),
+                        format_func=lambda k: names.get(k, k))
+    chosen = reviews if pick == "All holdings" else {pick: reviews[pick]}
+    st.subheader("Concall summaries")
+    missing = [names.get(k, k) for k, v in chosen.items() if not v.get("concall")]
+    for k, v in chosen.items():
+        C = v.get("concall")
+        if not C:
+            continue
+        with st.expander(f"{names.get(k, k)}  |  {C.get('quarter') or 'quarter not stated'}  |  {C.get('date') or ''}",
+                         expanded=pick != "All holdings"):
+            st.markdown("\n".join(f"- {x}" for x in C.get("highlights") or []))
+            for label, key in (("Guidance", "guidance"), ("Order book", "order_book"), ("Risks mentioned", "risks_mentioned")):
+                if C.get(key):
+                    st.markdown(f"**{label}:** {C[key]}")
+            st.markdown(f"[Open the source]({C['source_url']})")
+    if missing:
+        st.info("No concall summary with a source was found for: " + ", ".join(missing))
+    st.subheader("Latest results")
+    res = pd.DataFrame([{"Holding": names.get(k, k), "Period": v["latest_results"].get("period"),
+                         "Headline": v["latest_results"].get("headline"),
+                         "Revenue growth": v["latest_results"].get("revenue_growth_yoy"),
+                         "Profit growth": v["latest_results"].get("profit_growth_yoy"),
+                         "Source": v["latest_results"].get("source_url")}
+                        for k, v in chosen.items() if v.get("latest_results")])
+    st.dataframe(res, hide_index=True, width="stretch", column_config={"Source": st.column_config.LinkColumn(display_text="open")})
+    st.subheader("News and announcements")
+    news = ai.news_table(chosen)
+    if len(news):
+        news["Holding"] = news["symbol"].map(names)
+        news = news.sort_values("date", ascending=False, na_position="last")[
+            ["date", "Holding", "type", "headline", "impact", "source_name", "source_url"]]
+        news.columns = ["Date", "Holding", "Type", "Headline", "Impact (AI reading)", "Source", "Link"]
+        st.dataframe(news, hide_index=True, width="stretch", height=600,
+                     column_config={"Link": st.column_config.LinkColumn(display_text="open")})
+    st.stop()
+
+if page == "Crossovers and Volume":
+    st.title("Crossovers and Volume")
+    st.caption("Golden cross: the 50-day average moved above the 200-day average, a sign the longer trend has turned "
+               "up. Death cross: the reverse. Buying surge: a rising day on at least twice the usual volume. These "
+               "describe what has already happened; crossovers come late and sometimes reverse. Market lists cover "
+               "liquid stocks only and are screening, not company research.")
+    df, _, _ = load_review()
+    st.subheader("Your holdings")
+    mine = df.sort_values("weight_pct", ascending=False)[
+        ["supplied_symbol", "sector", "close", "dma_50", "dma_200", "ma_cross", "volume_signal", "rsi_14", "trend",
+         "recommended_action"]]
+    mine.columns = ["Symbol", "Sector", "Close", "50 DMA", "200 DMA", "50 / 200-day average", "Volume", "RSI",
+                    "Trend", "Chart-rule action"]
+    st.dataframe(mine, hide_index=True, width="stretch", height=38 * (len(mine) + 1), column_config=two_decimals(mine))
+    s = load_scan()
+    if s is None or "recent_golden_cross" not in s:
+        st.warning("Run: python -m stockintel market-scan")
+        st.stop()
+    sc = s[s["screening_status"] == "Screened"]
+    lists = {"Golden cross in the last 30 trading days": sc[sc["recent_golden_cross"] == True],                # noqa: E712
+             "Close to a golden cross (50-day within 2% below the 200-day and rising)": sc[sc["approaching_golden_cross"] == True],  # noqa: E712
+             "Buying surge in the last 5 days": sc[sc["volume_signal"].astype(str).str.startswith("Buying surge")],
+             "Death cross in the last 30 trading days": sc[sc["recent_death_cross"] == True]}                  # noqa: E712
+    pick = st.radio("Whole market", list(lists), horizontal=False)
+    v = lists[pick].sort_values("technical_score", ascending=False)[
+        ["company_name", "nse_symbol", "close", "ma_cross", "golden_cross_date", "ma_gap_pct", "volume_signal",
+         "technical_score", "chg_1m_pct", "median_turnover_cr"]]
+    v.columns = ["Company", "NSE", "Close", "50 / 200-day average", "Golden cross on", "50 vs 200 DMA %", "Volume",
+                 "Tech score", "1M %", "Turnover Rs cr"]
+    st.write(f"{len(v):,} stocks")
+    st.dataframe(v, hide_index=True, width="stretch", column_config=two_decimals(v))
+    st.stop()
+
 if page == "Chart Patterns":
     st.title("Chart Patterns")
     s = load_scan()
@@ -145,14 +229,19 @@ if page == "Backtesting":
                f"benchmark {meta['benchmark']}. The period is short and covers one market phase, so this is weak "
                "evidence and says nothing certain about future returns. Results over 2, 3 and 5 years do not exist. "
                "Strategies that need financial statements are not tested.")
+    plain = {"BRK": "Breakout to a 60-day high on heavy volume", "TRD": "Price crossing above its 50-day average in an uptrend",
+             "RB": "Rounding-bottom breakout"}
     names = summary.drop_duplicates("strategy_id").set_index("strategy_id")["strategy_name"]
-    for code, name in names.items():
-        st.write(f"**{code}**: {name}")
+    st.markdown("**The three signals tested**\n\n" + "\n".join(f"- **{plain.get(c, c)}**: {n}" for c, n in names.items())
+                + "\n\nEach row below answers: if you had bought every time this signal appeared and held for the "
+                  "stated period, what happened on average? Win % is the share of trades that made money after "
+                  "costs; Excess % is the average return above the Nifty 50 over the same dates.")
     show = summary.drop(columns=["strategy_name"])
+    show.insert(0, "signal", show.pop("strategy_id").map(lambda c: plain.get(c, c)))
     st.dataframe(show, hide_index=True, width="stretch", column_config=two_decimals(show))
     trades = pd.read_parquet(folder / "trades.parquet")
     a, b = st.columns(2)
-    code = a.selectbox("Strategy", list(names.index))
+    code = a.selectbox("Signal", list(names.index), format_func=lambda c: plain.get(c, c))
     horizon = b.selectbox("Holding period", [h for h in ("1M", "3M", "6M", "1Y") if h in set(trades["horizon"])])
     t = trades[(trades["strategy_id"] == code) & (trades["horizon"] == horizon)]
     if len(t):
@@ -260,18 +349,32 @@ if page == "My Portfolio":
     b.metric("Market value", f"₹{s['market_value']:,.0f}", f"{s['day_pl']:,.0f} last trading day")
     c.metric("Unrealized P&L", f"₹{s['unrealized_pl']:,.0f}", f"{s['return_pct']:.2f}%")
     d.metric("Top 5 / Top 10 weight", f"{s['top5_weight_pct']:.1f}% / {s['top10_weight_pct']:.1f}%")
-    show = df[["company_name", "nse_symbol", "quantity", "average_cost", "close", "chg_1d_pct", "market_value",
-               "unrealized_pl", "unrealized_return_pct", "weight_pct", "rsi_14", "trend", "recommended_action"]]
-    show.columns = ["Company", "Symbol", "Qty", "Avg cost", "Close", "Day %", "Value", "P&L", "Return %",
-                    "Weight %", "RSI 14", "Trend", "Action"]
+    from stockintel import ai
+    reviews = ai.load_all()
+    df = df.copy()
+    df["ai_view"] = df["supplied_symbol"].map(lambda x: reviews[x]["action"] if x in reviews else "Not reviewed yet")
+    st.caption("Two opinions per holding. \"Chart-rule action\" comes from fixed rules on trend, the 50 and 200-day "
+               "averages, crossovers and volume; it has not checked the business. \"AI view\" comes from the AI "
+               "review, which also read results, concall reports and news on the web (see the AI Suggestions page "
+               "for its reasons). Research support only; nothing is guaranteed and no order is placed.")
+    show = df[["company_name", "nse_symbol", "sector", "quantity", "average_cost", "close", "chg_1d_pct",
+               "market_value", "unrealized_pl", "unrealized_return_pct", "weight_pct", "trend", "ma_cross",
+               "volume_signal", "recommended_action", "ai_view"]]
+    show.columns = ["Company", "Symbol", "Sector", "Qty", "Avg cost", "Close", "Day %", "Value", "P&L", "Return %",
+                    "Weight %", "Trend", "50 / 200-day average", "Volume", "Chart-rule action", "AI view"]
     st.dataframe(show.sort_values("Weight %", ascending=False), hide_index=True, width="stretch",
                  height=38 * (len(show) + 1),
                  column_config={k: st.column_config.NumberColumn(format="%.2f")
-                                for k in ["Avg cost", "Close", "Day %", "Value", "P&L", "Return %", "Weight %", "RSI 14"]})
+                                for k in ["Avg cost", "Close", "Day %", "Value", "P&L", "Return %", "Weight %"]})
+    left, right = st.columns(2)
+    by_sector = df.groupby("sector")["weight_pct"].sum().sort_values()
+    fig = go.Figure(go.Bar(x=by_sector.values, y=by_sector.index, orientation="h"))
+    fig.update_layout(title="Allocation by sector (%)", height=520, margin=dict(l=10, r=10, t=40, b=10))
+    left.plotly_chart(fig, width="stretch")
     fig = go.Figure(go.Bar(x=show.sort_values("Weight %")["Weight %"], y=show.sort_values("Weight %")["Symbol"],
                            orientation="h"))
     fig.update_layout(title="Allocation by holding (%)", height=760, margin=dict(l=10, r=10, t=40, b=10))
-    st.plotly_chart(fig, width="stretch")
+    right.plotly_chart(fig, width="stretch")
 
 elif page == "Holding chart":
     df, _, _ = load_review()
