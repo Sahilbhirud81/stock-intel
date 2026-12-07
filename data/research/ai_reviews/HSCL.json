@@ -6,136 +6,131 @@
  "price_date": "2026-12-04",
  "close_at_review": 539.55,
  "status": "ok",
- "action": "HOLD",
+ "action": "HOLD WITH CAUTION",
  "confidence": "Medium",
- "summary": "The business is still growing strongly: Q2 FY27 consolidated revenue rose about 58% and profit about 31% year on year, and management repeated its FY28 profit target. The share price is falling because margins are being squeezed, the valuation is still rich at about 32 times earnings, and the company is spreading into tyres, sand mining and battery materials. At about 2% of the portfolio with a very large gain, there is no business reason to sell, but there is also no reason to add until margins and the price trend stabilise.",
- "thesis": "Himadri is an integrated coal tar pitch and speciality carbon black producer whose profit is compounding at roughly 30% a year, with capex funded from internal accruals. The reason to own it is this profitable core plus the option of battery materials (LFP cathode, silicon-carbon anode, carbon nanotubes). The reason for caution is that those new businesses are unproven and capital-hungry, with Rs 3,500-4,000 crore of capex planned over three years, while management is also moving into unrelated or lower-margin areas (tyres, sand mining). The price fall looks like a valuation and margin de-rating, not a broken business, so holding is justified; adding is not, because the stock is in a confirmed downtrend at a still-premium multiple.",
+ "summary": "Himadri's profit is still growing about 30% a year and management has kept its FY28 profit target, so the reason for owning it is not broken. But the quality of the latest quarter was weaker: EBITDA fell from the previous quarter, margins compressed, first-half operating cash flow was negative and borrowings rose, while the big LFP battery-material plant was pushed out to the end of FY28. At about 32 times earnings and in a price downtrend, this is a holding to keep but not add to until cash flow and per-tonne profit recover.",
+ "thesis": "Himadri is a coal-tar-pitch and speciality carbon black maker with high returns on capital. It is using its cash to move into battery materials (LFP cathode, anode, carbon nanotubes) and higher-value chemicals. The core business justifies owning it: FY26 consolidated profit was Rs 755 crore, and management targets Rs 1,100 crore plus by FY28. The battery-materials upside is still unproven: there are no disclosed offtake contracts and the 40,000-tonne plant has been deferred. Management is also adding tyres (Birla Tyres) and sand mining, which are unrelated lines that dilute the speciality-chemicals story. At a 2.1% weight the position is not oversized, so there is no portfolio reason to trim, but the evidence does not yet support adding.",
  "reasons_for": [
-  "Q2 FY27 consolidated revenue was Rs 1,691 crore (+58% YoY), EBITDA Rs 303 crore (+27%) and PAT Rs 231 crore (+31%); H1 FY27 PAT was Rs 460 crore (+29%).",
-  "Management said H1 revenue, EBITDA and PAT all exceeded internal guidance, and repeated its target of more than Rs 1,100 crore PAT in FY28.",
-  "EBITDA per tonne was about Rs 21,000 against about Rs 17,900 a year earlier; volume grew about 11%, and carbon black plants ran at about 88% utilisation.",
-  "Capex of Rs 800-900 crore in FY27 is to be funded from internal accruals, not debt, and management uses a 30% return on capital as the baseline for projects.",
-  "Several new products are due within months: a 2,000 MT LFP trial unit in Q3 FY27, and 5,300 MT of anthraquinone/carbazole and 200 MT of carbon nanotubes in Q4 FY27.",
-  "Motilal Oswal rated the stock Buy with a target of 780 on 16 Nov 2026, as listed on Trendlyne; I could not read the full report.",
-  "At about 2.1% of the portfolio the position is not oversized, so the large gain does not by itself call for trimming."
+  "Q2 FY27 consolidated revenue rose 57.9% year on year to Rs 1,691 crore and profit after tax rose 31.3% to Rs 231 crore; H1 profit was Rs 460 crore, up 29%.",
+  "Management reaffirmed on the Q2 call its target of Rs 1,100 crore plus profit after tax by FY28 and said H1 beat its internal plan.",
+  "EBITDA per tonne was about Rs 21,000 against about Rs 17,900 a year earlier, and management guides to a Rs 20,000-24,000 range.",
+  "Promoters hold 52.49%, raised earlier through warrant conversion, and one aggregator reports no pledged promoter shares.",
+  "New capacities are due in the next two quarters: the 2,000-tonne LFP demo line (Q3 FY27), anthraquinone and carbazole 5,300 tonnes (Q4 FY27) and carbon nanotubes 200 tonnes (Q4 FY27).",
+  "At about Rs 27,200 crore market value, the stock trades at roughly 25 times management's FY28 profit target (my calculation), which is not extreme if the target is met."
  ],
  "reasons_against": [
-  "Profit is growing much slower than revenue: my calculation from the reported figures puts EBITDA margin at about 17.9% against about 22.2% a year earlier, and an analyst on the call cited a gross margin fall of about 500 basis points.",
-  "EBITDA per tonne fell from about Rs 22,700-22,800 in Q1 to about Rs 21,000 in Q2, and PAT was nearly flat on Q1; management blames freight, a lag in passing on raw material costs and a higher export share.",
-  "Working capital is 37% of sales against 31.3% a year earlier, and receivables rose to 65 days.",
-  "Valuation is still rich at a P/E of about 32.5 (MarketsMojo, 29 Nov 2026), and MarketsMojo downgraded the stock from Hold to Sell on 27 Nov 2026 citing technicals, valuation and flat quarterly performance.",
-  "The planned 40,000 TPA LFP plant is now expected around Q4 FY28; the Rs 30,000 crore battery-materials revenue ambition over five to six years is an aspiration, not guidance.",
-  "Management is diversifying away from the core: the Birla Tyres demerger issues new Himadri shares for a tyre business with only about Rs 149 crore of turnover and thin margins, and sand mining in Bengal had negative EBITDA in Q2.",
-  "The price trend is weak: the stock is below both its 50-day and 200-day averages, had a death cross in the last few sessions, and is down about 18% in three months."
+  "Consolidated EBITDA fell about 3% from the previous quarter (Rs 303 crore against Rs 313 crore) despite 18% higher revenue; EBITDA margin was about 17.9% against 22.2% a year earlier.",
+  "H1 FY27 consolidated operating cash flow was negative Rs 154 crore on a working-capital build, and consolidated borrowings rose to about Rs 1,160 crore from Rs 770 crore in March 2026.",
+  "The 40,000-tonne LFP cathode plant, the centre of the growth story, is deferred to end-FY28 with commercial sales in FY29; no offtake contracts are disclosed, only sample engagement.",
+  "Sales volume grew only about 8% (146,806 tonnes against 135,513, my calculation) while revenue grew far faster, and the sources give no segment breakdown to explain the gap.",
+  "Capital is going into unrelated lines: Birla Tyres is being merged in with share dilution (Q2 trading sales Rs 140 crore, EBITDA about Rs 1 crore), and a sand-mining business is starting.",
+  "The price is in a downtrend: below both the 50-day and 200-day averages, with a death cross, down 18% in three months, and a trailing P/E of about 32 leaves little room for another soft quarter."
  ],
  "what_would_change_this_view": [
-  "More positive: Q3 and Q4 FY27 EBITDA per tonne back towards Rs 22,000-24,000, and working capital falling towards 31% of sales as management promised.",
-  "More positive: the LFP trial unit and anthraquinone/carbazole capacity starting on time with customer approvals, and the price moving back above its 200-day average.",
-  "More negative: EBITDA per tonne falling below management's Rs 20,000 floor, or the FY28 PAT target of more than Rs 1,100 crore being cut or pushed out.",
-  "More negative: capex moving from internal accruals to meaningful debt, further delay to the LFP plant, or operating cash flow staying negative for the full year.",
-  "More negative: any promoter pledging or stake sale, or more capital going into tyres and mining at low returns."
+  "More positive: operating cash flow turns positive for FY27 as management promised, working capital falls below 37% of sales and EBITDA per tonne stays above Rs 21,000.",
+  "More positive: a named customer approval or signed offtake for LFP cathode or anode material from the 2,000-tonne line.",
+  "More negative: EBITDA per tonne slips below Rs 20,000 or EBITDA falls sequentially again in Q3 FY27.",
+  "More negative: borrowings keep rising despite the 'internal accruals only' capex promise, or the FY28 profit target is cut.",
+  "More negative: further unrelated diversification, or tyre losses consolidating into Himadri after the demerger."
  ],
- "sector_view": "I did not find a dedicated, sourced sector report in this search, so this rests on company commentary only. Management describes carbon black demand as robust, but export freight and raw material pass-through lags are compressing margins. Battery materials outside China is a real opportunity, but Himadri's LFP plant is not expected before end FY28.",
+ "sector_view": "The sources read give little sector data. On the Q2 call, management cited higher container freight and raw-material pricing lags as margin headwinds for carbon black and coal tar pitch exporters, and analysts asked why Himadri gained less from raw-material prices than carbon black peers. LFP and anode materials in India are still at the customer-qualification stage, so battery-materials earnings for Himadri are an FY29 story on management's own timeline. I did not find a sourced sector outlook beyond this.",
  "data_gaps": [
-  "I did not open the company's own results filing or investor presentation on NSE/BSE; results figures come from Autocar Professional and call summaries. Sources differ slightly on PAT (Rs 231 crore to Rs 232.32 crore).",
-  "I did not read the official concall transcript; the concall section relies on a GuruFocus summary on Yahoo Finance and a partly AI-generated Investing.com transcript article with some garbled passages.",
-  "The FY28 target is worded ambiguously in one source; two summaries state it as PAT above Rs 1,100 crore.",
-  "September 2026 shareholding pattern not found. The June 2026 company PDF could not be read, so current promoter holding (search summaries indicated about 52.5%) and pledge status are unverified.",
-  "No news found on promoter buying, selling or pledging in the last six months; this is an absence of findings, not confirmation that none occurred.",
-  "The dilution from the Birla Tyres share swap was not stated in the page I read.",
-  "The Rs 200 crore guarantee amount and ICICI Bank as beneficiary appeared only in a search summary, not on a page I opened.",
-  "Full Motilal Oswal and ICICI Securities reports were not accessible; only rating and target listings were read.",
-  "No independent source was found for peer valuations, the debt position, or operating cash flow figures."
+  "The official transcript PDF on himadri.com (https://www.himadri.com/home/uploads/disclosure/audio_video_recording_post_earnings/1793192124_Transcript_Conf_call_Q2_-_FY_27_22.10.2026.pdf) exists but could not be read as text; call details come from third-party transcript reproductions (Gloom and Investing.com), which appear automated and contain some garbled figures.",
+  "The exchange filing of the Q2 FY27 results and the investor presentation were not opened (BSE returned an access error); result numbers come from financial media and Screener, which agree on the headline figures.",
+  "Promoter pledge was not confirmed from the exchange shareholding filing; only an aggregator (Arthneeti, seen in a search summary) reports no pledge. Promoter holding of 52.49% as of September 2026 is from Screener.",
+  "Net debt and cash were not given by management; an analyst's figure of about Rs 500 crore net debt on the call was unconfirmed. Borrowings of about Rs 1,160 crore are from Screener.",
+  "No segment-wise revenue or margin breakdown was found, so the gap between 58% revenue growth and about 8% volume growth could not be explained from sources; the CEO reportedly cited about 11% volume growth, which differs from the reported tonnage.",
+  "The dilution from the tyre demerger (number of new Himadri shares) and whether DBRL is a related party were not found.",
+  "A board-approved corporate guarantee of up to Rs 200 crore to ICICI Bank (reported for 7 November 2026) appeared only in a search summary; I did not open a page to confirm it or who the beneficiary is.",
+  "The size of Himadri's stake in International Battery Company differs between sources (19.44% and 20.47%) and was not verified.",
+  "No brokerage target prices or consensus estimates were found."
  ],
  "latest_results": {
   "period": "Q2 FY27 (quarter ended 30 September 2026), consolidated",
-  "headline": "Revenue Rs 1,691 crore, EBITDA Rs 303 crore, PAT Rs 231 crore; H1 FY27 revenue Rs 3,123 crore, EBITDA Rs 616 crore, PAT Rs 460 crore.",
-  "revenue_growth_yoy": "+57.93% (Rs 1,691 crore vs Rs 1,071 crore)",
-  "profit_growth_yoy": "+31.33% (PAT Rs 231 crore vs Rs 176 crore); EBITDA +27.48%",
-  "margin_comment": "EBITDA grew at less than half the pace of revenue. My calculation from the reported figures gives an EBITDA margin of about 17.9% against about 22.2% a year earlier; the article does not state margins. Consolidated revenue includes tyre revenue of about Rs 140 crore at about Rs 1 crore trading margin (per the call summary), which dilutes the percentage margin.",
-  "source_url": "https://www.autocarpro.in/news/himadri-speciality-chemical-records-rs-231-crore-net-profit-in-q2-fy27-135318"
+  "headline": "Revenue Rs 1,691.43 crore, EBITDA Rs 303.22 crore and profit after tax Rs 231.32 crore. Revenue and profit were strongly up year on year, but EBITDA fell about 3% from Q1 FY27.",
+  "revenue_growth_yoy": "+57.93% (Rs 1,691.43 crore against Rs 1,071.03 crore)",
+  "profit_growth_yoy": "+31.33% (Rs 231.32 crore against Rs 176.14 crore)",
+  "margin_comment": "EBITDA margin was about 17.9% against about 22.2% a year earlier and 21.9% in Q1 FY27 (the article's calculation from reported figures). EBITDA per tonne was about Rs 21,000 against about Rs 17,900 a year earlier and about Rs 22,700-22,800 in Q1. H1 consolidated operating cash flow was negative Rs 154.35 crore.",
+  "source_url": "https://www.multibagg.ai/market-pulse/articles/himadri-q2fy27-bab04977-f777-4867-8629-99a352170b51"
  },
  "concall": {
   "quarter": "Q2 FY27",
   "date": "2026-10-22",
+  "source_type": "Written report of the call",
   "highlights": [
-   "H1 FY27 consolidated revenue (Rs 3,123 crore), EBITDA (Rs 616 crore) and PAT (Rs 460 crore) exceeded internal guidance of Rs 3,000, 600 and 450 crore.",
-   "EBITDA per tonne was about Rs 21,000, against about Rs 22,700 in Q1 and about Rs 17,900 a year earlier; management called the sequential dip temporary (freight, raw material pass-through lag, export share up to 33% from 26%).",
-   "Volume grew about 11%; carbon black utilisation was about 88%, with 88-95% guided.",
-   "Net working capital improved to 37% of sales from 41% in Q1 but is above 31.3% a year earlier; management expects it to normalise over the next two quarters.",
-   "Timelines: 2,000 MT LFP trial unit in Q3 FY27; 5,300 MT anthraquinone/carbazole and 200 MT carbon nanotubes in Q4 FY27; 40,000 MT LFP around end FY28; 6,000 MT super speciality carbon black in Q4 FY28.",
-   "Sand mining in Bengal has environmental clearance and is due to start this quarter, with about Rs 500 crore annual revenue targeted; it had negative EBITDA in Q2.",
-   "Birla Tyres contributed about Rs 140 crore revenue and about Rs 1 crore trading margin, and is said to be on track for break-even this year."
+   "CEO Anurag Choudhary reaffirmed the target of Rs 1,100 crore plus profit after tax by FY28 and said guidance is maintained.",
+   "H1 FY27 consolidated revenue of Rs 3,123 crore, EBITDA of Rs 616 crore and profit of Rs 460 crore were said to be ahead of the internal plan (Rs 3,000 crore, Rs 600 crore and Rs 450 crore).",
+   "EBITDA per tonne was about Rs 21,000 in Q2, lower than Q1; management blamed freight, pricing lags and normal adjustments and called them temporary.",
+   "Exports rose to 33% of sales from 26% a year earlier; carbon black utilisation was 88%.",
+   "Net working capital was 37% of sales (41% in Q1, 31.3% a year earlier); management said it will come down over the next two quarters and that full-year operating cash flow will be positive.",
+   "The 40,000-tonne LFP plant is deferred to end-FY28 so that capex is not committed before customer qualifications; the 2,000-tonne line is to start trials in Q3 FY27.",
+   "Sand mining in Bengal received environmental clearance in October 2026, with operations expected in Q3 FY27; management sees about Rs 500 crore of annual revenue 'on a broader basis'.",
+   "Birla Tyres had Q2 trading sales of Rs 140 crore with about Rs 1 crore EBITDA; breakeven is targeted in FY27."
   ],
-  "guidance": "FY28 PAT target of more than Rs 1,100 crore repeated. EBITDA per tonne expected to stay above Rs 20,000, in a Rs 20,000-24,000/25,000 range. FY27 capex Rs 800-900 crore within a programme of about Rs 1,500 crore, funded from internal accruals. Operating cash flow expected to be positive for the full year.",
-  "order_book": "Not applicable: this is a process chemicals business and no order book was disclosed in the sources I read.",
-  "risks_mentioned": "Freight and logistics costs on exports, lag in passing on raw material prices, geopolitical risk, elevated working capital, regulatory approvals pending for the Birla Tyres scheme, and execution risk on projects still under construction or in trials.",
-  "source_url": "https://finance.yahoo.com/markets/stocks/articles/himadri-speciality-chemical-ltd-bom-090118096.html"
+  "growth_guidance": "Management targets Rs 1,100 crore plus profit after tax by FY28 (FY26 was Rs 755 crore). It expects LFP utilisation of 50% plus in the first year after commissioning and 90% plus thereafter. No revenue growth percentage was given in the sources read.",
+  "margin_guidance": "Management asked investors to factor in EBITDA of Rs 20,000-24,000 per tonne, varying by quarter, and said it is confident of staying above Rs 20,000 on a sustainable basis. It prefers per-tonne profit to percentage margin as the measure.",
+  "capex_expansion": "About Rs 250 crore was spent in Q2; FY27 capex is expected at Rs 800-900 crore within a programme of about Rs 1,500 crore over two years, which management says will be funded from internal accruals. Project targets: LFP 2,000 tonnes in Q3 FY27, anthraquinone and carbazole 5,300 tonnes and carbon nanotubes 200 tonnes in Q4 FY27, super speciality carbon black 6,000 tonnes in Q4 FY28, and LFP 40,000 tonnes at end-FY28.",
+  "order_book": "Not applicable: this is a volume business, not an order-book business. Q2 FY27 standalone sales volume was 146,806 tonnes against 135,513 tonnes a year earlier. No LFP or anode offtake contracts were disclosed; management said only that customers are engaged and will receive samples from the 2,000-tonne line.",
+  "key_risk": "Growth is running ahead of cash: working capital is elevated, operating cash flow was negative in H1 and borrowings rose, while the main battery-materials payoff has moved out to FY29 and depends on customer qualification.",
+  "key_takeaway": "The profit target is intact and management sounds confident, but the quarter showed margin and cash-flow slippage that management calls temporary; the next two quarters must prove that.",
+  "source_url": "https://gloom.sh/stocks/hscl:nse/transcripts/q2-2027"
  },
  "news": [
   {
    "date": "2026-12-03",
    "type": "Subsidiary",
-   "headline": "Guangzhou Mayoi International Trading Ltd incorporated in China on 30 November 2026 as a wholly owned step-down trading subsidiary.",
-   "impact": "Neutral: a small trading entity to support international operations, with no financial impact disclosed.",
-   "source_name": "Trendlyne (corporate filings feed)",
-   "source_url": "https://trendlyne.com/latest-news/529/HSCL/himadri-speciality-chemical-ltd/"
+   "headline": "Himadri reported a new wholly owned step-down subsidiary in China, Guangzhou Mayoi International Trading Co., incorporated on 30 November 2026 with capital of RMB 200,000.",
+   "impact": "Neutral: tiny capital, a trading and sourcing arm with no material financial effect.",
+   "source_name": "Screener.in (exchange announcements list)",
+   "source_url": "https://www.screener.in/company/HSCL/consolidated/"
   },
   {
-   "date": "2026-11-29",
-   "type": "Rating change / technicals",
-   "headline": "MarketsMojo downgraded the stock from Hold to Sell on 27 November 2026; the 50-day average crossed below the 200-day average.",
-   "impact": "Negative: cites weak technicals, expensive valuation (P/E about 32.5) and flat recent quarterly performance. It is a quantitative rating, not a fundamental broker call.",
+   "date": "2026-11-27",
+   "type": "Rating change",
+   "headline": "MarketsMojo lowered the stock from Hold to Sell, citing weak technicals, expensive valuation and flat recent performance; a death cross formed the same day.",
+   "impact": "Negative: reflects weak price momentum and valuation concern, though it is a rule-based rating and not a change in the business.",
    "source_name": "MarketsMojo",
    "source_url": "https://www.marketsmojo.com/news/stocks-in-action/himadri-speciality-chemical-ltd-falls-209-technical-signals-and-valuation-concerns-shape-week-4278062"
   },
   {
-   "date": "2026-11-27",
-   "type": "Capacity expansion / strategy",
-   "headline": "Himadri targets Rs 30,000 crore battery-materials revenue in five to six years; Rs 3,500-4,000 crore capex over three years; LFP phase 1 of 40,000 TPA for Rs 1,125 crore, due Q4 FY28.",
-   "impact": "Positive for long-term potential, but Neutral near term: the targets are distant, capital needs are large (Rs 5,925 crore in total for LFP) and the technology is unproven for the company at scale.",
-   "source_name": "Chemical Industry Digest",
-   "source_url": "https://chemindigest.com/himadri-speciality-chemical-targets-rs30000-crore-battery-materials-revenue-expands-into-advanced-materials/"
-  },
-  {
-   "date": "2026-11-16",
-   "type": "Broker report",
-   "headline": "Motilal Oswal rates Himadri Buy with a target of 780 ('Scaling the carbon materials value chain').",
-   "impact": "Positive: an established broker sees upside from the current price. Only the listing was readable; the full report is behind a login.",
-   "source_name": "Trendlyne",
-   "source_url": "https://trendlyne.com/latest-news/529/HSCL/himadri-speciality-chemical-ltd/"
-  },
-  {
-   "date": "2026-11-07",
-   "type": "Corporate guarantee",
-   "headline": "Board approved a corporate guarantee for step-down subsidiary Sturdy Niketan Private Limited, and a change of corporate office.",
-   "impact": "Neutral: a contingent liability for a group subsidiary, routine in nature. I could not confirm the amount from a page I opened.",
-   "source_name": "Trendlyne (corporate filings feed)",
-   "source_url": "https://trendlyne.com/latest-news/529/HSCL/himadri-speciality-chemical-ltd/"
+   "date": "2026-10-22",
+   "type": "Results",
+   "headline": "Q2 FY27 consolidated revenue rose 58% to Rs 1,691 crore and profit rose 31% to Rs 231 crore, but EBITDA fell 3% from the previous quarter and H1 operating cash flow was negative.",
+   "impact": "Mixed: strong year-on-year growth is positive, but margin compression, negative cash flow and higher borrowings are negative.",
+   "source_name": "Multibagg",
+   "source_url": "https://www.multibagg.ai/market-pulse/articles/himadri-q2fy27-bab04977-f777-4867-8629-99a352170b51"
   },
   {
    "date": "2026-10-22",
-   "type": "Results reaction",
-   "headline": "Stock fell after the Q2 FY27 call as EBITDA per tonne dropped sequentially and LFP scale-up moved to around end FY28.",
-   "impact": "Negative: the market focused on margin pressure and project deferral despite strong growth. The price figures in this article are internally inconsistent, so I have not quoted them.",
+   "type": "Capacity expansion",
+   "headline": "On the Q2 call, management deferred the 40,000-tonne LFP cathode plant to end-FY28 and kept the 2,000-tonne line for Q3 FY27; the article says the stock fell after results on margin and execution-timing concerns.",
+   "impact": "Negative: the main new growth driver is pushed out to FY29, although holding back capex until customers qualify the product is prudent.",
    "source_name": "Investing.com",
    "source_url": "https://www.investing.com/news/transcripts/earnings-call-transcript-himadri-speciality-chemical-q2-2026-stock-falls-on-margins-93CH-4965720"
   },
   {
-   "date": "2026-09-21",
-   "type": "Demerger / large deal",
-   "headline": "Board approved a scheme to demerge Dalmia Bharat Refractories' tyre business (Birla Tyres) into Himadri: 1 Himadri share for every 260 DBRL shares.",
-   "impact": "Neutral to Negative: gives full ownership and forward integration for carbon black, but tyres are a capital-intensive, low-margin business (turnover about Rs 149 crore) and new shares are issued. NCLT, SEBI and shareholder approvals are pending.",
-   "source_name": "Sahi",
-   "source_url": "https://www.sahi.com/news/himadri-speciality-chemical-board-approves-demerger-of-dalmia-bharat-refractories-tyre-unit"
+   "date": "2026-10-22",
+   "type": "New business",
+   "headline": "Management said the sand-mining business in Bengal received environmental clearance in October 2026, and it expects operations to start in Q3 FY27 with about Rs 500 crore of annual revenue potential.",
+   "impact": "Neutral to negative: adds revenue but is unrelated to speciality chemicals, and the segment had negative EBITDA in the prior quarter.",
+   "source_name": "Gloom (call transcript)",
+   "source_url": "https://gloom.sh/stocks/hscl:nse/transcripts/q2-2027"
   },
   {
-   "date": "2026-07-17",
-   "type": "Broker report",
-   "headline": "ICICI Securities rated the stock Hold with a target of 720.",
-   "impact": "Neutral: a Hold call made when the stock was much higher. Only the listing was readable.",
-   "source_name": "Trendlyne",
-   "source_url": "https://trendlyne.com/latest-news/529/HSCL/himadri-speciality-chemical-ltd/"
+   "date": "2026-09-21",
+   "type": "Scheme of arrangement",
+   "headline": "The board approved a scheme to demerge the tyre business (Birla Tyres) of Dalmia Bharat Refractories into Himadri, with 1 Himadri share for every 260 DBRL shares; it needs NCLT, SEBI, exchange and shareholder approval.",
+   "impact": "Neutral to negative: backward-links carbon black into tyres, but brings in a business near breakeven (FY26 turnover Rs 149 crore) with some share dilution that is not quantified.",
+   "source_name": "Sahi",
+   "source_url": "https://www.sahi.com/news/himadri-speciality-chemical-board-approves-demerger-of-dalmia-bharat-refractories-tyre-unit"
   }
- ]
+ ],
+ "final_view": {
+  "conclusion": "Keep the holding but do not add to it now. The main reason to stay is that profit is still growing about 30% a year and management has reaffirmed its target of Rs 1,100 crore plus profit by FY28. The main risk is that growth is consuming cash (negative first-half operating cash flow, higher borrowings, lower per-tonne profit than last quarter) while the LFP plant is delayed and money goes into tyres and sand mining. Watch the Q3 FY27 results for EBITDA per tonne above Rs 20,000, working capital coming down and the first LFP customer approvals; if those disappoint, reduce.",
+  "order_book_as_of": "2026-09-30",
+  "order_book": "Not applicable: Himadri sells carbon materials by volume and does not report an order book. The measure that matters is sales volume and EBITDA per tonne: Q2 FY27 standalone volume was 146,806 tonnes against 135,513 tonnes a year earlier (about +8%, my calculation), with EBITDA of about Rs 21,000 per tonne. No confirmed offtake contracts for LFP cathode or anode materials were disclosed.",
+  "order_book_source_url": "https://www.multibagg.ai/market-pulse/articles/himadri-q2fy27-bab04977-f777-4867-8629-99a352170b51",
+  "future_growth": "Management says it targets Rs 1,100 crore plus profit after tax by FY28, EBITDA of Rs 20,000-24,000 per tonne, and capex of Rs 800-900 crore in FY27 within a roughly Rs 1,500 crore two-year programme funded from internal accruals. Management's stated timelines are: LFP 2,000-tonne line in Q3 FY27, anthraquinone and carbazole and carbon nanotubes in Q4 FY27, super speciality carbon black in Q4 FY28, and the 40,000-tonne LFP plant at end-FY28 with commercial sales in FY29. These are management statements, not facts. What could stop it: slow customer qualification for battery materials, freight and raw-material pricing lags hurting per-tonne profit, working capital staying high, project delays, and management attention and capital going to tyres and sand mining.",
+  "future_growth_source_url": "https://gloom.sh/stocks/hscl:nse/transcripts/q2-2027"
+ }
 }

@@ -8,103 +8,130 @@
  "status": "ok",
  "action": "HOLD",
  "confidence": "Medium",
- "summary": "Astra Microwave's September 2026 quarter was strong, with consolidated profit more than doubling, and a record order book of about ₹4,708 crore gives several years of revenue visibility. However, the stock traded at roughly 78 times trailing earnings in mid-November, management guides only about 15% revenue growth for FY27, and the full-year target depends on a very heavy second half. At a 1.4% portfolio weight the position is worth keeping, but the price does not justify adding now.",
- "thesis": "Astra is a private-sector supplier of radar, electronic warfare and microwave subsystems to Indian defence programmes. Its order book is about 3.5 to 4 times annual revenue, anchored by the HAL Uttam AESA radar order, and its margins are improving. It also has a joint venture with Rafael in software defined radios, and the space and weather business is being demerged into a separate company. The business is improving, so the reason to own it holds. The reasons for caution are a rich valuation, lumpy revenue that depends on government ordering, a cash conversion cycle of about a year, and a promoter holding of only about 6.5%.",
+ "summary": "The business is improving: the September 2026 quarter was strong and the consolidated order book has reached about Rs 4,708 crore, roughly four times last year's revenue. But at about 76 times earnings the price already assumes smooth execution, while first-half growth was only 6-7%, cash flow turned negative and the full-year target depends on a heavy second half. The cases for adding and for cutting are balanced, so keep this small position and add only if second-half delivery and cash collection come through.",
+ "thesis": "Astra Microwave is a defence electronics supplier moving from sub-systems to full radar and electronic-warfare production. The HAL Uttam AESA radar order for the Tejas programme gives it multi-year revenue visibility. Reasons to own it are the record order book, a higher share of better-margin domestic production orders and management's stated path to about Rs 2,000 crore of turnover by FY29. Reasons for restraint are a P/E near 76 and price-to-book near 12, a cash conversion cycle of about 370 days, lumpy quarters, dependence on HAL, BEL and DRDO timelines, and a promoter holding of only 6.54%.",
  "reasons_for": [
-  "Q2 FY27 consolidated revenue rose about 22.5% YoY to ₹262.80 crore and net profit rose 113.7% to ₹51.08 crore.",
-  "Consolidated order book was ₹4,708 crore at 30 September 2026 (standalone ₹3,937 crore), against FY27 revenue guidance of ₹1,300–1,350 crore.",
-  "Q2 order inflow was ₹2,036 crore, led by the HAL Uttam radar order of ₹2,205.23 crore including taxes, announced on 31 July 2026.",
-  "Management guides a steady-state EBITDA margin of 26–28%, FY27 free cash flow of ₹250–350 crore, and working-capital debt near zero within 12–18 months.",
-  "Management's longer-term aim is about ₹2,000 crore turnover in FY29 and a consolidated order book of ₹5,500–5,600 crore in FY28.",
-  "No promoter pledging is reported, and mutual funds held 15.58% and FIIs 10.48% at September 2026.",
-  "The price trend is supportive: the stock is above its 50 and 200 day averages, with heavier volume on rising days and an RSI of 57 that is not overbought."
+  "The consolidated order book was about Rs 4,708 crore at 30 Sep 2026, against FY26 consolidated sales of about Rs 1,163 crore. The standalone book rose from Rs 2,156 crore at 30 June to Rs 3,937 crore at 30 September.",
+  "In Q2 FY27, standalone revenue rose about 23% to Rs 261 crore, EBITDA rose 87% to Rs 87 crore (33.2% margin) and PAT rose 127% to Rs 47 crore. Consolidated net profit rose 113.7% to Rs 51.08 crore.",
+  "Production orders are 82% of the standalone backlog, which management links to better margins. Gross margin was 55.7% against 49.0% a year earlier.",
+  "Management reiterated FY27 revenue growth of about 15% (Rs 1,300-1,350 crore), a steady-state EBITDA margin of 26-28% and a target of being near debt-free in 12-18 months.",
+  "Jefferies kept its Buy rating with a Rs 2,055 target after the results. Institutional ownership has risen: FII holding was 10.48% and DII holding 16.52% at Sep 2026, per Screener.",
+  "The price trend is supportive: the stock is above its 50-day and 200-day averages, with heavier volume on rising days and an RSI of 57 (not overbought)."
  ],
  "reasons_against": [
-  "Valuation is rich: MarketsMojo reported a trailing P/E of 78.4 and price-to-book of 12.9 on 12 November 2026, against guided growth of about 15%.",
-  "H1 FY27 revenue was only about ₹437–439 crore, so roughly two-thirds of the full-year target must be delivered in the second half; H1 total income grew just 5% YoY.",
-  "The Uttam radar delivery schedule has slipped: 12 units are now due by March 2028 instead of September 2027.",
-  "The main QRSAM order from BEL is still awaited, and execution is likely only in late FY28 or FY29.",
-  "Working capital is heavy, with a cash conversion cycle of about 370 days, receivables of about 200 days, and inventory building up.",
-  "Promoter holding is low at about 6.54%, and return on equity of about 11.7% trails some defence peers.",
-  "The stock fell about 4% after the results, according to Investing.com, which suggests much of the good news was already in the price after an 83% gain in one year."
+  "Valuation is rich at a P/E of about 76 and price-to-book of about 12 (Screener, 4 Dec 2026). The stock is up about 83% in a year, so there is little room for disappointment.",
+  "H1 FY27 standalone revenue grew only about 7%, so the 15% full-year guidance needs a sharp second-half acceleration. Q1 FY27 was weak (revenue down 12%, net profit down 25%) and the stock fell up to 9% that day.",
+  "H1 FY27 operating cash flow was negative Rs 146 crore, against positive Rs 236 crore a year earlier. Borrowings rose from Rs 288 crore in March 2026 to about Rs 487 crore in September 2026, per Screener.",
+  "Working capital is heavy: the cash conversion cycle is about 370 days, debtor days 216 and inventory days 193.",
+  "Execution is back-ended and depends on customers. Only 2 Uttam units are committed by March 2027 and 12 by March 2028. One radar schedule slipped from September 2027 to March 2028, and the QRSAM order is still awaited with execution likely in late FY28 or FY29.",
+  "Q2's 33% margin is above management's own 26-28% steady-state guidance, so margins are likely to normalise.",
+  "Promoter holding is low at 6.54%. The Managing Director, S. Gurunatha Reddy, was reported to be stepping down on 30 Sep 2026 to lead the demerged space business."
  ],
  "what_would_change_this_view": [
-  "More positive: H2 FY27 execution that meets or beats the ₹1,300–1,350 crore guidance with EBITDA margin at or above 26–28%.",
-  "More positive: the QRSAM order is signed, or the cash conversion cycle falls clearly below 350 days.",
-  "More positive: a meaningful price correction toward the 200 day average with the order book and guidance intact would make adding reasonable.",
-  "More negative: a miss on FY27 revenue guidance, further slippage in Uttam deliveries, or margins falling back below 22–23%.",
-  "More negative: receivables or inventory rising further, debt increasing instead of falling, or any promoter stake sale or pledge.",
-  "More negative: the price breaking below the 200 day average alongside weaker results."
+  "Upgrade to ACCUMULATE ON DIPS if Q3 and Q4 FY27 deliver the implied second-half growth with positive operating cash flow and falling debt, or if the price corrects towards the 200-day average (about Rs 1,443) without any business deterioration.",
+  "A firm QRSAM order from BEL, or Uttam deliveries ahead of the 2-unit commitment by March 2027, would strengthen the case to add.",
+  "Downgrade to REDUCE if FY27 revenue guidance is cut, Uttam deliveries slip again, the cash conversion cycle worsens beyond about 370 days or borrowings keep rising.",
+  "Consider BOOK PARTIAL PROFIT if the price runs well past the 52-week high of Rs 1,960 without earnings upgrades."
  ],
- "sector_view": "From the sources read, demand for Indian defence electronics looks firm: Astra's order inflow and pipeline in radar, electronic warfare and radios are growing on the back of indigenous programmes such as Uttam and QRSAM. The sector-wide risks visible in the same sources are slow government ordering, delivery schedules that slip, long working-capital cycles, and high valuations. I did not find or read a separate sector report, so this view rests on company-level evidence only.",
+ "sector_view": "From the sources read for this stock, Indian defence electronics is benefiting from large domestic production orders such as Uttam radar for Tejas, with QRSAM and Su-30 upgrade work in the pipeline. The sector's common weaknesses also show up here: lumpy quarterly revenue, long working-capital cycles, dependence on PSU and DRDO schedules, and valuations that already assume strong multi-year growth. I did not research sector-wide data such as the defence budget or peer valuations separately.",
  "data_gaps": [
-  "I did not open the BSE/NSE filings or the company's investor presentation; all figures come from financial media and transcript pages.",
-  "The Investing.com transcript was read only up to its first 100,000 characters; the last part was not read, and its US dollar figures are clearly wrong and were ignored.",
-  "The ₹1,844 crore HAL order value cited on the call differs from the ₹2,205.23 crore announced; the gap is probably taxes, but no source I read confirms this.",
-  "The five-year execution period for the HAL order appeared only in a search summary; the Business Standard page returned an error and was not read.",
-  "Current status of the demerger (NCLT approval, record date, listing date) was not found; the Trade Brains article expected listing in October–December 2026.",
-  "No news dated after mid-November 2026 was found, including whether the ₹600 crore of orders expected 'by next month' has arrived.",
-  "Promoter holding and pledge data come from one secondary source (MarketsMojo), not from the exchange shareholding pattern; no information on insider or bulk deals was found.",
-  "The space order book was stated as both ₹220 crore and about ₹900 crore on the call, and the sources do not reconcile the two.",
-  "No broker target prices or consensus estimates were read."
+  "The official transcript (BSE filing dated 19 Nov 2026) returned an access error. I used Investing.com's AI-assisted transcript text, which has visible transcription errors, cross-checked against the GuruFocus summary; I have classed this as a written report of the call.",
+  "The company's own press release and investor presentation were not opened directly; result figures come from Investing.com's slide report, Angel One and Screener.",
+  "The HAL Uttam order value differs by source (Rs 2,205.23 crore, Rs 1,844 crore, Rs 1,879 crore). I could not confirm whether the gap is GST or scope.",
+  "Service orders within the consolidated order book are given as Rs 237.18 crore by Angel One and Rs 251 crore in call reports.",
+  "Borrowings at Sep 2026 are Rs 487 crore on Screener (consolidated) and Rs 411 crore in the slide report; the basis of the difference was not verified.",
+  "Promoter pledging was not found: Screener does not show a pledge figure and I did not open the exchange shareholding filing.",
+  "No capex or capacity expansion figure was disclosed in the sources read.",
+  "Demerger status is unclear: the June report expected listing in Q3 FY27, but I found no confirmation of NCLT approval, a record date or listing as of 6 Dec 2026.",
+  "No order announcements after 30 Sep 2026 were found; I did not check exchange filings for October to December 2026 directly.",
+  "The Business Standard report on the scheme of arrangement could not be opened; Trade Brains was used instead.",
+  "The P/E and price-to-book figures come from Screener's machine-generated page and were not recomputed."
  ],
  "latest_results": {
-  "period": "Q2 FY27 (quarter ended 30 September 2026), consolidated",
-  "headline": "Revenue ₹262.80 crore and net profit ₹51.08 crore; board approved results on 12 November 2026. H1 FY27 total income was ₹443.73 crore (up 5.0% YoY) and net profit ₹63.43 crore (up 57.9%).",
-  "revenue_growth_yoy": "About 22.5% on revenue (MarketsMojo); total income up 20.1% to ₹264.67 crore (Angel One)",
-  "profit_growth_yoy": "Up 113.7%, from ₹23.90 crore to ₹51.08 crore",
-  "margin_comment": "MarketsMojo reported a Q2 operating margin excluding other income of 33.44% and a PAT margin of 19.44%. The H1 EBITDA margin stated on the call was 27.4%, and Q1 was much weaker (Q1 net profit ₹12.35 crore), so Q2 alone overstates the run-rate against the guided 26–28%.",
-  "source_url": "https://www.angelone.in/news/stocks/astra-microwave-share-price-gains-over-2-after-q2-fy27-earnings-results-total-income-up-20-1-yoy"
+  "period": "Q2 FY27 (quarter ended 30 September 2026); results approved 12 November 2026",
+  "headline": "Strong quarter after a weak Q1. Standalone revenue was Rs 261 crore, EBITDA Rs 87 crore and PAT Rs 47 crore. Consolidated revenue was Rs 262.80 crore and consolidated net profit Rs 51.08 crore. H1 FY27 standalone revenue was Rs 437 crore, which the company called its highest first half.",
+  "revenue_growth_yoy": "Standalone revenue up about 23% (Rs 261 crore vs Rs 213 crore). Consolidated total income up 20.1% (Rs 264.67 crore vs Rs 220.32 crore). H1 standalone revenue up about 7%.",
+  "profit_growth_yoy": "Standalone PAT up 127% (Rs 47 crore vs Rs 21 crore). Consolidated net profit up 113.7% (Rs 51.08 crore vs Rs 23.90 crore). H1 consolidated PAT Rs 64 crore, up 60%.",
+  "margin_comment": "Standalone EBITDA margin was 33.2%, up about 1,150 bps year on year and above management's 26-28% steady-state range. Gross margin was 55.7% against 49.0%, attributed to product mix and cost control. H1 EBITDA margin was 27.4%.",
+  "source_url": "https://uk.investing.com/news/stock-market-news/astra-microwave-q2-fy27-slides-record-margins-amid-order-surge-93CH-4980158"
  },
  "concall": {
   "quarter": "Q2 FY27",
   "date": "2026-11-13",
+  "source_type": "Written report of the call",
   "highlights": [
-   "H1 FY27 revenue was ₹437 crore, described as the highest ever for a first half, with EBITDA of ₹120 crore (27.4% margin) and PAT of ₹57 crore.",
-   "Gross margin was 51%, above the guided 45–50% range.",
-   "Q2 order inflow was ₹2,036 crore, of which radars were ₹1,967 crore.",
-   "The space and weather business is being demerged into Astra Space Technologies, with one share for each Astra share held; it targets ₹800–900 crore annual revenue by FY31.",
-   "The Rafael joint venture is expected to deliver about ₹600–700 crore revenue this year and about ₹1,000 crore next year.",
-   "Cash conversion cycle is about 370 days, with a target of about 350 days by year-end and working-capital limits at zero by year-end.",
-   "The call date and several of these figures are also in the GuruFocus call summary: https://www.gurufocus.com/news/9202198/astra-microwave-products-ltd-bom532493-q2-2027-earnings-call-highlights-record-h1-revenue-inr-1844-crore-hal-radar-order-and-space-business-demerger"
+   "H1 FY27 revenue was Rs 437 crore, EBITDA Rs 120 crore (27.4% margin) and PAT Rs 57 crore; management called these its best first-half numbers.",
+   "The standalone order book was Rs 3,937 crore at 30 Sep 2026, including Rs 220 crore of space orders. The consolidated order book was Rs 4,708 crore, including Rs 251 crore of service orders.",
+   "Management cited Rs 1,844 crore for the HAL Uttam AESA radar order. It has committed 2 units by March 2027, will try for 4, and plans 12 units by March 2028.",
+   "The joint venture won Rs 413 crore of orders and booked Rs 334 crore of sales in H1. Its order book is Rs 913 crore, and management expects about Rs 600 crore of JV revenue this year and about Rs 1,000 crore next year.",
+   "BEL's main QRSAM contract is expected between December and March, with Astra's order three to four months later and execution in late FY28 or FY29.",
+   "New products discussed were counter-drone radar (delivered to DRDO), bird detection radar, low-level lightweight radar and software-defined radios. These are pipeline opportunities, not orders.",
+   "The space, meteorology and hydrology business is to be demerged into Astra Space Technologies, with one share for each Astra share held. No completion date was given on the call."
   ],
-  "guidance": "FY27 revenue growth of about 15% to ₹1,300–1,350 crore; steady-state EBITDA margin of 26–28%; FY27 free cash flow of ₹250–350 crore; about ₹2,000 crore turnover (plus or minus ₹100 crore) in FY29; about ₹200 crore more order inflow in FY27, with ₹600 crore of orders said to be concluded and expected within a month.",
-  "order_book": "Standalone ₹3,937 crore at 30 September 2026 (including ₹220 crore of space orders); consolidated ₹4,708 crore (including ₹251 crore of service orders). Management hopes for ₹5,500–5,600 crore consolidated in FY28, possibly above ₹6,000 crore excluding QRSAM.",
-  "risks_mentioned": "High working capital and inventory build-up due to longer component lead times; Uttam radar deliveries pushed to 12 units by March 2028; main QRSAM order still awaited, with execution in late FY28 or FY29; lumpy revenue tied to government procurement; exports at an early stage; the VHF manpack radio missed the first procurement phase because of software bugs.",
-  "source_url": "https://www.investing.com/news/transcripts/earnings-call-transcript-astra-microwave-posts-q2-2026-beat-as-stock-falls-93CH-5024623"
+  "growth_guidance": "Management guided FY27 revenue growth of about 15%, to Rs 1,300-1,350 crore. It spoke of about Rs 2,000 crore of turnover in FY29 (plus or minus Rs 100 crore) and Rs 2,000-3,000 crore a few years later. It hopes for a consolidated order book of about Rs 5,500-5,600 crore in FY28, possibly above Rs 6,000 crore, excluding QRSAM.",
+  "margin_guidance": "Management guided a steady-state EBITDA margin of 26-28% for the next two to three years and described anything higher as upside.",
+  "capex_expansion": "No capex figure was given. Management said the fixed cost base should not rise sharply and that it will keep investing in R&D and production capacity. It targets free cash flow of Rs 250-350 crore for FY27.",
+  "order_book": "Standalone Rs 3,937 crore and consolidated Rs 4,708 crore as of 30 Sep 2026. Q2 standalone inflows were Rs 2,036 crore.",
+  "key_risk": "Working capital and back-ended execution. The cash conversion cycle is about 370 days (target 350 by year-end), inventory has been built ahead of H2 deliveries, component lead times are longer for geopolitical reasons, and timelines depend on HAL and BEL.",
+  "key_takeaway": "Order visibility is the best in the company's history, but FY27 guidance depends on a heavy second half, and the cash conversion that management promises is not yet visible in the numbers.",
+  "source_url": "https://uk.investing.com/news/stock-market-news/earnings-call-transcript-astra-microwave-posts-q2-2026-beat-as-stock-falls-93CH-4980143"
  },
  "news": [
   {
+   "date": "2026-12-04",
+   "type": "Valuation and shareholding snapshot",
+   "headline": "Screener shows a P/E of 75.9, market cap of Rs 16,402 crore, promoter holding of 6.54% and borrowings up to Rs 487 crore at Sep 2026; the earnings call transcript was filed on 19 Nov",
+   "impact": "Neutral to Negative: valuation is high and debt has risen, though FII and DII holdings have increased.",
+   "source_name": "Screener.in",
+   "source_url": "https://www.screener.in/company/ASTRAMICRO/consolidated/"
+  },
+  {
+   "date": "2026-11-16",
+   "type": "Brokerage view",
+   "headline": "Jefferies maintains Buy with a Rs 2,055 target after Q2 EBITDA came in 59% above its estimate",
+   "impact": "Positive: an established broker sees further upside, though its note also implies a sharp second-half pickup is needed to meet 15% growth.",
+   "source_name": "Business Today",
+   "source_url": "https://www.businesstoday.in/markets/stocks/story/defence-stock-astra-microwave-shares-rise-2-jefferies-sees-21-upside-heres-why-567563-2026-11-16"
+  },
+  {
    "date": "2026-11-12",
-   "type": "Results",
-   "headline": "Q2 FY27 consolidated net profit up 113.7% to ₹51.08 crore; total income up 20.1% to ₹264.67 crore",
-   "impact": "Positive: strong profit growth and margin expansion, though H1 growth was modest and the full year depends on H2.",
+   "type": "Quarterly results",
+   "headline": "Q2 FY27 consolidated net profit up 113.7% to Rs 51.08 crore; order book Rs 4,707.59 crore",
+   "impact": "Positive: profit more than doubled and the order book is at a record.",
    "source_name": "Angel One",
    "source_url": "https://www.angelone.in/news/stocks/astra-microwave-share-price-gains-over-2-after-q2-fy27-earnings-results-total-income-up-20-1-yoy"
   },
   {
-   "date": "2026-11-12",
-   "type": "Valuation and shareholding",
-   "headline": "Result analysis flags a trailing P/E of 78.4, promoter holding of 6.54% and no promoter pledge",
-   "impact": "Neutral: no pledging is reassuring, but the valuation is called very expensive and the promoter stake is low.",
-   "source_name": "MarketsMojo",
-   "source_url": "https://www.marketsmojo.com/news/result-analysis/astra-microwave-q2-fy27-defence-giant-delivers-stellar-114-profit-surge-amid-strong-order-execution-4259765"
+   "date": "2026-08-10",
+   "type": "Quarterly results and management change",
+   "headline": "Shares fall up to 9% after Q1 FY27 revenue drops 12% and net profit 25%; MD S. Gurunatha Reddy to step down on 30 Sep 2026 to oversee the demerger",
+   "impact": "Negative: it shows how lumpy quarters are and how quickly the stock reacts; the leadership transition adds some execution risk.",
+   "source_name": "Upstox",
+   "source_url": "https://upstox.com/news/market-news/stocks/astra-microwave-products-shares-plunge-9-as-q1-fy-27-results-disappoint-investors-check-all-numbers/article-198395/"
   },
   {
    "date": "2026-07-31",
    "type": "Order win",
-   "headline": "₹2,205.23 crore HAL order (including taxes) for 122 Active Antenna Array Units and 121 Interface Frames for the Uttam radar",
-   "impact": "Positive: one of the largest orders in the company's history, giving multi-year revenue visibility; the delivery schedule has since slipped.",
-   "source_name": "Sahi",
-   "source_url": "https://www.sahi.com/news/astra-microwave-secures-2-205-23-crore-order-for-uttam-radar-aaau-components-1747-PE1_COR"
+   "headline": "Rs 2,205.23 crore HAL order for 122 AAAUs and 121 interface frames for the Uttam radar; stock hits Rs 1,960",
+   "impact": "Positive: the largest order in the company's history, giving multi-year production visibility.",
+   "source_name": "5paisa",
+   "source_url": "https://www.5paisa.com/news/astra-microwave-share-price-rallies-after-rs2205-crore-hal-order-win"
   },
   {
    "date": "2026-06-10",
-   "type": "Demerger",
-   "headline": "Board approves 1:1 demerger of the Space, Meteorology and Hydrology business into Astra Space Technologies",
-   "impact": "Neutral to Positive: the business (about ₹157 crore, or 13.58% of FY26 revenue) would list separately, but NCLT, SEBI and exchange approvals were pending when the article was written.",
+   "type": "Corporate restructuring",
+   "headline": "Board approves demerger of the space, meteorology and hydrology business into Astra Space Technologies; one share for each Astra share, appointed date 1 April 2026",
+   "impact": "Neutral to Positive: it may unlock value in a unit with about Rs 157 crore of FY26 revenue, but it needs NCLT, SEBI and exchange approvals and removes about 13.6% of turnover from the parent.",
    "source_name": "Trade Brains",
    "source_url": "https://tradebrains.in/astra-microwave-approves-11-demerger-of-high-growth-space-business/"
   }
- ]
+ ],
+ "final_view": {
+  "conclusion": "Hold this position at its current small weight of about 1.4% of the portfolio; do not add at today's price and do not sell. The main reason to stay is a record consolidated order book of about Rs 4,708 crore, roughly four times FY26 revenue, with a rising share of better-margin production orders. The main risk is a P/E near 76 combined with back-ended execution and weak cash flow, with H1 operating cash flow at negative Rs 146 crore. Watch the Q3 FY27 results for second-half revenue acceleration, cash collection and debt reduction, the first Uttam radar deliveries by March 2027 and the QRSAM order.",
+  "order_book_as_of": "2026-09-30",
+  "order_book": "The consolidated order book, including the joint venture, was Rs 4,708 crore (Rs 4,707.59 crore), including about Rs 237-251 crore of service orders. The standalone order book was Rs 3,937 crore, up from Rs 2,156 crore at 30 June 2026 after Q2 inflows of Rs 2,036 crore. That is roughly 4 times FY26 consolidated sales of about Rs 1,163 crore; this ratio is my calculation from Screener's sales figure, not a company statement. The largest order is the HAL Uttam AESA radar order for 122 antenna units and 121 interface frames. It was reported at Rs 2,205.23 crore when announced on 30 July 2026, while management cited Rs 1,844 crore on the call and the investor slides Rs 1,879 crore; the difference is not explained in the sources I read. QRSAM and Su-30 upgrade work are pipeline, not orders.",
+  "order_book_source_url": "https://www.angelone.in/news/stocks/astra-microwave-share-price-gains-over-2-after-q2-fy27-earnings-results-total-income-up-20-1-yoy",
+  "future_growth": "Management has guided FY27 revenue growth of about 15% to Rs 1,300-1,350 crore, a steady-state EBITDA margin of 26-28% for two to three years and turnover of about Rs 2,000 crore in FY29 (plus or minus Rs 100 crore). It also targets a consolidated order book of about Rs 5,500-5,600 crore in FY28, FY27 free cash flow of Rs 250-350 crore and near debt-free status in 12-18 months. It expects joint-venture revenue of about Rs 600 crore this year and about Rs 1,000 crore next year. No capex figure was given. These are management statements, not facts. What could stop it: slippage in Uttam deliveries or the QRSAM order, longer component lead times, a cash cycle stuck near 370 days with rising borrowings, margins falling back from Q2's 33%, and the need for a sharp second-half pickup after H1 growth of only 6-7%.",
+  "future_growth_source_url": "https://www.gurufocus.com/news/9202198/astra-microwave-products-ltd-bom532493-q2-2027-earnings-call-highlights-record-h1-revenue-inr-1844-crore-hal-radar-order-and-space-business-demerger"
+ }
 }

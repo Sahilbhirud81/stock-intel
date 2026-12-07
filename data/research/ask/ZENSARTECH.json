@@ -1,0 +1,160 @@
+{
+ "symbol": "ZENSARTECH",
+ "company_name": "Zensar Technologies Limited",
+ "stock_id": "INE520A01027",
+ "isin": "INE520A01027",
+ "industry": "Information Technology",
+ "reviewed_on": "2026-12-06",
+ "price_date": "2026-12-04",
+ "close_at_review": 558.45,
+ "technical_score": 52.4,
+ "trend": "Above 200 DMA, mixed",
+ "screening_status": "Screened",
+ "owned": false,
+ "question": null,
+ "status": "ok",
+ "action": "BUY ON DIPS",
+ "confidence": "Medium",
+ "summary": "Zensar is a debt-free, cash-rich mid-size IT services company trading at about 15.8 times earnings, with BFSI growing strongly but overall growth still slow (about 2% year on year in constant currency). The stock has risen about 21% in three months and sits roughly 10% above its 50-day and 200-day averages, just ahead of a quarter with wage hikes and furloughs. A small starter position makes more sense on a pullback to roughly Rs 505-535 than at today's price.",
+ "thesis": "The case for owning it is a clean balance sheet, good returns on capital and an undemanding price. Cash and investments are about $297 million with almost no debt, ROCE is about 23%, and the P/E of 15.8 is close to the sector median. Management reports AI-led deals moving into production. The case against is that real growth is thin: constant-currency revenue is up only 2.0% year on year, quarterly bookings are flat at about $151.5 million, gross margin is below last year, and TMT and healthcare are still shrinking year on year. This is a fairly priced steady business, not a fast grower, so the entry price matters.",
+ "reasons_for": [
+  "Q2 FY27 revenue grew 4.1% quarter on quarter in constant currency, the best sequential print in the data I read, with all regions growing.",
+  "BFSI, now 50.3% of revenue, grew 7.1% quarter on quarter and 17.1% year on year in constant currency.",
+  "EBITDA margin rose 120 bps quarter on quarter to 15.8%, and utilisation improved to 87.6%.",
+  "The balance sheet is strong: cash and investments of $297.3 million after a $29.9 million dividend, borrowings of only about Rs 64 crore, and a dividend yield of about 2.7%.",
+  "Valuation is reasonable at a P/E of 15.8 against a peer median of 16.7, with ROCE of 22.8% and ROE of 17.4%.",
+  "Headcount rose by 978 in the quarter to 12,320 and voluntary attrition is 9.3%, which suggests management is hiring for demand.",
+  "The chart is constructive: the price is above the 200-day average, volume is heavier on rising days, and it is near a flat-base breakout."
+ ],
+ "reasons_against": [
+  "Year-on-year growth is weak: revenue is up only 2.0% in constant currency and 2.1% in dollars. The 11.5% rupee growth is largely currency.",
+  "Net profit rose only about 4.3% year on year in rupees and fell 4.0% in dollars; gross margin fell to 29.5% from 31.0% a year earlier.",
+  "TMT revenue is down 21.6% year on year and healthcare is down 9.9%; growth depends on one vertical, BFSI.",
+  "Order bookings were flat at $151.5 million (up 1.5% quarter on quarter), and management expects deal sizes and bookings to stay muted as AI shrinks project size and duration.",
+  "Wage hikes in Q3 and Q4 are expected to cost 1.5-2% of margin, and management flagged Q3 furloughs.",
+  "Receivable days rose to 77, with unbilled days up from 27 to 35.",
+  "FII holding has fallen from 17.1% in December 2023 to 10.2% in September 2026.",
+  "The stock is up about 21% in three months and 10% above its moving averages, while the 50-day average is still below the 200-day."
+ ],
+ "what_would_change_this_view": [
+  "Upgrade to BUY: constant-currency growth of 5% or more year on year for two quarters, with quarterly bookings clearly above $170 million.",
+  "Upgrade to BUY: Q3 FY27 EBITDA margin holding at or above 15% despite wage hikes and furloughs.",
+  "Upgrade to BUY: a decisive, high-volume close above the flat base with the 50-day average crossing above the 200-day.",
+  "Downgrade to AVOID: BFSI growth stalling while TMT and healthcare keep declining.",
+  "Downgrade to AVOID: EBITDA margin slipping below 14%, or receivable days continuing to climb.",
+  "Downgrade to AVOID: a large, expensive acquisition that uses up the cash without clear growth."
+ ],
+ "sector_view": "Indian IT services is in a slow-growth phase. Zensar's management said macro conditions are broadly unchanged and clients remain measured on spending and long-term commitments, while AI is reducing project size and duration. Peer multiples have compressed to the mid-teens (Infosys 15.0, Wipro 14.7), so the whole sector is priced for low growth; any recovery in discretionary spending would help, but none is visible in the sources I read.",
+ "data_gaps": [
+  "The official transcript and results filing on BSE returned an access error (403), so the concall section relies on Investing.com's written transcript report. That page has internal inconsistencies (a headline saying 'Q2 2026' and some wrong summary figures); I used only figures that match other sources.",
+  "I did not open the company's own investor presentation; results figures come from financial media reports of the filing.",
+  "No page I could read gave Zensar's own historical median P/E, so the comparison with its own history is missing.",
+  "Promoter pledge data was not shown on the page I read.",
+  "No cumulative order backlog is disclosed in the sources; only quarterly bookings. The first-half TCV decline of about 9% is an analyst's statement, not confirmed by management.",
+  "Broker views (Axis Direct Buy with a Rs 605 target on 30 October 2026; Motilal Oswal Buy with Rs 610 in July 2026) appeared only in search summaries; I did not open those reports, so they are not used in the view.",
+  "I found no significant news for November or early December 2026, and no acquisition, large named deal win or regulatory issue in the last six months."
+ ],
+ "latest_results": {
+  "period": "Q2 FY27 (quarter ended 30 September 2026), announced 28 October 2026",
+  "headline": "Revenue was $166.2 million (Rs 1,585 crore), up 4.1% quarter on quarter in constant currency; EBITDA margin was 15.8% and PAT was Rs 190.2 crore.",
+  "revenue_growth_yoy": "Up 11.5% in rupees, 2.1% in dollars and 2.0% in constant currency",
+  "profit_growth_yoy": "PAT up about 4.3% in rupees (Rs 190.2 crore against Rs 182.2 crore); down 4.0% in dollars",
+  "margin_comment": "EBITDA margin was 15.8%, up 120 bps quarter on quarter and 40 bps year on year, helped by utilisation (+1.3 points) and currency (+0.4 points). Gross margin was 29.5% against 31.0% a year ago. PAT margin was 12.0%.",
+  "source_url": "https://www.multibagg.ai/market-pulse/articles/zensar-q2fy27-6ec8e42c-0cd2-4370-9617-69e98d436e6a"
+ },
+ "concall": {
+  "quarter": "Q2 FY27",
+  "date": "2026-10-29",
+  "source_type": "Written report of the call",
+  "highlights": [
+   "Order book for the quarter was $151.5 million; AI-influenced deals were 36% of it.",
+   "About $30 million of deals slipped into the next quarter because of paperwork, which management called a one-time issue.",
+   "An analyst said first-half TCV was down about 9% year on year; management did not confirm the figure.",
+   "Management said TMT exposure has been reduced and the 'worst is behind us'; TMT fell 2.2% quarter on quarter.",
+   "Renewal win rates were described as 'north of 95%', and management is selective on large deals because of margin dilution.",
+   "Management said proof-of-value projects convert to production at '80% plus'; 59% of projects use AI-led ways of working.",
+   "Headcount crossed 12,000 with 978 net additions; utilisation was 87.6% and voluntary attrition 9.3%.",
+   "Cash and investments were $297.3 million after a $29.9 million dividend; receivable days rose to 77."
+  ],
+  "growth_guidance": "Management gives no numerical revenue guidance. It described Q3 as 'looking better than what it has in the past' but flagged furloughs, and expects deal sizes and bookings to stay muted as AI shortens projects.",
+  "margin_guidance": "Management is maintaining its mid-teens EBITDA margin guidance. It expects wage hikes, split across Q3 and Q4, to be a 1.5-2% headwind that it aims to offset with utilisation and efficiency.",
+  "capex_expansion": "No capex or acquisition plans were discussed in the report I read. Management expects more fixed-price and outcome-based contracts over the next three or four quarters and cited 50+ new AI offerings.",
+  "order_book": "$151.5 million of order bookings in Q2 FY27, up 1.5% quarter on quarter; 36% AI-influenced.",
+  "key_risk": "AI is compressing deal size and duration, so bookings may stay flat while wage hikes and furloughs pressure margins in the second half.",
+  "key_takeaway": "Execution improved in the quarter and BFSI is strong, but management itself is guiding to muted bookings, so a sharp growth acceleration is not on offer yet.",
+  "source_url": "https://in.investing.com/news/stock-market-news/earnings-call-transcript-zensar-posts-mixed-q2-2026-results-shares-rise-81-93CH-5664269"
+ },
+ "news": [
+  {
+   "date": "2026-10-28",
+   "type": "Results",
+   "headline": "Zensar Q2 FY27: revenue $166.2 million, up 4.1% quarter on quarter in constant currency; EBITDA margin 15.8%; order book $151.5 million",
+   "impact": "Positive: sequential growth and margins improved, though year-on-year growth is still only about 2% in constant currency.",
+   "source_name": "Multibagg",
+   "source_url": "https://www.multibagg.ai/market-pulse/articles/zensar-q2fy27-6ec8e42c-0cd2-4370-9617-69e98d436e6a"
+  },
+  {
+   "date": "2026-10-29",
+   "type": "Results detail",
+   "headline": "Kalkine: BFSI up 17.1% year on year, TMT down 21.6%, headcount 12,320",
+   "impact": "Neutral: strong BFSI is offset by deep declines in TMT and healthcare.",
+   "source_name": "Kalkine",
+   "source_url": "https://www.kalkine.co.in/article/technology/zensar-technologies-nsezensartech-records-41-constant-currency-revenue-growth-in-q2-fy27-as-ebitda-margin-rises-to-158"
+  },
+  {
+   "date": "2026-10-29",
+   "type": "Concall",
+   "headline": "Management keeps mid-teens EBITDA margin guidance; flags wage-hike headwind of 1.5-2% and muted deal sizes",
+   "impact": "Neutral: the margin stance is reassuring, but the bookings outlook is cautious.",
+   "source_name": "Investing.com",
+   "source_url": "https://in.investing.com/news/stock-market-news/earnings-call-transcript-zensar-posts-mixed-q2-2026-results-shares-rise-81-93CH-5664269"
+  },
+  {
+   "date": "2026-07-31",
+   "type": "Corporate restructuring",
+   "headline": "Zensar merges US step-down subsidiaries Bridgeview Life Sciences and M3BI into Zensar Technologies Inc.; Bridgeview merger effective 1 August 2026",
+   "impact": "Neutral: an internal simplification with no cash paid and no change in shareholding.",
+   "source_name": "Sahi",
+   "source_url": "https://www.sahi.com/news/zensar-technologies-files-us-mergers-bridgeview-merger-effective-from-august-1-143-PE1_CORP"
+  },
+  {
+   "date": "2026-12-04",
+   "type": "Shareholding",
+   "headline": "Promoter holding steady at 48.99% in September 2026; FII holding down to 10.21%, DIIs at 21.71%",
+   "impact": "Neutral: the promoter stake is stable, but foreign investors have been reducing for several quarters. The date is when the page was read; the data is for the September 2026 quarter.",
+   "source_name": "Screener",
+   "source_url": "https://screener.in/company/ZENSARTECH/consolidated/"
+  }
+ ],
+ "final_view": {
+  "conclusion": "Do not buy at the current price; start a small position (a low single-digit share of the portfolio) only on a dip to roughly Rs 505-535, near the 50-day and 200-day averages and the post-results level. The main reason is a debt-free, cash-rich business with about 23% ROCE at a fair 15.8 times earnings, with BFSI growing well. The main risk is that overall growth stays near 2% because bookings are flat and AI is shrinking deal sizes, while wage hikes squeeze second-half margins. Watch the Q3 FY27 results (due around late January 2027) for bookings above $151.5 million, EBITDA margin holding near 15%, and TMT stabilising.",
+  "order_book_as_of": "2026-09-30",
+  "order_book": "Order bookings were $151.5 million in Q2 FY27, up 1.5% quarter on quarter, with 36% AI-influenced. That is about 0.9 times the quarter's revenue of $166.2 million (my calculation; the source gives no comparison with annual revenue). This is a quarterly bookings figure, not a cumulative backlog.",
+  "order_book_source_url": "https://www.multibagg.ai/market-pulse/articles/zensar-q2fy27-6ec8e42c-0cd2-4370-9617-69e98d436e6a",
+  "future_growth": "Management gives no numerical revenue guidance. It says it is maintaining a mid-teens EBITDA margin, expects Q3 to be better than past third quarters, and expects more fixed-price and outcome-based contracts over the next three or four quarters. What could stop it: management's own expectation of muted deal sizes and bookings, a 1.5-2% margin hit from wage hikes, Q3 furloughs, further decline in TMT and healthcare, and 50% reliance on BFSI.",
+  "future_growth_source_url": "https://in.investing.com/news/stock-market-news/earnings-call-transcript-zensar-posts-mixed-q2-2026-results-shares-rise-81-93CH-5664269"
+ },
+ "valuation": {
+  "view": "Fair",
+  "detail": "Screener shows a P/E of 15.8 at Rs 558, against a median of 16.7 for its 18-company peer set (Infosys 15.0, Wipro 14.7, HCL Tech 20.5, Mphasis 22.3, Hexaware 19.2, Birlasoft 12.6). Price to book is about 2.6 (Rs 558 on book value of Rs 214), ROCE is 22.8%, ROE 17.4% and dividend yield 2.69%. Cash and investments of about $297 million are a sizeable part of the Rs 12,720 crore market value, so the multiple on the operating business is lower. I could not read a page giving the company's own historical median P/E, so the comparison with its own history is missing. Given roughly 2% constant-currency growth, the price is fair rather than clearly cheap.",
+  "source_url": "https://screener.in/company/ZENSARTECH/consolidated/"
+ },
+ "multibagger_case": {
+  "potential": "Low",
+  "why": "The balance sheet is clean, returns on capital are good and the price is not stretched, but the growth engine is missing. Sales have compounded at about 9% over five years and 5% over three, constant-currency growth is now about 2%, and management expects bookings to stay muted. A several-fold rise over five years would need both sustained double-digit growth and a higher multiple, and the current evidence shows neither. A steady compounder with dividends is the more realistic expectation, and even that is a judgement, not a forecast.",
+  "what_must_go_right": [
+   "Constant-currency growth moves to sustained double digits as AI-led deals scale beyond BFSI.",
+   "TMT and healthcare stop declining and return to growth.",
+   "EBITDA margin holds in the mid-teens or better through wage cycles.",
+   "The roughly $297 million of cash is used well, through sensible acquisitions or higher payouts.",
+   "The sector gets re-rated as AI fears on IT services ease."
+  ],
+  "what_could_break_it": [
+   "AI deflation shrinks deal sizes faster than new work comes in, keeping revenue flat.",
+   "A slowdown in BFSI client spending, given 50% of revenue comes from that vertical.",
+   "Pricing pressure and wage inflation erode margins.",
+   "A large, overpriced acquisition destroys value.",
+   "Loss or ramp-down of a top client; the top 10 clients are 38.5% of revenue."
+  ]
+ }
+}

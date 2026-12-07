@@ -1,0 +1,152 @@
+{
+ "symbol": "SIMPLEXINF",
+ "company_name": "Simplex Infrastructures Limited",
+ "stock_id": "INE059B01024",
+ "isin": "INE059B01024",
+ "industry": null,
+ "reviewed_on": "2026-12-07",
+ "price_date": "2026-12-04",
+ "close_at_review": 301.25,
+ "technical_score": 83.5,
+ "trend": "Uptrend",
+ "screening_status": "Screened",
+ "owned": false,
+ "question": null,
+ "status": "ok",
+ "action": "KEEP ON EYE",
+ "confidence": "Medium",
+ "summary": "Simplex Infrastructures is a 100-year-old construction contractor coming out of a long debt default, and the September 2026 quarter was its best in years: revenue up about 45% and profit up about 173% year on year. But the share already trades at about 42 times earnings against a peer median near 15, return on equity is about 5%, borrowings are still about ₹1,512 Cr, credit ratings are reported as still at default, and promoters have pledged about 31% of their holding. I found no earnings call, no management guidance and no order book figure later than March 2026, so this is a turnaround to watch, not one to buy at a 52-week high.",
+ "thesis": "The case for owning it is a cleaned-up old contractor with operating leverage: most legacy debt was restructured through NARCL, fresh equity has come in at ₹289 a share, orders are flowing again and margins rose to 11% in Q2 FY27. The case against is that one strong quarter is the main evidence. FY26 revenue (₹1,021 Cr) fell for the third year running, ROCE is about 2%, and the last disclosed order book (above ₹1,200 Cr at March 2026) covers only about 1.2 times annual revenue. Interest cost in the accounts is only about ₹2 Cr a quarter against roughly ₹1,500 Cr of borrowings, so reported profit does not yet carry a normal debt cost (my reading of the figures; Screener also flags possible interest capitalisation). With contingent liabilities of ₹1,087 Cr, default-grade ratings and a promoter pledge on top, the price leaves little room for error.",
+ "reasons_for": [
+  "Q2 FY27 consolidated revenue was ₹360.78 Cr, up 45.5% year on year and 24% quarter on quarter, the highest quarterly revenue in the recent run.",
+  "Operating margin rose to about 11% from about 6.4% a year earlier; consolidated profit was ₹23.55 Cr against ₹8.62 Cr.",
+  "Debt clean-up is well advanced: overdue debt to non-assigned lenders fell to ₹46.16 Cr at March 2026 from ₹296.70 Cr a year earlier, and shareholder funds rose to about ₹975 Cr from about ₹524 Cr.",
+  "Order inflow has restarted: about ₹920 Cr of orders in FY27 up to 5 October 2026, including a ₹255.52 Cr Oil India drilling contract.",
+  "Warrant holders, including promoter-group entity Ajay Merchants, paid ₹289 a share in November 2026 to convert, bringing in about ₹142 Cr across two tranches.",
+  "The chart is strong: price above the 50 and 200 DMA, within 5% of the 52-week high, with heavier volume on rising days."
+ ],
+ "reasons_against": [
+  "Valuation is rich: P/E of 41.9 against a peer median of 15.3 (NCC 10.4, Patel Engineering 6.3, SPML 12.9), and EV/EBITDA of about 54 times as reported by MarketsMojo.",
+  "Returns on capital are poor: ROCE about 2.4% and ROE about 5.1%.",
+  "Borrowings are still about ₹1,512 Cr (September 2026) and contingent liabilities are ₹1,087 Cr.",
+  "Promoters hold only about 35% and have pledged about 31% of that; promoter holding slipped to 35.27% in November 2026 after dilution.",
+  "Credit ratings are reported as still at default or issuer-not-cooperating, which limits access to the bank guarantees a contractor needs to win work.",
+  "Tijori reports that settlement of the remaining ₹46 Cr overdue decides whether waived debt is reinstated under the restructuring agreement; I could not verify the amount at stake.",
+  "Working capital is heavy: debtor days of 187, and working capital days rose from 195 to 518.",
+  "The company appears to hold no earnings calls and gives no guidance, so an outside investor is relying on filings alone."
+ ],
+ "what_would_change_this_view": [
+  "Two more quarters of revenue above about ₹330 Cr with operating margin near 10% or better would show Q2 was not a one-off, and would support a BUY ON DIPS view.",
+  "A disclosed order book of clearly more than twice annual revenue would support it too, as the last figure was only about 1.2 times.",
+  "A credit rating upgrade out of default, and settlement of the remaining overdue debt with non-assigned lenders.",
+  "A cut in or release of the promoter pledge.",
+  "A pullback to about ₹230-245 (near the 200 DMA of ₹241 and MarketsMojo's ₹220-240 fair-value estimate) with the business still improving would make the price more reasonable.",
+  "It would turn to AVOID if margins fall back to 4-6%, if restructured debt is reinstated, if the pledge rises or is invoked, or if a large contingent liability crystallises."
+ ],
+ "sector_view": "No sector report was read for this review, so this rests only on the peer data seen. Listed construction and EPC peers trade at a median P/E of about 15 on Screener, with established contractors such as NCC and Patel Engineering at 6-10 times, so the market is not paying high multiples for the sector as a whole. Simplex's premium reflects turnaround hopes, not sector strength.",
+ "data_gaps": [
+  "No earnings conference call, transcript or investor presentation was found for Q2 FY27 or any recent quarter; Tijori's call archive lists only 2012-2013 filings. Concall is therefore null.",
+  "No management guidance on revenue, margin, order inflow or capex was found.",
+  "No order book figure after 31 March 2026 was found; the March figure comes from Tijori Finance and a search summary of the FY26 annual report, not from the report itself.",
+  "The FY26 annual report PDF on the company site opened only as unreadable scanned content, so auditor qualifications, the detailed NARCL terms and the contingent liability break-up could not be checked.",
+  "The BSE filing PDF and the ScanX news pages returned access errors; results and order news were read on secondary sites, not the exchange filings.",
+  "FY27 order inflow is reported as about ₹920 Cr (HDFC Sky, Whalesbook, StockWatch) and as ₹1,175 Cr (Motilal Oswal news); Equitybulls' ₹1,255.52 Cr figure for the Oil India order looks like an error.",
+  "Current credit rating: Screener lists CARE (6 November 2026) and Infomerics (29 October 2026) updates, but I could not open the rationales; 'still at default' comes from Tijori.",
+  "Tijori's statement that waived debt could be reinstated under the restructuring agreement, and the amount involved, could not be verified against a filing.",
+  "Borrowings differ by source: Screener shows ₹1,512 Cr (September 2026), MarketsMojo shows long-term debt of ₹1,563 Cr (March 2026).",
+  "Promoter pledge is reported as 31.2% (Screener) and 33.09% (MarketsMojo); the latest exchange shareholding pattern was not read.",
+  "The company's own historical P/E range was not found.",
+  "The 52-week high is ₹308.6 in the app facts and ₹317.70 on MarketsMojo; the app figure was used."
+ ],
+ "latest_results": {
+  "period": "Q2 FY27 (quarter ended 30 September 2026), consolidated, declared 10 November 2026",
+  "headline": "Revenue ₹360.78 Cr and profit after tax ₹23.55 Cr (owners' share ₹23.02 Cr); H1 FY27 revenue ₹651.33 Cr.",
+  "revenue_growth_yoy": "+45.48% (₹360.78 Cr vs ₹247.99 Cr)",
+  "profit_growth_yoy": "+173.2% (₹23.55 Cr vs ₹8.62 Cr)",
+  "margin_comment": "Operating margin about 11.0% against about 6.4% a year earlier and 7.2% in Q1 FY27; net margin 6.5% against 3.5%. Interest cost was only ₹1.55 Cr and other income ₹1.61 Cr, so the profit came from operations but carries very little interest charge on about ₹1,500 Cr of borrowings.",
+  "source_url": "https://univest.in/blogs/simplex-infrastructures-q2-results-fy27-pat-24-crore"
+ },
+ "concall": null,
+ "news": [
+  {
+   "date": "2026-11-30",
+   "type": "Capital raise / warrant conversion",
+   "headline": "Allotted 39.19 lakh shares at ₹289 on warrant conversion, receiving about ₹84.94 Cr; the fund-raising committee also met the same day.",
+   "impact": "Neutral: fresh cash strengthens the balance sheet, but it dilutes existing holders and the committee meeting points to possible further raising.",
+   "source_name": "StockWatch",
+   "source_url": "https://www.stockwatch.live/in/stocks/simplex-infrastructures-523838"
+  },
+  {
+   "date": "2026-11-21",
+   "type": "Promoter action / warrant conversion",
+   "headline": "Allotted 26.30 lakh shares at ₹289 on warrant conversion (about ₹57 Cr); promoter-group Ajay Merchants took 17.30 lakh shares, lifting its stake from 6.08% to 8.00%.",
+   "impact": "Positive: a promoter-group entity put in money at ₹289, close to the market price. It is still dilutive for others.",
+   "source_name": "Multibagg AI",
+   "source_url": "https://www.multibagg.ai/market-pulse/articles/simplex-infrastructures-warrant-conversion-allotment-announcement-cmwq5kjcl000w2rlblo5n83nn"
+  },
+  {
+   "date": "2026-11-11",
+   "type": "Results analysis",
+   "headline": "Q2 FY27: highest quarterly revenue of ₹360.78 Cr and 11% operating margin, but promoter pledging of 33.09% and weak return ratios flagged.",
+   "impact": "Positive on operations, Negative on balance-sheet quality and valuation (P/E 49 at the time).",
+   "source_name": "MarketsMojo",
+   "source_url": "https://www.marketsmojo.com/news/result-analysis/simplex-infrastructures-q2-fy27-strong-profit-surge-masks-underlying-debt-concerns-4258573"
+  },
+  {
+   "date": "2026-11-10",
+   "type": "Regulatory filing",
+   "headline": "CARE's monitoring agency report for Q2 FY27 showed no deviation in use of the ₹423.69 Cr preferential issue proceeds; ₹281.59 Cr raised to date.",
+   "impact": "Neutral to Positive: funds are being used as stated.",
+   "source_name": "StockWatch",
+   "source_url": "https://www.stockwatch.live/in/stocks/simplex-infrastructures-523838"
+  },
+  {
+   "date": "2026-10-05",
+   "type": "Order win",
+   "headline": "Won an oil drilling services contract of about ₹255.52 Cr from Oil India; FY27 orders total about ₹920 Cr including this one.",
+   "impact": "Positive: a confirmed order from a public-sector client, equal to roughly a quarter of FY26 revenue. Duration was not disclosed.",
+   "source_name": "HDFC Sky",
+   "source_url": "https://hdfcsky.com/news/simplex-infrastructures-gets-rs-255-52-crore-oil-india-contract"
+  },
+  {
+   "date": "2026-05-28",
+   "type": "Annual results / debt",
+   "headline": "FY26 consolidated profit ₹40.44 Cr against ₹12.06 Cr; overdue debt to non-assigned lenders down to ₹46.16 Cr from ₹296.70 Cr.",
+   "impact": "Positive: the debt resolution is largely done, though ₹46.16 Cr was still in default at March 2026.",
+   "source_name": "Whalesbook",
+   "source_url": "https://www.whalesbook.com/corporate-news/English/industrial-goodsservices/Simplex-Infrastructures-Posts-Profit-of-indian-rupee4044-Cr-Debt-Reduced-Significantly/6a183c880c0232fe81a9d0cc"
+  }
+ ],
+ "final_view": {
+  "conclusion": "Do not buy now; keep it on the watchlist. The turnaround is real in the latest quarter, but at about 42 times earnings, with ROE near 5%, a 31% promoter pledge and default-grade ratings, the price already pays for a recovery that one quarter has not yet proven. The main risk is that margins slip back or legacy debt and contingent liabilities return to the balance sheet while the stock is priced for success. Watch the December 2026 quarter results (due around February 2027) for margin near 10% and a disclosed order book, any rating upgrade, and the pledge; a pullback to about ₹230-245 with those in place would make it worth a small position.",
+  "order_book_as_of": "2026-03-31 (order book); 2026-10-05 (FY27 inflow to date)",
+  "order_book": "Above ₹12,000 million (about ₹1,200 Cr) as on 31 March 2026, about 1.2 times annual revenue, as reported by Tijori Finance. Confirmed order inflow in FY27 up to 5 October 2026 was about ₹920 Cr, including the ₹255.52 Cr Oil India drilling contract (HDFC Sky, citing the exchange disclosure; Motilal Oswal's news item says ₹1,175 Cr, and I could not reconcile the two). No order book figure for September 2026 was found.",
+  "order_book_source_url": "https://www.tijorifinance.com/company/simplex-infrastructures-limited/",
+  "future_growth": "Not found. Management has published no revenue, margin, order inflow or capex guidance that I could locate, and no earnings call appears to be held. What exists is indirect: an ₹423.69 Cr preferential issue of shares and warrants (₹281.59 Cr raised by September 2026, plus about ₹142 Cr from November conversions), and about ₹920 Cr of FY27 orders. What could stop growth: limited bank guarantee capacity while ratings are at default, heavy working capital, reinstatement of restructured debt, and execution slippage.",
+  "future_growth_source_url": "https://www.stockwatch.live/in/stocks/simplex-infrastructures-523838"
+ },
+ "valuation": {
+  "view": "Expensive",
+  "detail": "Screener (7 December 2026, price ₹294) shows P/E 41.9, book value ₹128 (about 2.3 times book, my arithmetic), ROCE 2.38% and ROE 5.09%. The peer median P/E across 21 construction companies is 15.3: NCC 10.4, Patel Engineering 6.3, SPML Infra 12.9, HCC 37.8, Afcons 57.7. MarketsMojo (11 November 2026, price ₹279) gave P/E 49.2, P/BV 2.28, EV/EBITDA 53.7 and a fair-value estimate of ₹220-240. If Q2's profit were repeated for four quarters the P/E would be about 27 (my arithmetic, not a forecast), still well above the peer median. A comparison with the company's own historical P/E was not found, and would mean little because it was loss-making for years.",
+  "source_url": "https://www.screener.in/company/SIMPLEXINF/consolidated/"
+ },
+ "multibagger_case": {
+  "potential": "Low",
+  "why": "A real case needs good returns on capital, a clean balance sheet and a price that is not already paying for the recovery; here ROCE is about 2%, borrowings are about ₹1,512 Cr, contingent liabilities are ₹1,087 Cr, ratings are at default, about 31% of the promoter holding is pledged, and the P/E is about 42. The positive side is a small base (market cap about ₹2,500 Cr against revenue that was above ₹1,388 Cr as recently as FY24), a long record in piling, buildings, power and mining work, and margins that have just reached 11%. If execution and the balance sheet both normalise the upside could be meaningful, but the evidence so far is one strong quarter. This is a judgement, not a forecast; most turnaround candidates do not become multibaggers.",
+  "what_must_go_right": [
+   "Revenue has to grow well beyond the current run-rate of about ₹1,300-1,450 Cr a year, on an order book that is disclosed and rising.",
+   "Operating margin has to hold at 10% or better for several quarters.",
+   "The remaining overdue debt has to be settled and the ratings moved out of default, so that bank guarantee limits open up.",
+   "Old receivables and claims have to be collected so that working capital days fall.",
+   "The promoter pledge has to come down, with no further heavy dilution."
+  ],
+  "what_could_break_it": [
+   "Reinstatement of waived debt if the restructuring terms are not met.",
+   "Contingent liabilities of ₹1,087 Cr, or old arbitration claims, turning into real payouts.",
+   "Invocation of pledged promoter shares.",
+   "Margins sliding back to low single digits, as they were in FY26.",
+   "Repeated equity raises that dilute per-share earnings.",
+   "A de-rating from about 42 times earnings towards the peer median even if profits grow."
+  ]
+ }
+}

@@ -8,139 +8,131 @@
  "status": "ok",
  "action": "HOLD",
  "confidence": "Medium",
- "summary": "Netweb's business is growing very fast: Q2 FY27 revenue and profit were each about 4.4 times the year-ago quarter, with a Rs 2,629 crore order book and no net debt. The stock has still fallen about 24% from its August 2026 peak, on worries about gross margin, working capital and a rich valuation (P/E near 65). At about 3.5% of the portfolio the position is worth keeping, but the valuation and lumpy large-deal revenue argue against adding aggressively at this price.",
- "thesis": "Netweb is a rare listed Indian maker of high-end computing and AI servers, and it benefits directly from the IndiaAI Mission, the National Supercomputing Mission (NSM) 2.0 and private AI/cloud capital spending. H1 FY27 profit (Rs 222 crore) already exceeds all of FY26 (Rs 206 crore), reported ROE is 31.4% and ROCE 38.6%, and there is no net debt. The case against is that this is a hardware assembly and design business with roughly 14-15% EBITDA and 10% net margins, dependent on a few very large orders and on imported GPUs and memory, priced at about 65 times earnings. Management's own FY27 target of Rs 4,000 crore implies a second half (about Rs 1,857 crore, my arithmetic) smaller than the first half (Rs 2,143 crore), so quarterly numbers may fall from the Q2 peak. The business is not deteriorating, so the owner's 10.8% loss is no reason to exit; but with growth already priced in, I would hold rather than add.",
+ "summary": "Netweb reported a record Q2 FY27, with revenue and profit both up more than four times year on year on AI-systems demand, and management kept its Rs 4,000 crore FY27 revenue target. Against that, the stock trades at about 72 times trailing earnings, the confirmed order book covers less than a year of revenue, and the FY27 target implies a much slower second half. The case for adding and the case for trimming are balanced, so hold the 3.5% position and neither add nor cut.",
+ "thesis": "Netweb is a profitable Indian maker of AI, HPC and private-cloud systems, with ROCE near 38%, no net debt and a strong position in government and enterprise AI build-outs. The reason to own it is intact. But revenue is lumpy and concentrated in a few large deals, the business is working-capital heavy, and the price already assumes several years of 30-40% growth.",
  "reasons_for": [
-  "Q2 FY27 revenue was Rs 1,323 crore (+335.7% YoY, +61.4% QoQ) and PAT Rs 137 crore (+334.8% YoY), both record highs.",
-  "The order book was Rs 2,629 crore plus Rs 653 crore of lowest-bidder (L1) positions at 30 Sep 2026, which more than covers the revenue needed in H2 to reach the Rs 4,000 crore FY27 target.",
-  "Management cites an active pipeline of about Rs 11,152 crore with roughly 60% conversion, and repeated its 30-40% growth CAGR for the next two to three years.",
-  "The balance sheet is clean: zero net debt, about Rs 403 crore of the Rs 1,200 crore August 2026 QIP still unused, and receivable days improved to 62.",
-  "Promoters hold 64.16%; the fall from 66.98% matches the QIP dilution arithmetic rather than a fresh sale, and aggregators show no meaningful pledge.",
-  "The four brokerages cited by Business Today all rate it Buy/Long, with targets of Rs 5,360 to Rs 6,710 (these are opinions, not assurances).",
-  "Price facts are supportive: the stock is above its 50 and 200 DMA, RSI is 57, and there was a 2x-volume up day on 3 Dec 2026."
+  "Q2 FY27 revenue was Rs 1,323 crore (up 335.7% YoY, 61.4% QoQ) and PAT Rs 137 crore (up 334.8% YoY); H1 PAT of Rs 222 crore already exceeds full-year FY26 PAT of Rs 206 crore.",
+  "AI systems were Rs 773 crore, or 58.4% of Q2 revenue, up 1,068% YoY.",
+  "The order book of Rs 2,629 crore at 30 Sep 2026 rose sequentially even after more than Rs 1,300 crore of Q2 revenue was executed; on my arithmetic it more than covers the roughly Rs 1,857 crore still needed in H2 to reach the FY27 target.",
+  "Management reaffirmed the Rs 4,000 crore FY27 target and 30-40% growth for the next two to three years, with operating EBITDA margin around 14%.",
+  "The balance sheet is clean after the Rs 1,200 crore QIP: zero net debt (net cash about Rs 14 crore), ROE 31.4%, ROCE 38.6%.",
+  "The QIP was placed at Rs 4,790 a share with large global and domestic institutions; the current price of Rs 4,404.5 is about 8% below that.",
+  "Price trend is supportive: above the 50 and 200 DMA, RSI 57, and a 2x volume up-day on 3 Dec 2026."
  ],
  "reasons_against": [
-  "Valuation is rich at a P/E of about 65-66 and price-to-book of about 11.5 (per Univest, citing market data sites), leaving little room for an execution slip.",
-  "Gross margin declined on higher component prices; management gave no gross margin guidance and said memory prices rose by 200% or more.",
-  "Management guides EBITDA margin to only 13-14%, below the 14.9% reported in Q2, and large strategic deals carry lower gross margins.",
-  "Working capital is stretching: inventory days are 117, the cash conversion cycle is 94 days (84 in FY26) and guided to 90-110 days, and analysts flag pressure on free cash flow.",
-  "The FY27 target implies H2 revenue below H1, so sequential declines from Q2 are possible and could disappoint a market used to rapid growth.",
-  "Revenue is lumpy and tied to a few large AI orders and government tenders; management does not disclose the order book breakup or customer concentration.",
-  "The stock moves sharply with global AI sentiment: it fell more than 15% over seven sessions to 6 Nov 2026 during a global tech selloff.",
-  "Promoters sold about 3.65% in the open market in February 2026 (outside the six-month window, but it shows they are willing to sell)."
+  "Valuation is high: about 71.6 times trailing earnings and 12.4 times book (Screener, 4 Dec 2026).",
+  "My arithmetic on management's target: Rs 4,000 crore less H1 of Rs 2,143 crore leaves about Rs 1,857 crore for H2, below H1 and only about 18% above the Rs 1,579 crore of H2 FY26 (Screener quarterly figures). Unless the target is beaten, reported growth slows sharply from here.",
+  "The confirmed order book is only about 0.66 times the FY27 revenue target (my calculation), so FY28 growth depends on converting the pipeline; management gave no breakdown of the order book.",
+  "Customer concentration rose: the top 10 customers were 85.2% of H1 FY27 revenue against 76.4% in FY26.",
+  "The business is working-capital hungry: inventory days are 117, the cash conversion cycle is 94 days (84 a year ago), and about Rs 767-774 crore of the QIP money was already deployed by 30 Sep 2026, mainly into working capital.",
+  "Gross margin fell on higher component prices, with memory prices reported up 200% or more; management gave no gross-margin guidance.",
+  "Large orders execute over 10-16 weeks, so quarterly numbers can swing; the stock is about 24% below its 52-week high and fell after the results."
  ],
  "what_would_change_this_view": [
-  "More positive: large NSM 2.0, C-DAC or IndiaAI GPU orders converting from pipeline to order book, with EBITDA margin holding at 14% or better.",
-  "More positive: a price correction that brings valuation down while the order book and guidance stay intact, which would justify accumulating.",
-  "More negative: Q3 FY27 EBITDA margin slipping clearly below the 13-14% framework, or gross margin continuing to fall.",
-  "More negative: cash conversion cycle moving beyond the guided 90-110 days, inventory write-downs, or a need for more capital soon after the QIP.",
-  "More negative: a cut to the Rs 4,000 crore FY27 target or the 30-40% CAGR, or a shrinking order book without replacement wins.",
-  "More negative: further promoter open-market selling or any pledge being created.",
-  "More negative: a sustained global cut in AI infrastructure spending or GPU supply restrictions affecting India."
+  "Upgrade to ACCUMULATE ON DIPS: large confirmed orders (not L1 or pipeline) lift the order book well above Rs 3,500-4,000 crore, or management raises the FY27 target, with EBITDA margin holding near 14%.",
+  "Upgrade also if the price falls materially while the order book and margins stay intact, bringing valuation closer to the guided growth.",
+  "Downgrade to REDUCE: order book shrinks for two quarters, the Rs 4,000 crore target is missed, or EBITDA margin drops clearly below 13%.",
+  "Downgrade also if the cash conversion cycle goes beyond the guided 90-110 days, debt builds soon after the QIP, or promoters sell more shares in the market.",
+  "A supply shock in GPUs or memory, or a policy change affecting GPU imports, that delays execution."
  ],
- "sector_view": "Indian AI and high-performance computing hardware has strong demand from the IndiaAI Mission, NSM 2.0 (orders expected from early 2027) and private cloud and enterprise AI spending; management says enterprise demand now exceeds government demand. The sector depends on imported GPUs and memory, component prices have risen sharply, and listed AI-linked stocks are tied to global AI sentiment, as the early-November selloff showed. Demand is strong, but margins are thin, working capital needs are heavy and share prices are volatile.",
+ "sector_view": "Demand for AI and high-performance computing hardware in India is strong, driven by the IndiaAI Mission, NSM 2.0, enterprise private-cloud and AI build-outs, and a policy preference for local manufacturing; management says enterprise demand is now ahead of government. The sector's weak points are dependence on imported GPUs and memory (memory prices up 200% or more per management), long lead times, lumpy tender-driven orders and heavy working capital. Sentiment also moves with global AI names such as Nvidia.",
  "data_gaps": [
-  "The BSE results press release returned an access error, so result figures come from Upstox, GuruFocus, Business Today and transcript sites rather than the exchange filing.",
-  "The concall details come from third-party written transcripts and summaries (AlphaStreet, GuruFocus), not the official BSE transcript; they differ on who gave the 'guidance stands' reply (IR advisor or the chairman).",
-  "I found no news explaining the 2x-volume rise on 3 December 2026, and no company announcement dated after mid-November 2026.",
-  "I found no new order-win announcement in the last six months; the latest order book figure is as of 30 September 2026.",
-  "The exact gross margin for Q2 FY27 was not found, only that it declined.",
-  "Pledge status was not confirmed from an exchange filing; aggregator summaries (Tickertape, Trendlyne, MarketsMOJO) indicate nil or insignificant pledge, but I did not open those pages.",
-  "The February 2026 promoter sale of about 3.65% is from search summaries only; I did not open the page.",
-  "The P/E of about 65-66 is from a secondary blog citing market data sites at early-November prices, not recalculated from filings.",
-  "Customer concentration, order book breakup and the execution timeline are not disclosed by management.",
-  "Full brokerage reports were not read; targets are as reported by Business Today."
+  "The official Q2 FY27 transcript and results filing on BSE returned HTTP 403 and could not be read; call details come from an incomplete third-party transcript (AlphaStreet) and a written summary (GuruFocus).",
+  "The exact results announcement date was not verified on an exchange filing; the presentation report is dated 26 October 2026 and the call was reported as held that day.",
+  "No new individual order-win announcement in the last six months was found; only the aggregate order book is disclosed, with no split by customer or segment.",
+  "The Q1 FY27 order book (about Rs 2,507 crore at 30 June 2026) appeared only in a search summary and was not opened on a source page.",
+  "No capex or manufacturing-capacity figures were found for FY27-FY28.",
+  "Gross margin percentage for Q2 FY27 was not found.",
+  "Promoter pledging: no report was found, but the exchange shareholding filing was not checked directly.",
+  "The February 2026 promoter stake sale (about 3.65%) falls outside the six-month window and was seen only in search summaries.",
+  "No brokerage target prices or consensus estimates were opened; the roughly 40% FY26-FY29 revenue growth estimate in the Kotak Neo article is unattributed."
  ],
  "latest_results": {
-  "period": "Q2 FY27 (quarter ended 30 September 2026), declared 24 October 2026",
-  "headline": "Record quarter: revenue Rs 1,323 crore and PAT Rs 137 crore, each about 4.4 times the year-ago quarter; AI systems were Rs 773 crore (58.4% of revenue, +1,068% YoY). H1 FY27 revenue was Rs 2,143 crore and PAT Rs 222 crore.",
+  "period": "Q2 FY27 (quarter ended 30 September 2026), reported late October 2026",
+  "headline": "Record quarter: revenue from operations Rs 1,323 crore, operating EBITDA Rs 197 crore, PAT Rs 137 crore; H1 FY27 revenue Rs 2,143 crore and PAT Rs 222 crore.",
   "revenue_growth_yoy": "+335.7% (Rs 1,323 crore vs about Rs 304 crore); +61.4% QoQ",
-  "profit_growth_yoy": "+334.8% (PAT Rs 137 crore vs about Rs 31 crore); +60.2% QoQ",
-  "margin_comment": "Operating EBITDA was Rs 197 crore, a 14.9% margin, roughly flat QoQ (14.73% in Q1). PAT margin was 10.2-10.3%, down about 9 bps YoY and 8 bps QoQ. Gross margin declined on higher component costs, and raw material cost rose 124% QoQ per Upstox.",
-  "source_url": "https://upstox.com/news/market-news/stocks/netweb-technologies-shares-down-5-despite-healthy-growth-in-q2-earnings-here-s-why-the-stock-is-falling-today/article-202383/"
+  "profit_growth_yoy": "+334.8% (PAT Rs 137 crore vs about Rs 31 crore)",
+  "margin_comment": "Operating EBITDA margin was 14.9% against 15.0% a year ago, and PAT margin was 10.2%. Gross margin declined on higher component prices, offset by operating leverage on large deals.",
+  "source_url": "https://ca.investing.com/news/stock-market-news/netweb-q2-fy27-slides-ai-systems-fuel-336-revenue-surge-93CH-4902745"
  },
  "concall": {
   "quarter": "Q2 FY27",
   "date": "2026-10-26",
+  "source_type": "Written report of the call",
   "highlights": [
-   "Management is targeting Rs 4,000 crore of revenue in FY27.",
-   "The active pipeline is about Rs 11,152 crore with a conversion ratio of about 60%; 49 new customers were added in H1.",
-   "Gross margin should be judged annually, not quarterly, and depends on deal mix; large deals carry lower gross margin but overheads do not scale with them.",
-   "Cash conversion cycle was 94 days (84 in FY26), receivable days 62 and inventory days 117; the inventory build is described as intentional to secure components.",
-   "Of the Rs 1,200 crore QIP, Rs 767 crore was used by September 2026 and about Rs 403 crore was unused; net cash was Rs 14 crore with zero net debt.",
-   "A wholly owned Taiwan subsidiary is being set up for hardware R&D talent; management says Netweb remains India-focused and is not becoming a contract designer for others.",
-   "The first NVIDIA Vera Rubin-based system is being prepared in India, with commercial sales targeted from January.",
-   "NSM 2.0 orders are expected from early 2027; a C-DAC tender for about 10,000 GPUs was discussed without timing or size confirmed."
+   "The official transcript filed on BSE returned an access error, so this is based on an incomplete third-party transcript (AlphaStreet) and a written call summary (GuruFocus).",
+   "Order book was Rs 2,629 crore at 30 Sep 2026, plus an L1 position of Rs 653 crore that is not yet a confirmed order; management cited a pipeline of about Rs 11,152 crore and a roughly 60% conversion rate.",
+   "The CMD said the company is targeting about Rs 4,000 crore of revenue in FY27 and declined to guide further ('I cannot give a guidance on a guidance').",
+   "Inventory days were raised to 117 on purpose to secure components as lead times lengthen; receivable days were 62 and the cash conversion cycle was 94 days.",
+   "Rs 1,200 crore was raised by QIP, of which about Rs 767 crore was utilised by September 2026 and about Rs 400 crore was unutilised; net cash was about Rs 14 crore.",
+   "A wholly owned Taiwan R&D subsidiary is being set up; management said it is not a partnership or a move into ODM work.",
+   "Systems based on Nvidia's Vera Rubin platform are planned for commercial sale from around January.",
+   "49 new customers were added in H1; management said enterprise demand is currently ahead of government and AI order sizes range from about Rs 5 crore to Rs 1,000 crore."
   ],
-  "guidance": "FY27 revenue target of Rs 4,000 crore; 30-40% growth CAGR for the next two to three years, which management declined to raise; EBITDA margin framework of about 13-14% (H1 was slightly above, and management said not to assume that for the full year); cash conversion cycle of 90-110 days. No gross margin or PAT margin guidance.",
-  "order_book": "Rs 2,629 crore at 30 September 2026, plus an L1 position of Rs 653 crore, about Rs 3,100-3,200 crore together. Management does not share the breakup by customer or segment.",
-  "risks_mentioned": "Rising component prices and longer lead times; memory prices up by 200% or more; higher inventory and working capital; higher employee costs; uncertain timing of government GPU tenders after IndiaAI rates were re-tendered; possible longer-term shift to Chinese memory suppliers.",
+  "growth_guidance": "Management is targeting about Rs 4,000 crore of revenue in FY27 and says its 30-40% CAGR guidance stands for the next two to three years. No H1/H2 split or order-book forecast was given.",
+  "margin_guidance": "Management's framework is an operating EBITDA margin of about 14% (13-14% range); it said H1's 15.1% should not be read as the full-year figure. No gross-margin guidance was given; it depends on deal mix and component prices.",
+  "capex_expansion": "No capex figure was disclosed on the call. QIP money is going mainly into working capital and inventory; the new investments mentioned were the Taiwan R&D subsidiary and the Vera Rubin product line.",
+  "order_book": "Rs 2,629 crore as of 30 September 2026, up sequentially. The Rs 653 crore L1 position and the roughly Rs 11,152 crore pipeline are not confirmed orders.",
+  "key_risk": "Growth beyond FY27 depends on converting the pipeline into orders, while memory prices (up 200% or more per management), longer lead times and high inventory squeeze gross margin and cash flow.",
+  "key_takeaway": "Execution is strong and FY27 looks covered by orders in hand, but management did not raise its target after a very large first half, and FY28 visibility rests on order wins yet to come.",
   "source_url": "https://alphastreet.com/india/netweb-technologies-india-ltd-netweb-q2-2027-earnings-call-transcript/"
  },
  "news": [
   {
-   "date": "2026-06-29",
-   "type": "Fundraising",
-   "headline": "Shares fell about 8% to Rs 4,561.65 after the company called a 1 July board meeting to consider raising funds",
-   "impact": "Neutral: it signalled dilution ahead, but the raise was to fund growth, not to repair the balance sheet.",
+   "date": "2026-08-25",
+   "type": "Fund raise (QIP)",
+   "headline": "Netweb raises about Rs 1,200 crore through a QIP, allotting 25,05,219 shares at Rs 4,790 each; investors included Goldman Sachs AM, Nomura AM, Amundi and several Indian mutual funds",
+   "impact": "Neutral to Positive: it funds working capital for order growth and leaves the company debt-free, but it dilutes equity by about 4%, and the stock fell over 4% that day and now trades below the issue price.",
    "source_name": "Business Today",
-   "source_url": "https://www.businesstoday.in/markets/stocks/story/netweb-technologies-shares-crash-despite-fundraising-plan-539620-2026-06-29"
-  },
-  {
-   "date": "2026-08-21",
-   "type": "QIP / large deal",
-   "headline": "Rs 1,200 crore QIP completed: 25,05,219 shares allotted at Rs 4,790 to ICICI Prudential, Nomura, Goldman Sachs, Edelweiss, Invesco and others",
-   "impact": "Positive: it funds working capital for the order book and brought in quality institutions, at about 4.4% dilution. The QIP price is about 9% above the current price (my arithmetic).",
-   "source_name": "Business Today",
-   "source_url": "https://www.businesstoday.in/markets/stocks/story/netweb-technologies-shares-jump-3-after-qip-allotment-key-details-550497-2026-08-21"
+   "source_url": "https://www.businesstoday.in/markets/stocks/story/netweb-tech-raises-rs-1200-crore-via-qip-stock-falls-for-2nd-day-down-4-551102-2026-08-25"
   },
   {
    "date": "2026-10-26",
-   "type": "Results reaction",
-   "headline": "Shares fell about 5% intraday despite record Q2 as investors focused on margin pressure from rising input costs",
-   "impact": "Negative for sentiment: the market is watching margins, not just growth.",
-   "source_name": "Upstox",
-   "source_url": "https://upstox.com/news/market-news/stocks/netweb-technologies-shares-down-5-despite-healthy-growth-in-q2-earnings-here-s-why-the-stock-is-falling-today/article-202383/"
+   "type": "Results",
+   "headline": "Q2 FY27 presentation: revenue Rs 1,323 crore (up 335.7% YoY), PAT Rs 137 crore, order book Rs 2,629 crore, FY27 revenue target Rs 4,000 crore",
+   "impact": "Positive: record quarter and a higher order book. The caveats are top-10 customer concentration at 85.2%, inventory days at 117, and a small fall in the share price after the results.",
+   "source_name": "Investing.com",
+   "source_url": "https://ca.investing.com/news/stock-market-news/netweb-q2-fy27-slides-ai-systems-fuel-336-revenue-surge-93CH-4902745"
   },
   {
    "date": "2026-10-27",
-   "type": "Brokerage views",
-   "headline": "Brokerages stay positive after Q2: Monarch Networth Buy (target Rs 6,710), IIFL Capital initiates Buy (Rs 5,700), Equirus Long (Rs 5,560)",
-   "impact": "Positive: analysts see continued growth from IndiaAI and NSM 2.0, though they flag raw material prices, supply chain and working capital risks.",
-   "source_name": "Business Today",
-   "source_url": "https://www.businesstoday.in/markets/trending-stocks/story/ai-stock-to-buy-despite-a-9x-rally-in-3-yrs-analysts-see-upto-54-rise-in-this-multibagger-share-564003-2026-10-27"
-  },
-  {
-   "date": "2026-11-06",
-   "type": "Price action / sector",
-   "headline": "Stock fell over 7%, its seventh straight fall and more than 15% in seven sessions, amid a global AI/tech selloff; MarketsMOJO cut it to Hold on 30 October",
-   "impact": "Negative: it shows high sensitivity to global AI sentiment and valuation concerns.",
-   "source_name": "Univest",
-   "source_url": "https://univest.in/blogs/netweb-technologies-share-price-falls-seventh-session-ai-selloff-q2-results-order-book-valuation-risks"
+   "type": "Earnings call",
+   "headline": "Q2 FY27 call: management reaffirms the Rs 4,000 crore FY27 target and 30-40% growth guidance, and flags gross-margin pressure from component prices",
+   "impact": "Neutral: guidance was reaffirmed but not raised despite a very large first half, and no gross-margin or order-book guidance was given.",
+   "source_name": "GuruFocus",
+   "source_url": "https://www.gurufocus.com/news/9146045/netweb-technologies-india-ltd-nsenetweb-q2-2027-earnings-call-highlights-record-revenue-up-336-yoy-as-ai-systems-surge-1068"
   },
   {
    "date": "2026-11-11",
-   "type": "Price action",
-   "headline": "Shares rose nearly 8% intraday to Rs 4,141.75 on an IT sector bounce and renewed attention on Q2 results and the order book",
-   "impact": "Neutral: a sentiment-driven rebound with no new company development.",
+   "type": "Stock move / brokerage commentary",
+   "headline": "Shares rise nearly 8% intraday to Rs 4,141.75, with coverage citing Q2 results and the Rs 2,629 crore order book; the stock was about 28% below its August 2026 peak",
+   "impact": "Neutral: sentiment recovered after a three-month fall, but the same report flags working capital and inconsistent free cash flow as weak spots.",
    "source_name": "Kotak Neo",
    "source_url": "https://www.kotakneo.com/news/stocks/netweb-technologies-shares-rise-after-strong-q2-results-and-order-book-growth/"
   },
   {
-   "date": "2026-11-18",
-   "type": "Analyst commentary",
-   "headline": "Stock down 27% from its 21 August close; analysts cite working capital stretch, free cash flow pressure and falling gross margin; median target Rs 5,912.50",
-   "impact": "Neutral: the concerns are about cash flow and margins, not demand, and brokerage targets remain above the price.",
-   "source_name": "Business Today",
-   "source_url": "https://www.businesstoday.in/markets/stocks/story/netweb-tech-shares-multibagger-stock-down-27-since-august-high-levels-to-watch-568104-2026-11-18"
+   "date": "2026-11-27",
+   "type": "Product launch",
+   "headline": "Company announces the launch of its Skylus Workspace digital workspace platform (exchange announcement listed on Screener)",
+   "impact": "Neutral: it adds to the private-cloud software offering, but no revenue figure was disclosed.",
+   "source_name": "Screener.in (announcements list)",
+   "source_url": "https://www.screener.in/company/NETWEB/"
   },
   {
-   "date": "2026-12-04",
+   "date": "2026-09-30",
    "type": "Shareholding",
-   "headline": "September 2026 quarter shareholding: promoters 64.16% (66.98% in June), FIIs 9.47%, mutual funds 6.68% (5.47% in June)",
-   "impact": "Neutral to Positive: the promoter fall matches QIP dilution, not selling, and mutual funds raised their stake.",
-   "source_name": "Upstox (shareholding page, as on 4 Dec 2026)",
-   "source_url": "https://upstox.com/stocks/netweb-tech-india-ltd-shareholding/"
+   "headline": "Promoter holding at 64.16% in September 2026 against 66.98% in March 2026",
+   "impact": "Neutral: on my calculation the fall matches the dilution from the QIP share issue rather than fresh promoter selling. I found no report of pledging.",
+   "source_name": "Screener.in",
+   "source_url": "https://www.screener.in/company/NETWEB/"
   }
- ]
+ ],
+ "final_view": {
+  "conclusion": "Hold the position at its current 3.5% weight; do not add or cut now. The main reason is that the business is delivering record results with a debt-free balance sheet and orders in hand that cover management's FY27 target. The main risk is that at about 72 times trailing earnings, any slip in order inflow, margin or working capital would hurt the price, and the FY27 target itself implies a slower second half. Watch the Q3 FY27 results and call (likely January 2027) for new confirmed orders, whether the Rs 653 crore L1 converts, EBITDA margin near 14% and the cash conversion cycle.",
+  "order_book_as_of": "2026-09-30",
+  "order_book": "Rs 2,629 crore of confirmed orders as of 30 September 2026, up sequentially after more than Rs 1,300 crore of Q2 execution. That is about 0.66 times management's FY27 revenue target of Rs 4,000 crore and about 1.2 times FY26 revenue of Rs 2,184 crore (my calculations, not the source's). Not counted: an L1 position of Rs 653 crore and a pipeline of about Rs 11,152 crore.",
+  "order_book_source_url": "https://ca.investing.com/news/stock-market-news/netweb-q2-fy27-slides-ai-systems-fuel-336-revenue-surge-93CH-4902745",
+  "future_growth": "Management says it is targeting about Rs 4,000 crore of revenue in FY27 (FY26: Rs 2,184 crore) and 30-40% annual growth for the next two to three years, with operating EBITDA margin around 14% and a cash conversion cycle of 90-110 days. It plans Vera Rubin-based systems from around January, a Taiwan R&D subsidiary, and is targeting more than half of the NSM 2.0 outlay. No capex or capacity number was given. What could stop it: slow conversion of pipeline and L1 into orders, top-10 customers at 85% of revenue, memory and component price inflation and longer lead times, heavy working-capital needs, and lumpy timing of government orders.",
+  "future_growth_source_url": "https://www.gurufocus.com/news/9146045/netweb-technologies-india-ltd-nsenetweb-q2-2027-earnings-call-highlights-record-revenue-up-336-yoy-as-ai-systems-surge-1068"
+ }
 }

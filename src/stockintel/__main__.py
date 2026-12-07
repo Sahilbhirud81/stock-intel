@@ -263,6 +263,66 @@ def cmd_ai_review(args):
     ok = sum(r["status"] == "ok" for r in results)
     print(f"{ok} of {len(results)} reviewed. AI opinion from public web pages: it can be wrong or out of date, "
           "nothing is guaranteed, and no order is placed. Run 'dashboard' and 'excel-update' to see it.")
+    if ok and not args.no_portfolio:
+        _portfolio_review(ai)
+
+
+def _portfolio_review(ai):
+    print("Whole-portfolio review...")
+    p = ai.review_portfolio()
+    if p["status"] != "ok":
+        print(" ", p["status"])
+        return
+    print(" ", p["overall"])
+    acts = {h["symbol"]: h["final_action"] for h in p["holdings"]}
+    for name, symbols in ai.grouped(acts):
+        if symbols:
+            print(f"  {name}: {', '.join(symbols)}")
+
+
+def cmd_portfolio_ai_review(args):
+    from . import ai
+    _portfolio_review(ai)
+
+
+def _print_answer(r):
+    if r["status"] != "ok":
+        print(r["status"])
+        return
+    f, val, case = r.get("final_view") or {}, r.get("valuation") or {}, r.get("multibagger_case") or {}
+    print(f"{r['company_name']} ({r['symbol']}): {r['action']} ({r['confidence']} confidence)"
+          f"{' - you own this' if r.get('owned') else ''}")
+    print(" ", r["summary"])
+    for label, text in (("Conclusion", f.get("conclusion")), ("Order book", f.get("order_book")),
+                        ("Future growth", f.get("future_growth")),
+                        ("Valuation", f"{val.get('view')}: {val.get('detail')}" if val else None),
+                        ("Multibagger case", f"{case.get('potential')}: {case.get('why')}" if case else None)):
+        if text:
+            print(f"  {label}: {text}")
+    print("  AI opinion from public web pages: it can be wrong or out of date, nothing is guaranteed, no order is placed.")
+
+
+def cmd_ask(args):
+    from . import watch
+    print("Researching on the web. This takes a few minutes.")
+    _print_answer(watch.ask(" ".join(args.company), args.question))
+
+
+def cmd_keep_on_eye(args):
+    from . import watch
+
+    def show(r):
+        line = f"{r['action']} ({r['confidence']})" if r["status"] == "ok" else r["status"]
+        print(f"  {r['symbol']:<12} {line}", flush=True)
+
+    print("Keep on Eye: timing shortlist from the market scan, then AI research on each. Several minutes.")
+    out = watch.build_keep_on_eye(args.count, args.workers, show)
+    print(f"{out['researched']} of {out['shortlisted']} shortlisted companies researched.")
+    t = watch.keep_on_eye_table()
+    for r in t.to_dict("records"):
+        print(f"  {r['rank']:>2}. {r['company_name']}: {r['verdict']} | multibagger case {r['multibagger_potential']} "
+              f"| valuation {r['valuation']} | {r['timing']}")
+    print("Candidates to research further, not predictions. Most candidates do not become multibaggers.")
 
 
 def cmd_dashboard(args):
@@ -329,7 +389,18 @@ def main() -> None:
     p.add_argument("symbols", nargs="*", help="Holdings to review; default all")
     p.add_argument("--workers", type=int, default=4)
     p.add_argument("--older-than", type=int, help="Only holdings whose last AI review is older than this many days")
+    p.add_argument("--no-portfolio", action="store_true", help="Skip the whole-portfolio review that follows")
     p.set_defaults(fn=cmd_ai_review)
+    p = sub.add_parser("portfolio-ai-review", help="AI review of the whole portfolio: buy, hold, partial sell, reduce, exit")
+    p.set_defaults(fn=cmd_portfolio_ai_review)
+    p = sub.add_parser("ask", help="Ask the AI about any listed company: information and buy / avoid / sell / keep on eye")
+    p.add_argument("company", nargs="+", help="NSE symbol, BSE code or company name")
+    p.add_argument("--question", help="Your own question about the company")
+    p.set_defaults(fn=cmd_ask)
+    p = sub.add_parser("keep-on-eye", help="Best-timed stocks from the scan, researched by the AI for growth and valuation")
+    p.add_argument("--count", type=int, default=12)
+    p.add_argument("--workers", type=int, default=4)
+    p.set_defaults(fn=cmd_keep_on_eye)
     p = sub.add_parser("dashboard", help="Rebuild the HTML dashboard page (dashboard/dashboard.html)")
     p.add_argument("--open", action="store_true", help="Open it in the browser")
     p.set_defaults(fn=cmd_dashboard)

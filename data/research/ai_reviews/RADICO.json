@@ -6,124 +6,126 @@
  "price_date": "2026-12-04",
  "close_at_review": 4599.6,
  "status": "ok",
- "action": "HOLD",
+ "action": "ACCUMULATE ON DIPS",
  "confidence": "Medium",
- "summary": "Radico's September 2026 quarter was its strongest ever, with profit up about 66% and the premium volume guidance raised for the second time this year. The business is improving, but the share already prices much of that in at roughly 69 times this year's expected earnings (per ICICI Direct's October note). At about 1.2% of the portfolio, the sensible course is to keep holding and not chase the price near its 52-week high.",
- "thesis": "Radico is worth owning because it is shifting from cheap, low-margin liquor to premium brands (Magic Moments vodka, Rampur, Royal Ranthambore, Morpheus). That shift is lifting margins and profits much faster than volumes. In Q2 FY27, Prestige & Above volumes grew about 36%, EBITDA margin reached 20.4% and net debt fell to about Rs 175 crore. The case against adding now is price, not the business: the valuation leaves little room for an earnings miss. State excise policy, packaging and grain costs, and the customs review of Scotch imports can each hurt a quarter. The Regular (mass) segment is shrinking.",
+ "summary": "Radico's business is improving sharply: Q2 FY27 net revenue rose 16.8% and net profit 66.5%, driven by a 36% jump in Prestige & Above volumes, and management raised its premium volume guidance to 30% for FY27. The price already reflects much of this, at roughly 77 times trailing earnings by my calculation and within about 5% of the 52-week high. At a 1.2% portfolio weight, keep the holding and add only on meaningful pullbacks, not at the current price.",
+ "thesis": "Own it because Radico is shifting from regular liquor to premium brands (Magic Moments vodka, Rampur, Jaisalmer, After Dark, 8PM Premium Black), which has lifted EBITDA margin from about 16% to above 20% in a year. Premium volumes are growing about six times faster than the industry (36% versus about 6%, per management), and debt is falling. The catch is price: on reported figures, trailing twelve-month profit is about ₹796 crore and EPS about ₹59, so the stock trades near 77 times trailing earnings (my calculation). That leaves little room for a slip in volumes, input costs or state policy.",
  "reasons_for": [
-  "Q2 FY27 consolidated net profit rose 66.5% YoY to Rs 232.35 crore, and H1 FY27 profit rose 71% to about Rs 462 crore; one report says Q2 profit beat the Street estimate of about Rs 220 crore.",
-  "Net revenue grew 16.8% to about Rs 1,745 crore and EBITDA rose about 51% to Rs 356.5 crore; the EBITDA margin widened 462 bps to 20.4%.",
-  "Prestige & Above volume grew about 36% to a record 5.28 million cases, and FY27 guidance for this segment was raised to about 30% (the second upgrade this year).",
-  "Management attributed about 510 bps of the YoY gross margin gain to mix and premiumisation, so the improvement comes from the business mix and not a one-off.",
-  "Net debt was Rs 175.4 crore at end-September 2026, down Rs 68.7 crore from March 2026.",
-  "Promoter holding is steady at about 40.2% and FII holding rose to 19.43% in September 2026 from 18.20% in June 2026.",
-  "The price trend is supportive: the stock is above its 50 and 200 DMA, and RSI near 52 is not overheated.",
-  "A possible Delhi excise revision reportedly includes more premium brand availability and higher retailer margins on premium labels, which could suit Radico's mix if it goes through."
+  "Q2 FY27 net revenue (excluding excise) rose 16.8% YoY to ₹1,745.1 crore and net profit rose 66.5% to ₹232.35 crore, ahead of the roughly ₹220 crore Street estimate cited by Business Upturn.",
+  "Prestige & Above volume rose 35.8% to 5.28 million cases, against industry growth of about 5.8-6% per management; vodka volume grew about 49%.",
+  "EBITDA margin was about 20.4% in Q2 FY27, up about 460 bps YoY; reports of the call put premiumisation and mix at +510 bps of gross margin and price increases at +85 bps.",
+  "Management raised FY27 Prestige & Above volume growth guidance to about 30% (its second upward revision this year) and kept EBITDA margin guidance at around 20%.",
+  "Finance costs fell 29.9% to ₹11.42 crore and net debt fell ₹68.7 crore since March 2026; management targets net debt-free status in H2 FY27.",
+  "Price trend is supportive: above the 50 and 200 DMA, RSI at 52 (not overbought), no unusual volume."
  ],
  "reasons_against": [
-  "Valuation is demanding: ICICI Direct's 12 October 2026 note put the stock at about 69x FY27E earnings at Rs 4,550, and the price is now higher.",
-  "Brokerage targets I could verify leave limited cushion: ICICI Direct's Rs 5,550 is about 20% above the current price, and it already assumes about 32% annual profit growth through FY29E.",
-  "Regular & Others volume fell about 9.7% to 4.55 million cases in Q2, so total IMFL volume grew only 7.2%; management expects this segment to be flat or grow 1-2%.",
-  "Packaging costs (glass, PET, laminates) hurt Q2 by about Rs 27 crore, roughly 155-160 bps of gross margin, and gross margin fell 109 bps QoQ.",
-  "Working capital rose in Q2 for inventory and raw material security; management calls it temporary, but it needs to reverse in H2.",
-  "The DRI seized goods worth about Rs 2.64 crore on 6 November 2026 in an industry-wide dispute over customs classification under the India-UK FTA. The amount is small, but the duty interpretation is unresolved.",
-  "State policy risk is constant: the stock fell about 3.9% intraday on 1 December 2026 on reports that Delhi may raise excise duty and close 75+ shops; Telangana price revisions remain pending.",
-  "Management declined to give FY28-29 growth numbers, so the multiple rests on analyst forecasts and not company guidance."
+  "Valuation is demanding: about 77 times trailing earnings and about 67 times annualised H1 FY27 EPS (my calculations from reported figures), after a 43% rise in one year.",
+  "Profit growth has flattened sequentially: Q2 net profit was up only 1.2% on Q1 and EBITDA margin slipped about 24 bps QoQ; gross margin fell 109 bps QoQ.",
+  "Packaging costs (glass, PET, laminates) cost about ₹27 crore in Q2, roughly 155-160 bps of gross margin; management called the outlook unpredictable and linked it to the West Asia conflict.",
+  "Regular category volume fell about 15% in Q2 (Andhra Pradesh base effect, Maharashtra and Karnataka policy changes); total IMFL volume grew only 7.2%.",
+  "The net debt-free target slipped from Q2 FY27 to H2 FY27 because of a working-capital build.",
+  "The DRI seized goods worth about ₹2.64 crore on 6 November 2026 in an industry-wide dispute over customs classification under the India-UK FTA; the amount is small, but the bulk Scotch duty question is unresolved.",
+  "State excise and pricing policy can change volumes and margins abruptly, and price revisions depend on state governments."
  ],
  "what_would_change_this_view": [
-  "More positive: a correction towards the 200 DMA with no change in the premium growth trend would make accumulating on dips reasonable.",
-  "More positive: FY28 guidance showing P&A growth staying above 20% with EBITDA margin moving beyond 20%, and working capital normalising in H2 as promised.",
-  "More negative: P&A volume growth slipping well below the 30% guidance, or EBITDA margin falling back under about 18% for two quarters.",
-  "More negative: an adverse customs or DRI ruling that creates a material duty liability on Scotch imports, or the seizure widening.",
-  "More negative: a large state (Uttar Pradesh, Telangana, Andhra Pradesh, Karnataka or Maharashtra) making an adverse excise or route-to-market change, or price increases being refused while input costs stay high.",
-  "More negative: promoter stake sale or pledging, or a large debt-funded overseas distillery acquisition.",
-  "If the price runs up sharply without matching earnings upgrades, booking partial profit would become reasonable."
+  "Upgrade to BUY MORE: a 10-15% price correction with Prestige & Above growth still near 30%, or Q3 FY27 margin clearly above 20% with packaging costs easing.",
+  "Downgrade to HOLD WITH CAUTION or REDUCE: Prestige & Above volume growth dropping well below the 30% guidance, or EBITDA margin falling below about 19% for two quarters.",
+  "An adverse ruling on bulk Scotch duty classification that raises import costs materially or widens the DRI action.",
+  "An adverse excise or route-to-market change in a large state such as Uttar Pradesh, Karnataka, Maharashtra or Andhra Pradesh.",
+  "The net debt-free target slipping again beyond H2 FY27, or working capital not normalising as management said it would.",
+  "The position growing well beyond its current 1.2% weight through price alone while valuation stretches further, which would argue for partial profit booking."
  ],
- "sector_view": "Indian spirits are in a premiumisation phase: mass-segment volumes are flat or falling while Prestige & Above grows fast, and vodka's share of IMFL rose to 6.3% in Q2 FY27. The sector's standing risks are state-by-state excise and pricing decisions, input cost swings (grain, glass, PET) and, now, uncertainty over duty treatment of Scotch imports under the India-UK FTA. Those with strong premium brands are gaining, but listed liquor stocks trade at high multiples and react sharply to policy headlines.",
+ "sector_view": "Indian spirits are premiumising: management says industry Prestige & Above volume is growing about 5.8-6% while Radico's is growing about 36%, and vodka is gaining share of IMFL (6.3% in Q2 FY27). The sector's standing risks are state control of pricing, excise and route-to-market, and input costs (grain/ENA, glass, PET) that companies cannot pass on quickly. The India-UK FTA lowers bottled-in-origin Scotch prices by about 8-10% per management, which adds competition at the top end and has created a customs classification dispute for the industry. I did not find sourced peer comparisons, so this view rests on Radico's own commentary.",
  "data_gaps": [
-  "I did not open the company's exchange filing or official transcript. Results figures come from financial media, and the call details from third-party written transcript summaries (gloom.sh, Investing.com) that may contain errors.",
-  "Media reports differ on the revenue figure: about Rs 5,583 crore is gross revenue including excise, and about Rs 1,745 crore is net revenue. The 16.8% net revenue growth should be checked against the filing. Investing.com's 'revenue up 7%' appears to be a mix-up with volume growth.",
-  "Regular category decline is given as about 9.7% (Aabkari Times, Regular & Others) and about 15% (call summary); I could not reconcile the two.",
-  "Promoter pledging: a search summary indicated no pledged promoter shares as of September 2026, but the page I opened did not show the pledge figure, so it is unverified.",
-  "No confirmed update on the Scotland subsidiary or any distillery purchase. A search summary of an earlier call said no acquisition is planned; I did not open that page.",
-  "No capex amount, ROCE or full-year FY28 guidance was found.",
-  "No brokerage note dated after the Q2 results was opened. The Jefferies and Motilal Oswal targets appeared only in search summaries and are not relied on.",
-  "The outcome of the DRI seizure and the status of the Delhi excise revision after 1 December 2026 were not found."
+  "The official concall transcript, earnings presentation and press releases on radicokhaitan.com and NSE are PDFs that did not open as readable text; concall content comes from a third-party edited transcript and written summaries, not the official document.",
+  "Absolute net debt figure not found; only the ₹68.7 crore reduction since March 2026.",
+  "No capex amount, capacity figures or FY28 guidance found.",
+  "Promoter holding and pledging not verified: search summaries showed about 40.17% promoter holding (September 2026) and conflicting pledge figures (0.00% vs 3.07% of promoter holding); I did not open an exchange shareholding filing.",
+  "Postal ballot resolutions (3 December 2026) not confirmed; a search summary said it concerns re-appointment of Dilip Banthiya as Whole-time Director, but I could not read the notice.",
+  "Content of the 11 November and 25 November 2026 press releases could not be read.",
+  "Brokerage target prices post Q2 (ICICI Securities ₹5,550, Motilal Oswal ₹5,500 in search summaries) were not verified on a page I could read, so they are not used in the view.",
+  "Valuation multiples are my own calculation from reported profit and EPS, not a sourced figure; no forward consensus estimates found.",
+  "Status of the excise show-cause notice and the Spirit of Kashmyr court matter not found.",
+  "Block deals in April-June 2026 appeared in search summaries, but buyers and sellers were not identified."
  ],
  "latest_results": {
-  "period": "Q2 FY27 (July-September 2026), announced 2026-10-27",
-  "headline": "Record quarter: consolidated net profit up about 66% to Rs 232 crore, EBITDA up about 51% to Rs 357 crore, and FY27 Prestige & Above volume growth guidance raised to 30%.",
-  "revenue_growth_yoy": "Gross revenue from operations (including excise) rose about 10% to Rs 5,583 crore from Rs 5,057 crore. Net revenue rose 16.8% to about Rs 1,745 crore, per search summaries and the call summary; I did not open the filing itself. Total IMFL volume grew 7.2% to 10.02 million cases.",
-  "profit_growth_yoy": "Consolidated net profit rose about 66% to Rs 232 crore from Rs 140 crore. H1 FY27 net profit rose 71% to Rs 462 crore from Rs 270 crore.",
-  "margin_comment": "EBITDA margin on net revenue was 20.4%, up 462 bps YoY (the 6.39% Upstox quotes is on gross revenue including excise). Gross margin was 48.0%, up 440 bps YoY but down 109 bps QoQ on packaging cost inflation. Management kept FY27 EBITDA margin guidance at around 20%.",
-  "source_url": "https://upstox.com/news/market-news/earnings/radico-khaitan-q2-fy-27-result-net-profit-grows-66-yo-y-firm-upgrades-premium-segment-volume-growth-guidance/article-202466/"
+  "period": "Q2 FY27 (quarter ended 30 September 2026), consolidated",
+  "headline": "Net profit up 66.5% YoY to ₹232.35 crore on net revenue of ₹1,745.1 crore; described by management as the company's strongest quarter for volume, revenue and profit.",
+  "revenue_growth_yoy": "+16.8% (revenue excluding excise ₹1,745.10 crore vs ₹1,493.93 crore); +10.4% including excise (₹5,582.71 crore)",
+  "profit_growth_yoy": "+66.5% (net profit ₹232.35 crore vs ₹139.56 crore); H1 FY27 net profit +71.0% to ₹461.95 crore",
+  "margin_comment": "EBITDA margin about 20.4-20.5% on net revenue, up about 456-462 bps YoY but down about 24 bps QoQ. Sources differ slightly on EBITDA (₹357.26 crore derived by Business Upturn; ₹356-356.5 crore in reports of the company's figures). Gross margin 48.0%, up 440 bps YoY and down 109 bps QoQ on packaging and grain costs.",
+  "source_url": "https://businessupturn.com/business/corporates/radico-khaitan-q2-results-net-profit-jumps-66-to-rs232-3-crore-and-beats-estimate-company-upgrades-prestige-and-above-volume-growth-guidance-to-30/"
  },
  "concall": {
   "quarter": "Q2 FY27",
   "date": "2026-10-28",
+  "source_type": "Written report of the call",
   "highlights": [
-   "Management called it the strongest quarter in the company's history, with record volume, revenue and profitability (as reported in a written transcript summary).",
-   "Prestige & Above volume was a record 5.28 million cases, up 36%; vodka volume grew about 49% and non-vodka P&A about 20%.",
-   "The Regular category declined, attributed to a high Andhra Pradesh base and policy changes in Maharashtra and Karnataka.",
-   "Realisation rose about 12% YoY; mix and premiumisation added about 510 bps to gross margin and price increases in 7-8 states added about 85 bps.",
-   "Packaging cost inflation cost about Rs 27 crore in Q2 (about Rs 30 crore in Q1); grain prices are expected to stabilise from the November crop.",
-   "Working capital rose to support premium growth, launches and raw material security; management expects it to normalise in H2.",
-   "Capex is limited to maintenance, efficiency and capacity optimisation; no amount was given.",
-   "Tamil Nadu volumes rose about 20% after orders resumed in September; Karnataka premium volumes more than doubled, though the state is only about 6% of volume."
+   "The official transcript PDF on the company's site did not open as readable text, so this is based on a third-party edited transcript (gloom.sh), cross-checked against two written summaries (multibagg.ai, investywise.com).",
+   "IMFL volume was over 10 million cases, up 7% YoY; Prestige & Above was 5.28 million cases, up 36%, against industry growth of about 5.8-6% per management.",
+   "Vodka was 6.3% of industry IMFL in Q2 and about 30% of company volume; vodka volume grew about 49% and non-vodka Prestige & Above about 20%.",
+   "Realisation rose about 12% YoY and 2.2% QoQ; price increases in 7-8 states added 85 bps.",
+   "Management put IMFL margin at about 24%+ and non-IMFL at about 9.5-10%.",
+   "Packaging inflation cost about ₹27 crore (about 155-160 bps of gross margin); grain prices are expected to ease from the November crop season.",
+   "Regular volume fell about 15% in Q2; management expects the base effect to fade in H2 and guided to 1-2% growth thereafter.",
+   "On the India-UK FTA and DRI scrutiny, management said the company is compliant, has not changed its HSN classification, and cannot speculate on how the government will treat bulk Scotch duty."
   ],
-  "guidance": "FY27 Prestige & Above volume growth of about 30% (raised twice this year). FY27 EBITDA margin of around 20%, maintained. Luxury portfolio value growth of 25% for FY27, unchanged. Regular category flat to 1-2% growth. No FY28-29 numbers; management wants to consolidate this year's upgrades and may guide around year-end.",
-  "order_book": "Not applicable: this is a consumer spirits business with no order book.",
-  "risks_mentioned": "Volatile packaging and freight costs partly linked to the West Asia conflict, grain prices, higher working capital, state pricing and excise decisions (Telangana price revision pending), the DRI and customs duty review of Scotch imports, weak Regular volumes, rising vodka competition, and cheaper Scotch under the India-UK FTA (which management sees as a limited threat).",
+  "growth_guidance": "Management raised FY27 Prestige & Above volume growth guidance to about 30% and kept luxury portfolio value growth at about 25% (on last year's turnover of about ₹475 crore). It gave no revenue guidance and no FY28-FY29 numbers; FY28 guidance is expected later in the year.",
+  "margin_guidance": "Management reiterated FY27 EBITDA margin of around 20% despite the packaging hit. The Deputy CFO said margins should continue to expand beyond FY27, without giving a number.",
+  "capex_expansion": "No capex amount was given. Management said capex is directed at maintenance, efficiency and capacity optimisation, and that the Q2 working-capital build is temporary and should normalise in H2 FY27.",
+  "order_book": "Not applicable: consumer business with no order book. The measure that matters is volume: Prestige & Above 5.28 million cases (+36% YoY) and total IMFL over 10 million cases (+7% YoY) in Q2 FY27.",
+  "key_risk": "Unpredictable packaging and freight costs linked to the West Asia conflict, plus unresolved government interpretation of bulk Scotch duty and state-level pricing decisions outside the company's control.",
+  "key_takeaway": "Premiumisation is running well ahead of plan and management is confident enough to raise volume guidance twice in a year, but margin guidance was held, not raised, because input costs are absorbing part of the mix gain.",
   "source_url": "https://gloom.sh/stocks/radico:nse/transcripts/q2-2027"
  },
  "news": [
   {
-   "date": "2026-12-01",
-   "type": "Regulatory / state excise policy",
-   "headline": "Liquor stocks fall on reports that Delhi is considering an excise policy revision; Radico down about 3.9% intraday",
-   "impact": "Neutral: only under consideration. Higher duty and 75+ shop closures could hurt volumes, but more premium availability and better retailer margins on premium labels could help Radico's mix.",
-   "source_name": "Business Today",
-   "source_url": "https://www.businesstoday.in/markets/stocks/story/liquor-stocks-radico-khaitan-piccadily-agro-tilaknagar-ifb-agro-shares-fall-heres-why-570502-2026-12-01"
-  },
-  {
-   "date": "2026-11-06",
-   "type": "Regulatory / customs",
-   "headline": "DRI issues seizure memos for goods worth about Rs 2.64 crore over customs classification under the India-UK FTA",
-   "impact": "Negative but small: the amount is immaterial and the company says operations are unaffected, but the industry-wide duty question is unresolved and the disclosure was delayed.",
-   "source_name": "Business Upturn",
-   "source_url": "https://businessupturn.com/business/radico-khaitan-faces-rs2-64-crore-goods-seizure-due-to-customs-classification-issue/"
-  },
-  {
-   "date": "2026-10-28",
-   "type": "Earnings call / market reaction",
-   "headline": "Radico beats Q2 FY27 estimates and raises premium volume guidance; stock slips about 3% after results",
-   "impact": "Positive for the business (EPS 17.25 vs 16.36 forecast, guidance raised). The price fall after a beat shows how much was already expected.",
-   "source_name": "Investing.com",
-   "source_url": "https://www.investing.com/news/transcripts/earnings-call-transcript-radico-khaitan-beats-q2-2026-estimates-stock-slips-93CH-4978338"
-  },
-  {
    "date": "2026-10-27",
-   "type": "Management change",
-   "headline": "Dilip Banthiya elevated to Executive Director and CFO; Saket Somani appointed Deputy CFO",
-   "impact": "Neutral: internal elevation and succession planning in finance, with no sign of disruption.",
-   "source_name": "Aabkari Times",
-   "source_url": "https://aabkaritimes.com/2026/10/radico-khaitan-q2fy27-results-net-profit-jumps-66-5-as-premium-spirits/"
+   "type": "Quarterly results",
+   "headline": "Radico Khaitan Q2 FY27 net profit up 66.5% to ₹232.35 crore; Prestige & Above volume guidance raised to 30%",
+   "impact": "Positive: profit beat the cited Street estimate and guidance was raised, though the net debt-free target was pushed to H2 FY27.",
+   "source_name": "Business Upturn",
+   "source_url": "https://businessupturn.com/business/corporates/radico-khaitan-q2-results-net-profit-jumps-66-to-rs232-3-crore-and-beats-estimate-company-upgrades-prestige-and-above-volume-growth-guidance-to-30/"
   },
   {
-   "date": "2026-10-14",
-   "type": "Brokerage view",
-   "headline": "ICICI Direct rates Radico BUY with a Rs 5,550 target (58x average FY28-29E EPS of Rs 95.6)",
-   "impact": "Positive: it expects about 16% revenue and 32% profit growth a year through FY29E. The same report flags that 69x FY27E earnings leaves little room for a miss.",
-   "source_name": "TopNews (summarising ICICI Direct note of 2026-10-12)",
-   "source_url": "https://topnews.in/radico-khaitan-share-price-target-rs-5550-icici-direct-2419332"
+   "date": "2026-11-04",
+   "type": "Concall commentary",
+   "headline": "Radico Khaitan retains 20% FY27 margin guidance after Q2 packaging cost hit of ₹27 crore",
+   "impact": "Neutral: guidance held despite cost pressure, but management called packaging costs unpredictable and gross margin fell 109 bps QoQ.",
+   "source_name": "Multibagg.ai",
+   "source_url": "https://www.multibagg.ai/market-pulse/articles/radico-khaitan-retains-margin-guidance-concall-cmw1ftys3009x31ql215db9dd"
   },
   {
-   "date": "2026-09-30",
-   "type": "Shareholding",
-   "headline": "Promoter holding steady at 40.17%; FII holding up to 19.43% from 18.20% in June 2026",
-   "impact": "Neutral to positive: no promoter selling of note, and foreign investors added during the quarter.",
-   "source_name": "Upstox",
-   "source_url": "https://upstox.com/stocks/radico-khaitan-ltd-shareholding/"
+   "date": "2026-11-10",
+   "type": "Regulatory",
+   "headline": "DRI seizes Radico goods worth about ₹2.64 crore in industry-wide customs classification dispute under India-UK FTA",
+   "impact": "Negative but small: the amount is immaterial and the company reports no business disruption, but the underlying bulk Scotch duty question is unresolved.",
+   "source_name": "InvestyWise",
+   "source_url": "https://www.investywise.com/radico-khaitan-limited-dri-seizes-goods-valued-at-inr-264-crore"
+  },
+  {
+   "date": "2026-11-14",
+   "type": "Investor presentation",
+   "headline": "November 2026 investor presentation: Q2 FY27 gross profit ₹838.4 crore (+28.6%), EBITDA ₹356.5 crore (+51.0%), Prestige & Above volume CAGR of 13% since FY2019",
+   "impact": "Positive: confirms the premiumisation trend and margin expansion; no new guidance.",
+   "source_name": "InvestyWise",
+   "source_url": "https://www.investywise.com/radico-khaitan-limited-investor-presentation"
+  },
+  {
+   "date": "2026-12-03",
+   "type": "Corporate governance",
+   "headline": "Radico Khaitan issues postal ballot notice dated 3 December 2026",
+   "impact": "Neutral: the filing is listed on the company's investor-relations page, but the notice itself did not open as readable text, so I could not confirm the resolutions.",
+   "source_name": "Radico Khaitan investor relations",
+   "source_url": "https://radicokhaitan.com/investor-relations/"
   }
- ]
+ ],
+ "final_view": {
+  "conclusion": "Keep this holding and add only on meaningful dips, not near the current price. The main reason is that premium volumes are growing about 36% and profit rose 66% in Q2 FY27, with management raising its FY27 premium volume guidance to 30%. The main risk is that the stock trades at roughly 77 times trailing earnings (my calculation), so any slip in volume growth, input costs or state policy could hurt the price even if the business stays sound. Watch Q3 FY27 results for Prestige & Above growth against the 30% guidance, EBITDA margin against 20%, and how the bulk Scotch customs dispute is resolved.",
+  "order_book_as_of": "2026-09-30",
+  "order_book": "Not applicable: Radico is a consumer liquor company with no order book. The measure that matters is volume growth: Q2 FY27 total IMFL volume was 10.02 million cases (+7.2% YoY) and Prestige & Above volume was 5.28 million cases (+35.8% YoY).",
+  "order_book_source_url": "https://www.investywise.com/radico-khaitan-limited-investor-presentation",
+  "future_growth": "Management has guided for FY27 Prestige & Above volume growth of about 30% (raised), luxury portfolio value growth of about 25%, EBITDA margin of around 20%, and net debt-free status in H2 FY27 (pushed back from Q2 FY27). It said margins should keep expanding beyond FY27 but gave no FY28 numbers, no revenue guidance and no capex figure. These are management statements, not facts. What could stop it: packaging, grain and freight inflation; adverse state excise or pricing changes; a continued decline in the Regular category; and an unfavourable outcome on bulk Scotch customs classification under the India-UK FTA.",
+  "future_growth_source_url": "https://gloom.sh/stocks/radico:nse/transcripts/q2-2027"
+ }
 }

@@ -269,9 +269,11 @@ def read_back(path: Path = WORKBOOK) -> dict:
             else:
                 values[name] = None if pd.isna(value) else value
     found["config"] = values
-    wl = sheets["Watchlist"].dropna(subset=["Stock_ID"])
+    # A sheet whose header row is not where it is expected is left alone rather than guessed at.
+    wl = sheets["Watchlist"].dropna(subset=["Stock_ID"]) if "Stock_ID" in sheets["Watchlist"].columns else []
     found["watchlist"] = wl if len(wl) else None
-    al = sheets["Portfolio_Action_Log"].dropna(subset=["Action_ID"])
+    al = sheets["Portfolio_Action_Log"].dropna(subset=["Action_ID"]) \
+        if "Action_ID" in sheets["Portfolio_Action_Log"].columns else []
     found["executions"] = al[["Action_ID", "Review_Status", "User_Executed", "Actual_Execution_Price", "Outcome"]] if len(al) else None
     return found
 
@@ -730,23 +732,102 @@ def build_frames() -> dict:
         "Empty: no AI review has been run yet. Run: python -m stockintel ai-review")
     calls = pd.DataFrame([{
         "stock_id": r.get("stock_id"), "company_name": r.get("company_name"), "quarter": r["concall"].get("quarter"),
-        "date": r["concall"].get("date"), "topic": "Call summary from written sources (AI web research)",
-        "statement": " | ".join(r["concall"].get("highlights") or []), "guidance": r["concall"].get("guidance"),
-        "orders": r["concall"].get("order_book"), "risks": r["concall"].get("risks_mentioned"),
-        "impact": f"AI view: {r['action']} ({r['confidence']} confidence)", "url": r["concall"].get("source_url")}
+        "date": r["concall"].get("date"),
+        "topic": f"Call summary (AI web research; source: {r['concall'].get('source_type') or 'written report of the call'})",
+        "statement": " | ".join(r["concall"].get("highlights") or []),
+        "guidance": r["concall"].get("growth_guidance") or r["concall"].get("guidance"),
+        "revenue": r["concall"].get("growth_guidance"), "margin": r["concall"].get("margin_guidance"),
+        "capex": r["concall"].get("capex_expansion"),
+        "orders": r["concall"].get("order_book"),
+        "risks": r["concall"].get("key_risk") or r["concall"].get("risks_mentioned"),
+        "impact": " ".join(x for x in [r["concall"].get("key_takeaway"),
+                                       f"AI view: {r['action']} ({r['confidence']} confidence)"] if x),
+        "url": r["concall"].get("source_url")}
         for r in reviews.values() if r.get("concall")])
+    final_actions = ai.final_actions(reviews)
+    finals = pd.DataFrame([{
+        "stock_id": r.get("stock_id"), "company_name": r.get("company_name"), "date": r.get("reviewed_on"),
+        "topic": "Final view: conclusion, order book and future growth (AI web research)",
+        "statement": r["final_view"].get("conclusion"), "orders": r["final_view"].get("order_book"),
+        "revenue": r["final_view"].get("future_growth"),
+        "impact": f"Final AI action: {final_actions.get(s, r['action'])}",
+        "url": r["final_view"].get("future_growth_source_url") or r["final_view"].get("order_book_source_url")}
+        for s, r in reviews.items() if r.get("final_view")])
+    calls = pd.concat([calls, finals], ignore_index=True) if len(finals) else calls
+    ai_orders = pd.DataFrame([{
+        "stock_id": r.get("stock_id"), "company_name": r.get("company_name"), "sector": sector_of.get(s),
+        "as_of": r["final_view"].get("order_book_as_of"),
+        "note": r["final_view"]["order_book"] + " [text from AI web research; amounts are not split into columns]",
+        "source": r["final_view"]["order_book_source_url"]}
+        for s, r in reviews.items()
+        if (r.get("final_view") or {}).get("order_book_source_url")
+        and not str(r["final_view"].get("order_book") or "").lower().startswith(ai.NO_SOURCE_NEEDED)])
+    if len(ai_orders):
+        rows = fit(ai_orders, "Order_Book_Analysis", {
+            "Stock_ID": "stock_id", "Company_Name": "company_name", "Sector": "sector", "Order_Book_As_Of": "as_of",
+            "Management_Guidance": "note", "Source": "source"})
+        F["Order_Book_Analysis"] = pd.concat([F["Order_Book_Analysis"], rows], ignore_index=True) \
+            if len(F["Order_Book_Analysis"]) else rows
+        SHEET_NOTES["Order_Book_Analysis"] = (
+            "Rows with only text in Management_Guidance come from the AI review's web research (link in Source): the "
+            "order book as the source described it, not split into number columns. Rows with numbers come from "
+            "documents you supplied. Confirmed orders only. Verify against the original. Order_Book_Score is not calculated.")
     if len(calls):
         ai_calls = fit(calls, "Concall_Analysis", {
             "Stock_ID": "stock_id", "Company_Name": "company_name", "Concall_Quarter": "quarter", "Call_Date": "date",
             "Discussion_Topic": "topic", "Management_Statement": "statement", "Guidance": "guidance",
-            "Order_Book_Update": "orders", "Risk_Identified": "risks", "Investment_Impact": "impact",
+            "Order_Book_Update": "orders", "Revenue_Outlook": "revenue", "Margin_Outlook": "margin",
+            "Capex_Outlook": "capex", "Risk_Identified": "risks", "Investment_Impact": "impact",
             "Transcript_URL": "url"})
         F["Concall_Analysis"] = pd.concat([F["Concall_Analysis"], ai_calls], ignore_index=True) \
             if len(F["Concall_Analysis"]) else ai_calls
         SHEET_NOTES["Concall_Analysis"] = (
-            "Rows marked 'AI web research' summarise written reports of the call found on the web (link in "
-            "Transcript_URL); no recording was listened to and the full transcript may not have been read. Other "
-            "rows come from transcripts you supplied. Verify against the original.")
+            "Rows marked 'AI web research' summarise what was found on the web about the call (link in "
+            "Transcript_URL; the topic says whether it was the transcript or a written report). 'Final view' rows "
+            "give the AI's conclusion, order book and future growth for the holding. No recording was listened to. "
+            "Guidance is management's statement, not a fact. Other rows come from transcripts you supplied.")
+
+    # Keep on Eye: timing shortlist from the scan, each researched by the AI on the web.
+    from . import watch
+    eye = watch.keep_on_eye_table()
+    if len(eye):
+        answers = watch.load_all()
+        eye = eye.copy()
+        eye["stock_id"] = eye["symbol"].map(lambda k: answers[k].get("stock_id"))
+        eye["strategy"] = "Keep on Eye: AI research on the chart-timing shortlist"
+        eye["date"] = eye["reviewed_on"]
+        eye["reason"] = eye["verdict"] + " (" + eye["confidence"] + " confidence). Multibagger case: " + \
+            eye["multibagger_potential"] + ". Valuation: " + eye["valuation"] + ". Timing: " + eye["timing"] + ". " + \
+            eye["conclusion"].fillna("")
+        eye["risk"] = eye["symbol"].map(lambda k: " | ".join(
+            (answers[k].get("multibagger_case") or {}).get("what_could_break_it") or answers[k].get("reasons_against") or []))
+        eye["quality"] = "AI opinion from public web pages; no financial statements loaded. A candidate, not a prediction"
+        eye["src"] = eye["valuation_source_url"].fillna("AI web research (see the app's Keep on Eye page for links)")
+        eye_rows = fit(eye, "Market_Top_Rankings", {
+            "Ranking_Date": "date", "Strategy_Name": "strategy", "Rank": "rank", "Stock_ID": "stock_id",
+            "Company_Name": "company_name", "Sector": "industry", "Current_Price": "close",
+            "Research_Score": "technical_score", "Main_Reason": "reason", "Key_Risk": "risk",
+            "Data_Quality": "quality", "Source": "src"})
+        F["Market_Top_Rankings"] = pd.concat([F["Market_Top_Rankings"], eye_rows], ignore_index=True) \
+            if len(F["Market_Top_Rankings"]) else eye_rows
+        cand = eye[(eye["verdict"] != "AVOID") & eye["multibagger_potential"].isin(["High", "Medium"])].copy()
+        if len(cand):
+            cand["risks"] = cand["symbol"].map(lambda k: " | ".join(
+                (answers[k].get("multibagger_case") or {}).get("what_could_break_it") or []))
+            cand["case"] = "AI judgement: " + cand["multibagger_potential"] + " potential. " + \
+                cand["multibagger_why"].fillna("") + " Future growth: " + cand["future_growth"].fillna("Not found")
+            cand["research"] = "AI web research candidate (" + cand["verdict"] + "); financial statements not loaded, " \
+                "so no scores. Not a prediction: most candidates do not become multibaggers."
+            rows = fit(cand, "Multibagger_Candidates", {
+                "Stock_ID": "stock_id", "Company_Name": "company_name", "Sector": "industry", "Current_Price": "close",
+                "Order_Book": "order_book", "Technical_Score": "technical_score", "Investment_Thesis": "case",
+                "Major_Risks": "risks", "Research_Status": "research"})
+            F["Multibagger_Candidates"] = pd.concat([F["Multibagger_Candidates"], rows], ignore_index=True) \
+                if len(F["Multibagger_Candidates"]) else rows
+            SHEET_NOTES["Multibagger_Candidates"] = (
+                "Rows whose Research_Status starts 'AI web research candidate' come from the Keep on Eye list: the "
+                "AI's judgement from public web pages, with no fundamental scores because financial statements are "
+                "not loaded for them. Candidates to research, never a forecast or a promise of returns.")
 
     refresh = {"Portfolio": "Each review", "Financial": "On import", "Sector": "Daily", "Configuration": "User edit"}
     F["Data_Dictionary"] = pd.DataFrame([

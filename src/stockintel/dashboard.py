@@ -72,7 +72,22 @@ def collect() -> dict:
     hold["ai_confidence"] = hold["supplied_symbol"].map(lambda s: reviews[s]["confidence"] if s in reviews else None)
     weight = hold.set_index("supplied_symbol")["weight_pct"].to_dict()
     rule = hold.set_index("supplied_symbol")["recommended_action"].to_dict()
-    ai_cards = [{**r, "weight": weight.get(s), "rule_action": rule.get(s)}
+    from . import watch
+    eye_meta = json.loads(watch.EYE_FILE.read_text(encoding="utf-8")) if watch.EYE_FILE.exists() else None
+    eye_table = watch.keep_on_eye_table(eye_meta) if eye_meta else pd.DataFrame()
+    eye = {"meta": {k: eye_meta[k] for k in ("built_on", "scan_date", "criteria", "shortlisted", "researched")}
+           if eye_meta else None, "rows": _clean(eye_table.to_dict("records"))}
+    port = ai.load_portfolio_review()
+    acts = {s: a for s, a in ai.final_actions(reviews, port or {}).items() if s in weight}
+    by_symbol = {h["symbol"]: h for h in (port or {}).get("holdings", [])}
+    name_of = hold.set_index("supplied_symbol")["company_name"].to_dict()
+    verdict_groups = [{"name": name, "rows": sorted(
+        [{"symbol": s, "company": name_of.get(s, s), "weight": weight.get(s),
+          "rank": by_symbol.get(s, {}).get("conviction_rank"),
+          "reason": by_symbol.get(s, {}).get("reason") or (reviews[s]["summary"] if s in reviews else "")}
+         for s in symbols], key=lambda h: (h["rank"] is None, h["rank"] or 0, -(h["weight"] or 0)))}
+        for name, symbols in ai.grouped(acts)]
+    ai_cards = [{**r, "weight": weight.get(s), "rule_action": rule.get(s), "final_action": acts.get(s, r["action"])}
                 for s, r in sorted(reviews.items(), key=lambda kv: -(weight.get(kv[0]) or 0)) if s in weight]
     news = ai.news_table({s: r for s, r in reviews.items() if s in weight})
     if len(news):
@@ -94,7 +109,7 @@ def collect() -> dict:
                    ("technical_score", "Tech score", "num"), ("chg_1m_pct", "1M %", "signed"),
                    ("median_turnover_cr", "Turnover Rs cr", "num")]
     return _clean({
-        "ai": ai_cards, "sector_alloc": sector_alloc,
+        "ai": ai_cards, "eye": eye, "portfolio_review": port, "verdict_groups": verdict_groups, "sector_alloc": sector_alloc,
         "generated": dt.datetime.now().isoformat(timespec="seconds"),
         "price_date": s["price_dates"][-1],
         "summary": {"invested": s["invested"], "value": s["market_value"], "pl": s["unrealized_pl"],
@@ -196,6 +211,8 @@ footer{color:var(--mute);padding:0 24px 30px;font-size:12px}a{color:var(--accent
 <div><h2>Market</h2><div class="cards" id="market"></div><h2>Chart-rule actions</h2><div id="actions"></div>
 <h2>By sector (% of portfolio)</h2><div class="card" id="alloc"></div></div></div>
 <h2>All holdings</h2><p class="cap">"Chart-rule action" comes from fixed rules on price, moving averages and volume. "AI analyst view" comes from the AI review, which also reads results, concall reports and news on the web. When they disagree, open the AI Suggestions tab and read why.</p><div data-table="holdings"></div></section>
+<section id="verdict"><p class="cap">What the AI would do with each holding, and its conclusion, order book and future growth for each. Built from public web pages and the stored prices. It is an opinion: it can be wrong or out of date, management guidance is a statement and not a fact, no call recording was listened to, nothing is guaranteed and no order is placed.</p><div id="verdictbox"></div></section>
+<section id="eye"><p class="cap">Stocks you do not own where the chart timing looks good and the AI then researched the business on the web: growth, valuation, order book, risks and whether there is a multibagger case. These are candidates to research further, not predictions: most candidates do not become multibaggers. The app has no financial statements for the whole market, so companies outside the timing shortlist were not checked on valuation. To ask about any other company, use "Ask the AI" in the app or: python -m stockintel ask COMPANY</p><div id="eyebox"></div></section>
 <section id="ai"><p class="cap" id="aicap"></p><div id="ailist"></div></section>
 <section id="decisions"><p class="cap">Action from fixed rules for each holding. Where a company's financial statements are not loaded the action is based on the chart alone (price, 50 and 200-day averages, crossovers, volume) and says so: it has not checked the business.</p><div id="declist"></div></section>
 <section id="signals"><p class="cap">Golden cross: the 50-day average moved above the 200-day average, a sign the longer trend has turned up. Death cross: the reverse. A buying surge is a rising day on at least twice the usual volume. These describe what has already happened; crossovers come late and sometimes reverse. Market lists cover liquid stocks only and are screening, not company research.</p>
@@ -224,7 +241,7 @@ const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=nu
 const cls=v=>v>0?'up':v<0?'down':'';
 const actionKind=a=>/EXIT|REDUCE/.test(a)?'bad':/ADD|BUY/.test(a)?'good':/CAUTION|PARTIAL/.test(a)?'warn':'';
 document.getElementById('sub').textContent='Prices as of '+D.price_date+' (exchange close) · page built '+D.generated.replace('T',' ');
-const tabs=[['portfolio','My Portfolio'],['ai','AI Suggestions'],['decisions','Chart-rule Decisions'],['signals','Crossovers & Volume'],['news','News & Concalls'],['sectors','Sectors'],['scan','Market Scan'],['patterns','Chart Patterns'],['backtest','Backtest'],['help','Help']];
+const tabs=[['portfolio','My Portfolio'],['verdict','AI Portfolio Review'],['eye','Keep on Eye'],['ai','AI Suggestions'],['decisions','Chart-rule Decisions'],['signals','Crossovers & Volume'],['news','News & Concalls'],['sectors','Sectors'],['scan','Market Scan'],['patterns','Chart Patterns'],['backtest','Backtest'],['help','Help']];
 const nav=document.getElementById('nav');
 function show(id){tabs.forEach(([t])=>{document.getElementById(t).classList.toggle('on',t===id)});[...nav.children].forEach(b=>b.classList.toggle('on',b.dataset.t===id));history.replaceState(null,'','#tab-'+id);window.scrollTo(0,0)}
 tabs.forEach(([id,label])=>{const b=el('button','',label);b.dataset.t=id;b.onclick=()=>show(id);nav.appendChild(b)});
@@ -252,6 +269,27 @@ D.ai.forEach(r=>{const x=el('details'),s=el('summary');s.appendChild(el('span','
  if(r.news&&r.news.length){const c=el('div');c.appendChild(el('strong','','News'));const u=el('ul');r.news.forEach(n=>{const li=el('li','',(n.date||'')+': '+n.headline+(n.impact?' — '+n.impact:'')+' ');li.appendChild(link(n.source_url,n.source_name||'source'));u.appendChild(li)});c.appendChild(u);x.appendChild(c)}
  if(r.sector_view)x.appendChild(el('p','','Sector view: '+r.sector_view));x.appendChild(list('What the AI could not find or confirm',r.data_gaps));al.appendChild(x)});
 if(!cl.children.length)cl.appendChild(el('p','cap','No concall summary with a source has been found yet.'));
+(function(){const box=document.getElementById('eyebox'),E=D.eye;
+ if(!E.meta||!E.rows.length){box.appendChild(el('p','cap','No list yet. Run: python -m stockintel keep-on-eye'));return}
+ box.appendChild(el('p','cap','Built '+E.meta.built_on+' from the market scan of '+E.meta.scan_date+': '+E.meta.shortlisted+' shortlisted, '+E.meta.researched+' researched. '+E.meta.criteria));
+ const kind=v=>v==='AVOID'?'bad':v==='KEEP ON EYE'?'warn':'good';
+ E.rows.forEach(r=>{const d=el('div','card');d.style.marginBottom='10px';const h=el('p');h.appendChild(el('strong','',r.rank+'. '+r.company_name+'  '));h.appendChild(el('span','chip '+kind(r.verdict),r.verdict));h.appendChild(el('span','sub','  '+r.confidence+' confidence · '+(r.industry||'industry not classified')+' · close '+f2(r.close)+' · tech score '+f2(r.technical_score)));d.appendChild(h);
+  [['Multibagger case',r.multibagger_potential+(r.multibagger_why?'. '+r.multibagger_why:''),null],['Valuation',r.valuation+(r.valuation_detail?'. '+r.valuation_detail:''),r.valuation_source_url],['Why the timing looks good',r.timing,null],['Conclusion',r.conclusion,null],['Future growth',r.future_growth,null],['Order book',r.order_book,null]].forEach(([k,v,u])=>{if(!v)return;const p=el('p');p.appendChild(el('strong','',k+': '));p.appendChild(document.createTextNode(v+' '));if(u)p.appendChild(link(u));d.appendChild(p)});box.appendChild(d)});
+})();
+(function(){const box=document.getElementById('verdictbox'),P=D.portfolio_review,name={};D.ai.forEach(r=>name[r.symbol]=r.company_name);
+ if(P){box.appendChild(el('h2','','Overall'));box.appendChild(el('p','',P.overall));if(P.concentration)box.appendChild(el('p','',P.concentration));
+  const two=el('div','two');two.appendChild(list('Strengths',P.strengths));two.appendChild(list('Risks',P.risks));box.appendChild(two);
+  const t2=el('div','two');t2.appendChild(list('Add to these first, if you have new money',P.add_first.map(s=>name[s]||s)));t2.appendChild(list('Cut these first, if you need cash or want less risk',P.trim_first.map(s=>name[s]||s)));box.appendChild(t2);
+  box.appendChild(el('p','cap','Portfolio review dated '+P.reviewed_on+', from '+P.holdings_reviewed+' of '+P.holdings_total+' holdings.'))}
+ else box.appendChild(el('p','cap','No whole-portfolio review yet, so each holding is grouped by its own AI action. Run: python -m stockintel portfolio-ai-review'));
+ box.appendChild(el('h2','','What to do with each holding'));
+ D.verdict_groups.forEach(g=>{if(!g.rows.length)return;const d=el('div','card');d.style.marginBottom='10px';const h=el('p');h.appendChild(el('span','chip '+actionKind(g.name.toUpperCase().replace('PARTIAL SELL','PARTIAL').replace('ACCUMULATE','ADD')),g.name+': '+g.rows.length));d.appendChild(h);const u=el('ul');g.rows.forEach(r=>{const li=el('li');li.appendChild(el('strong','',r.company+' '));li.appendChild(el('span','sub','('+f2(r.weight)+'% of portfolio'+(r.rank?' · conviction rank '+r.rank:'')+') '));li.appendChild(document.createTextNode(r.reason||''));u.appendChild(li)});d.appendChild(u);box.appendChild(d)});
+ if(P&&P.watch_next&&P.watch_next.length)box.appendChild(list('Watch next',P.watch_next));
+ box.appendChild(el('h2','','Conclusion, order book and future growth'));let shown=0;
+ D.ai.forEach(r=>{const f=r.final_view;if(!f)return;shown++;const d=el('div','card');d.style.marginBottom='10px';const h=el('p');h.appendChild(el('strong','',r.company_name+'  '));h.appendChild(el('span','chip '+actionKind(r.final_action),r.final_action));h.appendChild(el('span','sub','  '+f2(r.weight)+'% of portfolio · reviewed '+r.reviewed_on));d.appendChild(h);
+  [['Conclusion',f.conclusion||r.summary,null],['Order book'+(f.order_book_as_of&&f.order_book_source_url?' (as of '+f.order_book_as_of+')':''),f.order_book,f.order_book_source_url],['Future growth',f.future_growth,f.future_growth_source_url]].forEach(([k,v,u])=>{const p=el('p');p.appendChild(el('strong','',k+': '));p.appendChild(document.createTextNode((v||'Not found')+' '));if(u)p.appendChild(link(u));d.appendChild(p)});box.appendChild(d)});
+ if(!shown)box.appendChild(el('p','cap','Not available yet. Run: python -m stockintel ai-review'));
+})();
 [['Chart-rule action','Decided by fixed rules from the price chart: trend, 50 and 200-day averages, crossovers and volume. It has not looked at the business unless financial statements are loaded.'],
  ['AI analyst view','Opinion from the AI review, which reads results, concall reports and news on the web as well as the chart. BUY MORE = add now; ACCUMULATE ON DIPS = add on falls; HOLD = keep, no change; HOLD WITH CAUTION = keep but watch the risks named; BOOK PARTIAL PROFIT = sell part; REDUCE = cut the position; EXIT = sell all; WAIT = too little evidence.'],
  ['ADD / ADD ON CORRECTION','The chart supports buying more now / buying more after a pullback towards the 50-day average.'],

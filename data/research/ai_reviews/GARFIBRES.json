@@ -6,95 +6,140 @@
  "price_date": "2026-12-04",
  "close_at_review": 720.25,
  "status": "ok",
- "action": "HOLD",
+ "action": "ACCUMULATE ON DIPS",
  "confidence": "Medium",
- "summary": "The business is doing well: consolidated sales rose about 32-33% year on year in both quarters of FY27 so far, and September-quarter profit rose 83% on a weak base. The stock sits just above its 200-day average but below its 50-day average, and a 12x-volume selling day on 3 December has no company news I could find to explain it. At under 1% of the portfolio, holding is reasonable; I would not add until the selling is explained and the December-quarter numbers confirm the momentum.",
- "thesis": "Garware Technical Fibres is a nearly debt-free (debt-to-equity 0.01 per MarketsMojo) maker of value-added ropes, aquaculture nets, sports nets and geosynthetics. Growth has returned in FY27, helped by salmon aquaculture, US sports netting recovering after last year's tariff disruption, geosynthetics and domestic sales. The case against is price and durability: the stock trades at about 5x book, five-year sales growth is only about 9% a year, and the September quarter was softer than June on both sales and profit. The 22% loss on this position is not a reason to exit, because the business trend is improving, not deteriorating.",
+ "summary": "The business has clearly turned up after a flat FY26: in Q2 FY27 consolidated sales rose 33% and profit rose 83% year on year, and the company is debt-free with a buyback completed at Rs 680 in June 2026. The price has slipped below the 50-day average, and I could not find a cause for the 12x-volume selling day on 3 December 2026. With the holding under 1% of the portfolio, adding slowly on weakness is reasonable, but not before checking what caused that selling.",
+ "thesis": "Garware Technical Fibres is a debt-free maker of value-added ropes, aquaculture and sports nets and geosynthetics, with a large export business. FY26 was a weak year (sales about Rs 1,529 crore, down 0.7%) because of US tariffs and Middle East shipping and raw-material disruption. H1 FY27 shows a strong recovery, helped by salmon aquaculture, US sports nets, geosynthetics and the Norwegian companies bought in July 2025. Part of the growth is recovery from a depressed base rather than a new, higher growth rate. At Rs 720.25 the stock is about 29 times annualised H1 FY27 EPS of Rs 12.56 (my arithmetic, not a forecast), which is fair rather than cheap.",
  "reasons_for": [
-  "Q2 FY27 consolidated net sales rose 33.0% to Rs 462.6 crore and PAT rose 83.1% to Rs 58.6 crore; EBITDA margin widened to 17.3% from 13.9%.",
-  "H1 FY27 net sales rose 32.1% to Rs 945.0 crore and PAT rose 44.6% to Rs 123.0 crore, so growth is not a one-quarter event.",
-  "Management names several drivers at once: salmon aquaculture, USA sports, geosynthetics, value-added ropes and domestic sales. After Q1 it said US business had returned to normal following tariff disruption.",
-  "The balance sheet is strong: debt-to-equity of 0.01 and ROE of about 17.5%, per MarketsMojo.",
-  "The company completed a roughly Rs 110 crore tender buyback at Rs 680 per share in May-June 2026; search summaries of the exchange filings say promoters did not tender. Rs 680 is a loose reference point about 6% below the current price.",
-  "The price is still above the 200-day average, and the 50-day has been above the 200-day since July 2026."
+  "Q2 FY27 consolidated net sales were Rs 462.6 crore, up 33.0% year on year, and PAT was Rs 58.6 crore, up 83.1%.",
+  "H1 FY27 consolidated net sales were Rs 945.0 crore, up 32.1%, and PAT was Rs 123.0 crore, up 44.6%.",
+  "Q2 FY27 EBITDA margin was 17.3% against 13.9% a year earlier, as reported by one secondary source.",
+  "The standalone business also grew in Q2 FY27: revenue was Rs 418.4 crore against Rs 359.7 crore, and net profit was Rs 56.2 crore against Rs 47.3 crore.",
+  "The company completed a Rs 109.99 crore tender buyback at Rs 680 per share in June 2026, which lifted promoter holding from 53.36% to 54.25%.",
+  "The Q4 FY26 investor presentation, as summarised by a third party, describes the company as debt-free with an ICRA AA+ long-term rating.",
+  "The price is above the 200-day average, and the 50-day average has been above the 200-day since 14 July 2026."
  ],
  "reasons_against": [
-  "The September quarter was weaker than June: sales about Rs 462.6 crore against Rs 482.4 crore, and PAT Rs 58.6 crore against Rs 64.5 crore. The 83% profit growth is flattered by a weak Q2 FY26 base of Rs 32.0 crore.",
-  "Valuation is not cheap. MarketsMojo cites about 5x price-to-book and downgraded the stock from Hold to Sell on 2 December 2026, citing expensive valuation, flat recent financial trend and weakening technicals. On my own rough arithmetic, annualising the H1 EPS of Rs 12.56 puts the stock near 29x earnings.",
-  "The 12x-volume selling day on 3 December 2026 is unexplained. I found no block or bulk deal report and no company announcement, so a large holder may be exiting.",
-  "Management flagged continuing raw material inflation and elevated international freight costs, and said after Q1 that price increases reach customers with a lag.",
-  "Long-term growth is modest: about 9% a year in sales and 8% in operating profit over five years, per MarketsMojo.",
-  "Export dependence leaves the company exposed to tariffs, freight routes and currency. The price is below its 50-day average and down about 12% in three months, with RSI neutral at 45."
+  "The 83% profit jump is against a weak Q2 FY26 hit by US tariffs; standalone profit grew about 19%, a better guide to the underlying pace.",
+  "FY26 was flat to down, with sales of Rs 1,528.8 crore (down 0.7%) and profit before exceptional items and tax down 8.1%, so one good half does not yet make a trend.",
+  "Management itself flags higher raw-material prices and elevated international freight costs, which it says are passed on to customers with a delay.",
+  "There was a 12x-volume selling day on 3 December 2026 and I found no news or filing explaining it.",
+  "The stock is down 11.6% in three months and trades below its 50-day average despite strong results.",
+  "I found no earnings call transcript and no numeric revenue or margin guidance for FY27, so visibility rests on qualitative statements.",
+  "The Fibre and Industrial Products & Projects segment was flat in Q2 FY27 (Rs 77.5 crore against Rs 79.0 crore).",
+  "The valuation is not cheap: about 29 times annualised H1 EPS, and one secondary source cites a price-to-book of 5.2."
  ],
  "what_would_change_this_view": [
-  "More positive: Q3 FY27 (December quarter) sales and margin holding at or above Q2 levels, showing the sequential dip was seasonal.",
-  "More positive: the 3 December volume turning out to be a clean change of hands with no promoter selling, and the price holding above the 200-day average (about 710).",
-  "More negative: a sustained close below the 200-day average on heavy volume, especially if followed by a disclosure of promoter or large institutional selling.",
-  "More negative: EBITDA margin slipping back toward 14% because raw material and freight costs cannot be passed on, or a fresh US tariff or trade disruption hitting aquaculture or sports net exports.",
-  "More negative: year-on-year growth fading sharply once the weak FY26 base is passed."
+  "More positive: Q3 FY27 results (listed by Quartr for 8 February 2027) showing standalone growth and margins holding as the low base fades.",
+  "More negative: the 3 December selling turning out to be a promoter or large institutional exit, or any pledge of promoter shares.",
+  "More negative: margins falling back towards 14% because raw-material or freight costs are not passed on.",
+  "More negative: renewed US tariff disruption or a salmon aquaculture downturn in Norway or Chile.",
+  "More negative: a sustained close below the 200-day average (about Rs 710) on heavy volume, without a business explanation, would argue for holding off on adding."
  ],
- "sector_view": "Technical textiles serving aquaculture, sports, shipping and geosynthetics is a niche where this company has pricing power in value-added products, and FY27 demand looks healthy, including a US recovery after the 2025 tariff disruption. The main sector risks are polymer raw material prices, international freight costs tied to Middle East tensions, and trade policy. I did not find an independent sector report this session, so this view rests on the company's own commentary.",
+ "sector_view": "Technical textiles exporters are dealing with raw-material and freight inflation tied to the Middle East conflict and with US tariff uncertainty; Garware's management says US operations have normalised after the tariff disruption. Demand drivers named in the sources are salmon aquaculture, US sports nets and Indian infrastructure spending on roads, railways and landfill lining. I did not find an independent sector report, so this view rests on company commentary.",
  "data_gaps": [
-  "No Q2 FY27 earnings call transcript or written call summary was found, so concall is null. Searches returned only the sister company Garware Hi-Tech Films' call, which is not relevant. Management comments above come from the results press release as reported by media.",
-  "The company's own BSE results filing returned an access error (403), so results figures come from media reports of the press release. Consolidated figures agreed across the sources read.",
-  "Standalone Q2 FY27 profit is reported inconsistently in search summaries (Rs 56.18 crore against about Rs 86.2 crore); not verified, so not used.",
-  "No explanation was found for the 12x-volume selling on 3 December 2026; I could not access exchange bulk or block deal data.",
-  "Current promoter holding, pledging and institutional holding were not verified on any page I opened. Promoter non-participation in the buyback and its completion come from search summaries of SEBI/NSE filings, not from pages I opened.",
-  "No formal numerical guidance (revenue, margin or capex) and no order book disclosure was found; the company does not appear to report an order book.",
-  "No news was found on capacity expansion, acquisitions or regulatory issues in the last six months.",
-  "A September 2026 AGM and Re 1 final dividend appeared in a search headline, but the page could not be opened (403), so it is not listed as news.",
-  "A Business Today TV interview with management on Q1 results (10 August 2026) exists but is a video and was not reviewed.",
-  "The P/E of about 29x is my own rough calculation from H1 EPS, not a sourced figure; no trailing P/E was found."
+  "No earnings call transcript or written report of a call was found for Q2 FY27 or Q1 FY27; the Q4 FY26 presentation was read only through a third-party summary.",
+  "The BSE filing PDFs and the company's investor page returned access errors, so results were read from media reports and Quartr's summary, not the filing itself.",
+  "No cause was found for the 12x-volume selling day on 3 December 2026; exchange bulk and block deal data were not checked.",
+  "No order book amount is disclosed.",
+  "No numeric guidance on revenue, margin or capex was found.",
+  "Promoter pledging: a search summary said there was no encumbrance in FY26, but I could not open the page, so treat it as unconfirmed.",
+  "FY26 full-year profit differs across secondary sources (Rs 198.67 crore, Rs 209.1 crore adjusted and Rs 231.5 crore all appear), so I have not relied on a trailing P/E.",
+  "Synthetic Cordage segment revenue differs between sources (Rs 405.6 crore on Quartr, Rs 361.39 crore on Whalesbook), probably consolidated against standalone; not confirmed.",
+  "The EBITDA margin of 17.3% comes from a single secondary source.",
+  "The Business Today CEO interview is a video; only the page summary was read."
  ],
  "latest_results": {
-  "period": "Q2 FY27 (quarter ended 30 September 2026), consolidated; board approved 29 October 2026",
-  "headline": "Net sales Rs 462.6 crore (up 33.0%), EBITDA Rs 80.0 crore (up 65.3%), PBT Rs 76.1 crore (up 66.8%), PAT Rs 58.6 crore (up 83.1%), EPS Rs 6.00. H1 FY27: net sales Rs 945.0 crore (up 32.1%), PAT Rs 123.0 crore (up 44.6%).",
-  "revenue_growth_yoy": "+33.0% (Rs 462.6 crore vs Rs 347.9 crore)",
-  "profit_growth_yoy": "+83.1% (PAT Rs 58.6 crore vs Rs 32.0 crore)",
-  "margin_comment": "EBITDA margin 17.3% against 13.9% a year earlier. Management said raw material and international freight cost pressure continued and was being managed through price increases, procurement and efficiencies. Sales and PAT were lower than in the June quarter.",
-  "source_url": "https://www.multibagg.ai/market-pulse/articles/garware-fibres-q2-profit-growth-cmvuk6n3g000s2smtn6yjpuvn"
+  "period": "Q2 FY27 (quarter ended 30 September 2026), consolidated; board approval 29 October 2026",
+  "headline": "Consolidated net sales were Rs 462.6 crore and PAT was Rs 58.6 crore. PBT was Rs 76.1 crore (up 66.8%) and EPS was Rs 6.00. H1 FY27 sales were Rs 945.0 crore (up 32.1%) and PAT was Rs 123.0 crore (up 44.6%).",
+  "revenue_growth_yoy": "+33.0%",
+  "profit_growth_yoy": "+83.1% consolidated PAT; standalone net profit up about 18.7% (Rs 56.18 crore against Rs 47.33 crore)",
+  "margin_comment": "EBITDA was Rs 80.0 crore, a 17.3% margin against 13.9% a year earlier, per Multibagg (https://www.multibagg.ai/market-pulse/articles/garware-fibres-q2-profit-growth-cmvuk6n3g000s2smtn6yjpuvn); I could not open the exchange filing to confirm it. Management cited raw-material and freight cost pressure, offset by price increases, procurement and efficiency.",
+  "source_url": "https://www.freepressjournal.in/business/garware-technical-fibres-reports-q2fy27-consolidated-net-profit-of-586-crore-driven-by-strong-growth-in-key-businesses"
  },
- "concall": null,
+ "concall": {
+  "quarter": "Q2 FY27",
+  "date": "2026-10-29",
+  "source_type": "Company presentation or filing (the results press release, read through a media report). I found no earnings call or transcript for Q2 FY27; the exchange PDFs and the company's investor page returned errors.",
+  "highlights": [
+   "Chairman and Managing Director Vayu Garware said the company delivered a strong operational performance, with profit up about 83% against Q2 FY26.",
+   "Management attributed growth to Salmon Aquaculture, USA Sports, Geosynthetics and Value-Added Ropes, plus domestic market expansion.",
+   "Higher raw-material prices and elevated freight costs on international routes created inflationary pressure in the quarter.",
+   "The company says it offset these through price increases, procurement strategies and operational efficiencies.",
+   "Segment figures on Quartr's summary of the filing: Synthetic Cordage revenue Rs 405.6 crore against Rs 275.7 crore, segment result Rs 71.0 crore against Rs 38.9 crore; Fibre and Industrial Products & Projects revenue Rs 77.5 crore against Rs 79.0 crore (https://quartr.com/companies/garware-technical-fibres-limited_23909)."
+  ],
+  "growth_guidance": "No numeric guidance found for Q2 FY27. At the FY26 results in May 2026, management said it expected healthy profit growth in FY27, citing better aquaculture visibility and resolution of US tariff issues (as reported by Whalesbook, https://www.whalesbook.com/corporate-news/English/industrial-goodsservices/Garware-Technical-Fibres-Reports-Lower-Q4-Sales-Amid-Geopolitical-Woes/6a0daead81d22035d81d8fb1).",
+  "margin_guidance": "Not found. Management only says cost increases are being passed on through price increases.",
+  "capex_expansion": "Not found. The only disclosed expansion is the acquisition of Norway-based Offshore & Trawl Supply and Advanced Mooring System in July 2025, now in the consolidated numbers.",
+  "order_book": "No amount disclosed. A third-party summary of the Q4 FY26 investor presentation says it refers to a strong order book giving better visibility, without a figure.",
+  "key_risk": "Raw-material and freight cost inflation linked to the Middle East conflict, passed on to customers only with a delay, plus exposure to US tariffs.",
+  "key_takeaway": "Recovery is broad across aquaculture, US sports nets, geosynthetics and ropes, and margins have improved. Management has given no numbers for the rest of FY27, so the Q3 result has to confirm it.",
+  "source_url": "https://www.freepressjournal.in/business/garware-technical-fibres-reports-q2fy27-consolidated-net-profit-of-586-crore-driven-by-strong-growth-in-key-businesses"
+ },
  "news": [
   {
-   "date": "2026-12-03",
-   "type": "Rating change",
-   "headline": "MarketsMojo downgrades Garware Technical Fibres from Hold to Sell (effective 2 December), citing expensive valuation (P/B about 5), flat recent financial trend and technicals turning sideways",
-   "impact": "Negative: an algorithmic, third-party rating rather than company news, but it coincides with the heavy-volume selling and highlights the valuation risk.",
-   "source_name": "MarketsMojo",
-   "source_url": "https://www.marketsmojo.com/news/stock-recommendation/garware-technical-fibres-ltd-downgraded-to-sell-amid-mixed-financial-and-technical-signals-4282320"
-  },
-  {
-   "date": "2026-12-05",
-   "type": "Price action",
-   "headline": "Stock ends the week down 2.03% at Rs 719.95 while the Sensex gains 0.42%; no block deal or company event mentioned",
-   "impact": "Neutral to Negative: underperformance with no business trigger identified.",
-   "source_name": "MarketsMojo",
-   "source_url": "https://www.marketsmojo.com/news/stocks-in-action/garware-technical-fibres-ltd-falls-203-mixed-signals-and-downgrade-mark-the-week-4284737"
-  },
-  {
    "date": "2026-10-29",
-   "type": "Quarterly results",
-   "headline": "Q2 FY27 consolidated PAT up 83.1% to Rs 58.6 crore on 33% sales growth; CMD Vayu Garware cites salmon aquaculture, USA sports, geosynthetics, value-added ropes and domestic growth",
-   "impact": "Positive: broad-based growth and margin recovery, though on a weak base and with cost inflation flagged.",
+   "type": "Results",
+   "headline": "Q2 FY27 consolidated net profit of Rs 58.6 crore, up 83.1%; net sales Rs 462.6 crore, up 33.0%",
+   "impact": "Positive: strong growth and better margins, though against a weak base quarter.",
    "source_name": "Free Press Journal",
    "source_url": "https://www.freepressjournal.in/business/garware-technical-fibres-reports-q2fy27-consolidated-net-profit-of-586-crore-driven-by-strong-growth-in-key-businesses"
   },
   {
-   "date": "2026-08-05",
-   "type": "Quarterly results",
-   "headline": "Q1 FY27 consolidated net sales up 31.4% to Rs 482.4 crore and PAT up 21.5% to Rs 64.5 crore; US business back to normal after tariff disruption; management aims to maintain growth momentum",
-   "impact": "Positive: growth resumed, but cost pass-through came with a lag and Middle East-linked freight and raw material costs were flagged.",
-   "source_name": "Angel One",
-   "source_url": "https://www.angelone.in/news/stocks/garware-technical-fibres-q1-fy27-results-pat-rises-to-rs-64-5-crore-revenue-jumps"
+   "date": "2026-10-29",
+   "type": "Results detail",
+   "headline": "Standalone Q2 revenue Rs 418.41 crore and net profit Rs 56.18 crore; comparison affected by Norwegian acquisitions made in July 2025",
+   "impact": "Neutral: confirms the core business grew, but flags that consolidated growth is not fully like-for-like.",
+   "source_name": "Whalesbook",
+   "source_url": "https://www.whalesbook.com/corporate-news/English/industrial-goodsservices/Garware-Technical-Fibres-Q2-Profit-Rises-to-Rs-5856-Crore/6ae320adc6c6dccbb90b23bd"
   },
   {
-   "date": "2026-05-26",
-   "type": "Buyback",
-   "headline": "Tender-offer buyback of up to 16,17,500 shares (about 1.63% of equity) at Rs 680 per share, about Rs 110 crore; offer open 26 May to 2 June 2026",
-   "impact": "Positive: returns cash and slightly lifts EPS. It falls just outside the six-month window but is relevant as a price reference.",
-   "source_name": "Chittorgarh",
-   "source_url": "https://www.chittorgarh.com/buyback/garware-technical-fibres-buyback-2026/227/"
+   "date": "2026-10-29",
+   "type": "Broker view",
+   "headline": "CD Equisearch rates the stock Hold with a target of Rs 877 (listing only; full report not read)",
+   "impact": "Neutral: a single broker view, and I could not read the reasoning.",
+   "source_name": "Trendlyne",
+   "source_url": "https://trendlyne.com/latest-news/only-news/441/GARFIBRES/garware-technical-fibres-ltd"
+  },
+  {
+   "date": "2026-11-07",
+   "type": "Rating and price action",
+   "headline": "Stock fell 3.48% in the week to 6 November; MarketsMojo downgraded it to Sell on 3 November, citing expensive valuation (price-to-book 5.2)",
+   "impact": "Negative but low weight: an algorithmic rating, and the article's index figures look unreliable.",
+   "source_name": "MarketsMojo",
+   "source_url": "https://www.marketsmojo.com/news/stocks-in-action/garware-technical-fibres-falls-348-4-key-factors-driving-the-weekly-decline-4255395"
+  },
+  {
+   "date": "2026-08-10",
+   "type": "Management interview",
+   "headline": "CEO Shujaul Rehman on Q1 FY27 results, margins, costs and growth outlook (page summary only; video not watched)",
+   "impact": "Neutral: confirms Q1 sales up 31.4% to Rs 482.4 crore and PAT up 21.5% to Rs 64.5 crore, with raw-material and freight costs flagged as pressures.",
+   "source_name": "Business Today",
+   "source_url": "https://www.businesstoday.in/bt-tv/market-today/video/garware-technical-fibres-ceo-on-q1-results-margins-costs-growth-outlook-548307-2026-08-10"
+  },
+  {
+   "date": "2026-08-07",
+   "type": "Results",
+   "headline": "Q1 FY27 PAT rises 21.5% to Rs 645 million; net sales up 31.4% to Rs 4.82 billion",
+   "impact": "Positive: start of the recovery, with management saying costs are being passed on with a delay.",
+   "source_name": "Indian Textile Journal",
+   "source_url": "https://indiantextilejournal.com/garware-technical-fibres-q1-fy27-pat-rises-21-5/"
+  },
+  {
+   "date": "2026-06-11",
+   "type": "Buyback / promoter holding",
+   "headline": "Buyback of 16,17,500 shares at Rs 680 completed for Rs 109.99 crore; promoter holding rises from 53.36% to 54.25%",
+   "impact": "Positive: returns cash and shows balance-sheet strength.",
+   "source_name": "Whalesbook",
+   "source_url": "https://www.whalesbook.com/corporate-news/English/bankingfinance/Garware-Technical-Fibres-Completes-Share-Buyback-Worth-indian-rupee10999-Crore/6a2a5ef7d7b7b190c073870a"
   }
- ]
+ ],
+ "final_view": {
+  "conclusion": "Keep the holding and add gradually on dips rather than in one go, since it is under 1% of the portfolio. The main reason is that sales and profit have recovered strongly in H1 FY27 at a debt-free company. The main risk is that this is partly a rebound from a tariff-hit base, with raw-material and freight costs still high and an unexplained heavy-volume selling day on 3 December 2026. Before adding, check the exchange bulk and block deal data for that day, then watch Q3 FY27 results in early February 2027 for standalone growth and margins.",
+  "order_book_as_of": "No dated figure available; the qualitative remark is from the Q4 FY26 presentation (quarter ended 31 March 2026)",
+  "order_book": "Not found. The company does not disclose an order book amount. A third-party summary of its Q4 FY26 investor presentation says it mentions a strong order book giving visibility for the next year, with no figure. Most of the business (ropes and nets) runs on repeat customer orders, so sales growth is the practical measure: consolidated net sales rose 33.0% in Q2 FY27 and 32.1% in H1 FY27.",
+  "order_book_source_url": "https://www.arthneeti.com/insights/garware-technical-fibres-ltd-q4-fy26-earnings",
+  "future_growth": "Management has given no numeric revenue, margin or capex guidance that I could find. At the FY26 results in May 2026, management said it expected healthy profit growth in FY27 on better aquaculture visibility and resolution of US tariff issues. The Q4 FY26 presentation, as summarised by a third party, expected sports nets to normalise in FY27 with new customers and named landfill and lining, slope protection and international markets as geosynthetics drivers. These are management statements, not facts. What could stop it: raw-material and freight costs not fully passed on, renewed tariff or Middle East disruption, weaker salmon aquaculture demand, and integration of the Norwegian acquisitions.",
+  "future_growth_source_url": "https://www.whalesbook.com/corporate-news/English/industrial-goodsservices/Garware-Technical-Fibres-Reports-Lower-Q4-Sales-Amid-Geopolitical-Woes/6a0daead81d22035d81d8fb1"
+ }
 }

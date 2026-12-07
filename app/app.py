@@ -25,7 +25,7 @@ def load_history(isin: str, nse_symbol) -> pd.DataFrame:
     return prices.adjust_for_corporate_actions(one) if len(one) else one
 
 
-page = st.sidebar.radio("Page", ["My Portfolio", "AI Suggestions", "Concalls and News", "Crossovers and Volume",
+page = st.sidebar.radio("Page", ["My Portfolio", "AI Portfolio Review", "Ask the AI", "Keep on Eye", "AI Suggestions", "Concalls and News", "Crossovers and Volume",
                                  "Buy/Add/Hold/Sell Decisions", "Holding chart",
                                  "Sector Intelligence", "Market Scan", "Rounding Bottom Scanner", "Chart Patterns",
                                  "Backtesting", "Reports and Research", "All NSE/BSE stocks", "Reconciliation"])
@@ -70,6 +70,211 @@ if page == "Sector Intelligence":
     fig.update_layout(title="3-month return by sector index (%)", height=900, margin=dict(l=10, r=10, t=40, b=10))
     st.plotly_chart(fig, width="stretch")
     st.caption("No official index, not tracked yet: " + ", ".join(sectors.NOT_TRACKED))
+    st.stop()
+
+AI_LIMITS = ("AI opinion built from public web pages and the stored prices. It can be wrong or out of date, management "
+             "guidance is a statement and not a fact, no call recording was listened to, nothing is guaranteed and no "
+             "order is placed. Open the source links before acting.")
+
+
+def render_answer(a: dict):
+    """One AI review (a holding or any other company) in full."""
+    f, val, case = a.get("final_view") or {}, a.get("valuation") or {}, a.get("multibagger_case") or {}
+    st.markdown(f"### {a.get('company_name')}: {a['action']}")
+    st.caption(f"{a['confidence']} confidence · reviewed {a.get('reviewed_on')} · close {a.get('close_at_review')} on "
+               f"{a.get('price_date')} · " + ("you own this" if a.get("owned", True) else "you do not own this"))
+    if a.get("question"):
+        st.markdown(f"**You asked:** {a['question']}")
+    st.write(a["summary"])
+    st.markdown(f"**Conclusion:** {f.get('conclusion') or a['summary']}")
+    for label, key in (("Order book", "order_book"), ("Future growth", "future_growth")):
+        url = f.get(f"{key}_source_url")
+        st.markdown(f"**{label}:** {f.get(key) or 'Not found'}" + (f" [source]({url})" if url else ""))
+    st.markdown(f"**Valuation:** {val.get('view')}. {val.get('detail') or ''} [source]({val['source_url']})" if val
+                else "**Valuation:** Not found with a source.")
+    if case:
+        st.markdown(f"**Multibagger case: {case.get('potential')}.** {case.get('why') or ''}")
+        x, y = st.columns(2)
+        x.markdown("**What must go right**\n\n" + "\n".join(f"- {i}" for i in case.get("what_must_go_right") or ["Not stated"]))
+        y.markdown("**What could break it**\n\n" + "\n".join(f"- {i}" for i in case.get("what_could_break_it") or ["Not stated"]))
+        st.caption("A judgement about the business, not a forecast. Most candidates do not become multibaggers.")
+    if a.get("thesis"):
+        st.write(a["thesis"])
+    x, y = st.columns(2)
+    x.markdown("**Reasons for**\n\n" + "\n".join(f"- {i}" for i in a["reasons_for"]))
+    y.markdown("**Reasons against**\n\n" + "\n".join(f"- {i}" for i in a["reasons_against"]))
+    st.markdown("**What would change this view**\n\n" + "\n".join(f"- {i}" for i in a["what_would_change_this_view"]))
+    if a.get("latest_results"):
+        L = a["latest_results"]
+        st.markdown(f"**Latest results ({L.get('period')})**: {L.get('headline')} [source]({L['source_url']})")
+    if a.get("concall"):
+        C = a["concall"]
+        st.markdown(f"**Concall {C.get('quarter') or ''}** ({C.get('source_type') or 'written report'}) "
+                    f"[source]({C['source_url']})\n\n" + "\n".join(f"- {i}" for i in C.get("highlights") or [])
+                    + (f"\n\nKey takeaway: {C['key_takeaway']}" if C.get("key_takeaway") else ""))
+    if a.get("news"):
+        st.markdown("**News**\n\n" + "\n".join(
+            f"- {n.get('date') or ''}: {n['headline']} ({n.get('impact') or ''}) [source]({n['source_url']})" for n in a["news"]))
+    st.markdown("**Could not find or confirm**\n\n" + "\n".join(f"- {i}" for i in a["data_gaps"] or ["Nothing listed"]))
+
+
+if page == "Ask the AI":
+    from stockintel import ai, watch
+    st.title("Ask the AI about a company")
+    st.caption("Type any NSE or BSE company. The AI gets the stored price facts, researches the business on the web "
+               "and answers: for a company you own, buy more / hold / book partial profit / reduce / exit; for one "
+               "you do not own, buy / buy on dips / keep on eye / avoid. " + AI_LIMITS)
+    query = st.text_input("Company name, NSE symbol or BSE code", placeholder="for example: Tata Power, or HAL")
+    question = st.text_input("Your question about it (optional)", placeholder="for example: is the order book growing?")
+    saved = watch.load_all()
+    if query.strip():
+        matches = watch.find_company(query)
+        if not len(matches):
+            st.warning("No listed company matches that. Try the NSE symbol or part of the name.")
+        else:
+            label = lambda i: (f"{matches.at[i, 'company_name']} ({watch.key_of(matches.loc[i].to_dict())})"
+                               + (f", {matches.at[i, 'industry']}" if isinstance(matches.at[i, 'industry'], str) else ""))
+            choice = st.selectbox("Which company", list(matches.index), format_func=label)
+            row = matches.loc[choice].to_dict()
+            if row.get("screening_status") != "Screened":
+                st.info(f"The app did not score this stock on the chart: {row.get('screening_status')}.")
+            df, _, _ = load_review()
+            mine = df[df["isin"] == row.get("isin")]
+            key = mine["supplied_symbol"].iloc[0] if len(mine) else watch.key_of(row)
+            earlier = saved.get(key) or (ai.load_all().get(key) if len(mine) else None)
+            if st.button("Research this company now (takes a few minutes)", type="primary"):
+                with st.spinner("The AI is reading results, the concall, order book and news on the web..."):
+                    answer = watch.research_row(row, question.strip() or None)
+                if answer["status"] != "ok":
+                    st.error(answer["status"])
+                else:
+                    render_answer(answer)
+            elif earlier:
+                st.caption(f"Saved answer from {earlier.get('reviewed_on')}. Press the button for a fresh one.")
+                render_answer(earlier)
+    if saved:
+        st.subheader("Earlier answers")
+        st.dataframe(pd.DataFrame([{"Company": a.get("company_name"), "Symbol": k, "Answer": a["action"],
+                                    "Confidence": a["confidence"], "Asked on": a.get("reviewed_on"),
+                                    "Conclusion": (a.get("final_view") or {}).get("conclusion") or a["summary"]}
+                                   for k, a in saved.items()]).sort_values("Asked on", ascending=False),
+                     hide_index=True, width="stretch", column_config={"Conclusion": st.column_config.TextColumn(width="large")})
+    st.stop()
+
+if page == "Keep on Eye":
+    import json as _json
+    from stockintel import watch
+    st.title("Keep on Eye")
+    eye = _json.loads(watch.EYE_FILE.read_text(encoding="utf-8")) if watch.EYE_FILE.exists() else None
+    st.caption("Stocks you do not own where the chart timing looks good and the AI then researched the business: growth, "
+               "valuation, order book, risks and whether there is a multibagger case. These are candidates to research "
+               "further, not predictions: most candidates do not become multibaggers. " + AI_LIMITS)
+    if not eye:
+        st.warning("No list yet. Run: python -m stockintel keep-on-eye")
+        st.stop()
+    answers = watch.load_all()
+    t = watch.keep_on_eye_table(eye, answers)
+    st.caption(f"Built {eye['built_on']} from the market scan of {eye['scan_date']}: {eye['shortlisted']} shortlisted, "
+               f"{eye['researched']} researched. Refresh: python -m stockintel keep-on-eye")
+    with st.expander("How this list is chosen, and what it cannot see"):
+        st.write(eye["criteria"])
+    if not len(t):
+        st.warning("The shortlist was built but no company was researched successfully. Run keep-on-eye again.")
+        st.stop()
+    good = t[t["verdict"] != "AVOID"]
+    a, b, c, d = st.columns(4)
+    a.metric("Buy", int((t["verdict"] == "BUY").sum()))
+    b.metric("Buy on dips", int((t["verdict"] == "BUY ON DIPS").sum()))
+    c.metric("Keep on eye", int((t["verdict"] == "KEEP ON EYE").sum()))
+    d.metric("Checked and rejected", int((t["verdict"] == "AVOID").sum()))
+    show = t[["rank", "company_name", "industry", "verdict", "confidence", "multibagger_potential", "valuation",
+              "timing", "close", "technical_score", "conclusion"]]
+    show.columns = ["Rank", "Company", "Industry", "AI verdict", "Confidence", "Multibagger case", "Valuation",
+                    "Why the timing looks good", "Close", "Tech score", "Conclusion"]
+    st.dataframe(show, hide_index=True, width="stretch", column_config={
+        **two_decimals(show), "Conclusion": st.column_config.TextColumn(width="large")})
+    st.subheader("Full research on each")
+    for r in t.to_dict("records"):
+        with st.expander(f"{r['rank']}. {r['company_name']}  |  {r['verdict']}  |  multibagger case "
+                         f"{r['multibagger_potential']}  |  valuation {r['valuation']}"):
+            st.markdown(f"**Why the timing looks good:** {r['timing']}")
+            render_answer(answers[r["symbol"]])
+    st.stop()
+
+if page == "AI Portfolio Review":
+    from stockintel import ai
+    st.title("AI Portfolio Review")
+    df, s, _ = load_review()
+    reviews = {k: v for k, v in ai.load_all().items() if k in set(df["supplied_symbol"])}
+    port = ai.load_portfolio_review()
+    st.caption("What the AI would do with each holding, and its conclusion, order book and future growth for each. "
+               "Built from public web pages and the stored prices. It is an opinion: it can be wrong or out of date, "
+               "management guidance is a statement and not a fact, no call recording was listened to, nothing is "
+               "guaranteed and no order is placed. Refresh: python -m stockintel ai-review")
+    if not reviews:
+        st.warning("No AI review yet. Run: python -m stockintel ai-review")
+        st.stop()
+    info = df.set_index("supplied_symbol")
+    names = info["company_name"].to_dict()
+    acts = ai.final_actions(reviews, port or {})
+    acts = {k: v for k, v in acts.items() if k in names}
+    by_symbol = {h["symbol"]: h for h in (port or {}).get("holdings", [])}
+    if port:
+        st.subheader("Overall")
+        st.write(port["overall"])
+        if port.get("concentration"):
+            st.write(port["concentration"])
+        a, b = st.columns(2)
+        a.markdown("**Strengths**\n\n" + "\n".join(f"- {x}" for x in port["strengths"]))
+        b.markdown("**Risks**\n\n" + "\n".join(f"- {x}" for x in port["risks"]))
+        a, b = st.columns(2)
+        a.markdown("**Add to these first, if you have new money**\n\n"
+                   + ("\n".join(f"{i}. {names.get(x, x)}" for i, x in enumerate(port["add_first"], 1)) or "None named"))
+        b.markdown("**Cut these first, if you need cash or want less risk**\n\n"
+                   + ("\n".join(f"{i}. {names.get(x, x)}" for i, x in enumerate(port["trim_first"], 1)) or "None named"))
+        st.caption(f"Portfolio review dated {port['reviewed_on']}, from {port['holdings_reviewed']} of "
+                   f"{port['holdings_total']} holdings' reviews.")
+    else:
+        st.info("No whole-portfolio review yet, so holdings are grouped by each stock's own AI action. "
+                "Run: python -m stockintel portfolio-ai-review")
+    st.subheader("What to do with each holding")
+    counts = [(name, syms) for name, syms in ai.grouped(acts) if syms]
+    for col, (name, syms) in zip(st.columns(len(counts)), counts):
+        col.metric(name.split(" (")[0], len(syms))
+    for name, syms in counts:
+        st.markdown(f"**{name}: {len(syms)}**")
+        tbl = pd.DataFrame([{
+            "Holding": names[k], "Sector": info.at[k, "sector"], "Weight %": info.at[k, "weight_pct"],
+            "Conviction rank": by_symbol.get(k, {}).get("conviction_rank"),
+            "Why": by_symbol.get(k, {}).get("reason") or reviews[k]["summary"],
+            "Stock's own AI view": reviews[k]["action"] if k in reviews else None,
+            "Chart-rule action": info.at[k, "recommended_action"]} for k in syms])
+        tbl = tbl.sort_values(["Conviction rank", "Weight %"], ascending=[True, False], na_position="last")
+        st.dataframe(tbl, hide_index=True, width="stretch", column_config={
+            "Weight %": st.column_config.NumberColumn(format="%.2f"), "Why": st.column_config.TextColumn(width="large")})
+    if port and port.get("watch_next"):
+        st.markdown("**Watch next**\n\n" + "\n".join(f"- {x}" for x in port["watch_next"]))
+    st.subheader("Conclusion, order book and future growth")
+    pick = st.selectbox("Holding", ["All holdings"] + sorted(reviews, key=lambda k: names.get(k, k)),
+                        format_func=lambda k: names.get(k, k))
+    old = []
+    for k in (sorted(reviews, key=lambda k: -info.at[k, "weight_pct"]) if pick == "All holdings" else [pick]):
+        v, f = reviews[k], reviews[k].get("final_view")
+        if not f:
+            old.append(names[k])
+            continue
+        with st.container(border=True):
+            st.markdown(f"#### {names[k]}  —  {acts.get(k, v['action'])}")
+            st.caption(f"{info.at[k, 'sector']} · {info.at[k, 'weight_pct']:.1f}% of portfolio · stock review "
+                       f"{v['reviewed_on']} ({v['confidence']} confidence)")
+            st.markdown(f"**Conclusion:** {f.get('conclusion') or v['summary']}")
+            for label, key in (("Order book", "order_book"), ("Future growth", "future_growth")):
+                url = f.get(f"{key}_source_url")
+                as_of = f" (as of {f['order_book_as_of']})" if key == "order_book" and f.get("order_book_as_of") and url else ""
+                st.markdown(f"**{label}{as_of}:** {f.get(key) or 'Not found'}" + (f" [source]({url})" if url else ""))
+    if old:
+        st.info("Reviewed before conclusion, order book and future growth were added; run ai-review again for: "
+                + ", ".join(old))
     st.stop()
 
 if page == "AI Suggestions":
@@ -134,13 +339,21 @@ if page == "Concalls and News":
             continue
         with st.expander(f"{names.get(k, k)}  |  {C.get('quarter') or 'quarter not stated'}  |  {C.get('date') or ''}",
                          expanded=pick != "All holdings"):
+            if C.get("key_takeaway"):
+                st.markdown(f"**Key takeaway:** {C['key_takeaway']}")
             st.markdown("\n".join(f"- {x}" for x in C.get("highlights") or []))
-            for label, key in (("Guidance", "guidance"), ("Order book", "order_book"), ("Risks mentioned", "risks_mentioned")):
+            for label, key in (("Guidance", "guidance"), ("Growth guidance", "growth_guidance"),
+                               ("Margin guidance", "margin_guidance"), ("Capex and expansion", "capex_expansion"),
+                               ("Order book", "order_book"), ("Risks mentioned", "risks_mentioned"), ("Key risk", "key_risk")):
                 if C.get(key):
                     st.markdown(f"**{label}:** {C[key]}")
-            st.markdown(f"[Open the source]({C['source_url']})")
+            st.markdown(f"Source: {C.get('source_type') or 'written report of the call'}. [Open the source]({C['source_url']})")
     if missing:
         st.info("No concall summary with a source was found for: " + ", ".join(missing))
+    st.caption("To analyse a transcript yourself: download the PDF from the company's investor page and run "
+               "python -m stockintel concall-review SYMBOL transcript.pdf. The website concalls.in does the same kind "
+               "of extraction (growth and margin guidance, capex, order book, key risk, key takeaway) from a PDF you "
+               "upload there; it is a tool, not a library of calls, so there is nothing on it for this app to read.")
     st.subheader("Latest results")
     res = pd.DataFrame([{"Holding": names.get(k, k), "Period": v["latest_results"].get("period"),
                          "Headline": v["latest_results"].get("headline"),

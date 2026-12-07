@@ -1,0 +1,168 @@
+{
+ "symbol": "LTTS",
+ "company_name": "L&T Technology Services Limited",
+ "stock_id": "INE010V01017",
+ "isin": "INE010V01017",
+ "industry": "Information Technology",
+ "reviewed_on": "2026-12-06",
+ "price_date": "2026-12-04",
+ "close_at_review": 4336.3,
+ "technical_score": 75.7,
+ "trend": "Uptrend",
+ "screening_status": "Screened",
+ "owned": false,
+ "question": null,
+ "status": "ok",
+ "action": "BUY ON DIPS",
+ "confidence": "Medium",
+ "summary": "LTTS is a cash-rich, high-return engineering services business whose growth and margins are recovering: Q2 FY27 revenue rose 12.1% in rupees and EBIT margin reached 16.3%. But constant-currency growth was only 4.8%, a wage hike will trim Q3 margins, and the stock has already risen about 32% in six months to roughly 33 times earnings. The business is worth owning, but not at a price 12% above its 50-day average; wait for a pullback towards 3,900-4,050.",
+ "thesis": "LTTS is one of India's largest pure-play engineering R&D services companies, backed by L&T (73.51% promoter holding), with ROCE of 26.7%, ROE of 21.5% and about Rs 4,197 crore of cash and investments against Rs 558 crore of borrowings. Large-deal wins are healthy (USD 203 million in Q2 FY27, more than half AI-led), the low-margin Smart World business has been divested, and EBIT margin is up 220 bps year on year. The catch is that underlying growth is still mid-single-digit in constant currency: much of the 12% rupee growth comes from rupee depreciation, European auto is muted and the Tech segment is soft. At about 33 times earnings, in line with peers, the price already assumes management's 13-15% growth aspiration is delivered. That makes it a good business to buy on weakness, not one to chase after a 24% three-month run.",
+ "reasons_for": [
+  "Q2 FY27 revenue was Rs 3,040 crore, up 12.1% YoY and 3.4% QoQ; EBIT margin was 16.3%, up 60 bps QoQ and 220 bps YoY.",
+  "Large-deal TCV was USD 203 million in Q2 FY27, including one USD 75 million deal, with over 50% AI-led; management says backlog and pipeline are both up year on year.",
+  "Sustainability, now 38% of revenue with a 29.5% segment margin, grew 13.4% YoY, its strongest growth in six quarters.",
+  "The balance sheet is strong: cash and investments of Rs 4,197 crore, first-half free cash flow at 108% of net income, ROCE 26.7%, and an interim dividend of Rs 20 per share.",
+  "Management said H2 FY27 will be better than H1, both YoY and QoQ.",
+  "The chart supports the story: uptrend, price above the 50- and 200-day averages, a recent golden cross, and a 3x-volume up day on 30 Nov 2026.",
+  "P/E of 33.0 is slightly below the peer median of 34.5 shown on Screener (Tata Technologies 43.9, Cyient 36.0, Tata Elxsi 33.0, KPIT 24.3)."
+ ],
+ "reasons_against": [
+  "Constant-currency USD revenue growth was only 4.8% YoY; the 12.1% rupee growth is flattered by rupee depreciation (realised rate Rs 95.9 per USD).",
+  "The 66.8% jump in net profit includes a one-time Rs 165 crore gain from the Smart World divestment; excluding it, profit is about Rs 383 crore (my calculation, not a reported figure).",
+  "Wage hikes take effect in Q3 and management expects them to cut margins by 50-80 bps.",
+  "Tech is soft: a significant MedTech programme ramped down, Q3 is expected to be muted, and recovery is more likely in Q4.",
+  "European auto is muted, and auto is about half of Mobility revenue; management expects growth to return only in 9-12 months.",
+  "Three-year compounded profit growth is only 6% (sales 11%), which is thin for a 33x multiple.",
+  "The price is about 12% above the 50-day average and 23% above the 200-day average after a 32.5% six-month rise.",
+  "An undated analyst consensus target of about Rs 3,778 (MarketScreener, seen in a search summary) sits below the current price."
+ ],
+ "what_would_change_this_view": [
+  "Upgrade to BUY: constant-currency growth moving to high single or double digits YoY in Q3/Q4 FY27 while EBIT margin holds near 16% after the wage hike.",
+  "Upgrade to BUY: a pullback to roughly 3,900-4,050 with the uptrend intact, or a decisive high-volume breakout from the flat base backed by a strong Q3 result.",
+  "Downgrade to KEEP ON EYE or AVOID: H2 FY27 not proving stronger than H1 as management indicated, large-deal TCV falling well below USD 200 million a quarter, or EBIT margin slipping back below 15%.",
+  "Downgrade: a large, expensive acquisition that dilutes returns, or a further deterioration in European auto or MedTech."
+ ],
+ "sector_view": "Engineering R&D services is recovering unevenly. From LTTS's own commentary, clients are moving AI programmes from pilots to funded work, and plant engineering, energy and data-centre demand is strong; European auto remains weak and telecom/MedTech spending is patchy. Rupee depreciation is lifting reported rupee growth across the sector. Listed peers trade at 24-44 times earnings, so the sector is not cheap and results need to deliver.",
+ "data_gaps": [
+  "The official call transcript on BSE returned HTTP 403 and Alpha Spread was also blocked; concall details come from a written report (GuruFocus highlights on Yahoo Finance), not the transcript.",
+  "The four news items marked as read from a search summary (Nokia deal, USD 75 million deal article, 30 Nov price move, PL target) were not opened; the Nokia deal value is unknown.",
+  "The stock's own historical P/E range or median was not found on a page I read.",
+  "The order backlog is not quantified by the company; only quarterly large-deal TCV is disclosed.",
+  "Promoter pledge status is not shown on Screener; the exchange shareholding filing was not checked.",
+  "No explanation was found for the 3x-volume surge on 30 Nov 2026.",
+  "Screener shows other income of Rs 200 crore and a 20% tax rate for Sep 2026, while the call report shows other income of Rs 17 crore and a 26% tax rate; this is probably the classification of the SWC gain, but I did not reconcile it against the financial statements.",
+  "No brokerage reports dated after the Q2 result were found; the consensus target of about Rs 3,778 is undated.",
+  "No capex figure and no formal FY27 revenue guidance were found."
+ ],
+ "latest_results": {
+  "period": "Q2 FY27 (quarter ended 30 September 2026)",
+  "headline": "Revenue Rs 30,404 million, up 12.1% YoY; net profit Rs 5,482 million, up 66.8% YoY including a one-time Rs 1,650 million gain from the SWC divestment; large-deal TCV over USD 200 million; interim dividend Rs 20 per share.",
+  "revenue_growth_yoy": "12.1% in rupees (3.4% QoQ); USD revenue of $317 million was up 4.8% YoY and 2.7% QoQ in constant currency.",
+  "profit_growth_yoy": "66.8% reported (53.7% QoQ), inflated by the one-time Rs 1,650 million SWC gain. Excluding it, net profit is about Rs 3,832 million, roughly 16-17% above the Rs 329 crore Screener shows for Sep 2025 (my calculation; Sep 2025 may not be on the same continuing-operations basis).",
+  "margin_comment": "EBIT margin was 16.3%, up 60 bps QoQ and 220 bps YoY, with gross margins improving in all segments. Wage hikes in Q3 are expected to cost 50-80 bps.",
+  "source_url": "https://www.ltts.com/press-release/Q2FY27-results"
+ },
+ "concall": {
+  "quarter": "Q2 FY27",
+  "date": "2026-10-19",
+  "source_type": "Written report of the call",
+  "highlights": [
+   "Large-deal TCV was USD 203 million, over 50% AI-led, with Sustainability nearly half of the wins; backlog and pipeline are both up year on year.",
+   "AI (Engineering Intelligence) revenue was about 9.5% of the quarter, roughly USD 120 million annualised; over 16,000 engineers have been upskilled in AI.",
+   "Mobility grew 2.3% QoQ with a 16.9% margin; European auto is muted and expected to stay steady for 6-9 months, with growth returning in 9-12 months.",
+   "Sustainability grew 13.4% YoY and 4.9% QoQ, with a 29.5% margin, and is now 38% of revenue.",
+   "Tech was soft with a 12% margin: a significant MedTech programme ramped down, Q3 is expected to be muted and recovery is more likely in Q4.",
+   "SWC divestment completed, giving a one-time Rs 165 crore gain; reporting is now on continuing operations only.",
+   "Cash and investments were Rs 4,197 crore; first-half free cash flow was Rs 790 crore (108% of net income); DSO was 78 days.",
+   "Headcount was 24,035, attrition 14.7%, offshore mix 55.9% and fixed-price mix 35.6%."
+  ],
+  "growth_guidance": "Management gave no formal quarterly or annual guidance. The CEO said H2 FY27 will be better than H1, both YoY and QoQ. The stated medium-term aspiration is a 13-15% revenue CAGR over the next three to five years.",
+  "margin_guidance": "Management expects near-term EBIT margin around mid-16% after absorbing Q3 wage hikes (a 50-80 bps headwind). The medium-term aspiration is 16-17% EBIT margin. Tax rate is guided at 26-26.5%.",
+  "capex_expansion": "No capex or capacity figures in the report I read. A dedicated offshore development centre in India for Nokia was announced separately on 26 Oct 2026.",
+  "order_book": "Large-deal TCV of USD 203 million in Q2 FY27. Management said backlog and pipeline rose year on year but did not quantify the backlog.",
+  "key_risk": "Muted European auto, soft Tech/MedTech in Q3 and the wage-hike margin hit; management also flagged the Middle East situation as a potential risk with minimal current exposure.",
+  "key_takeaway": "Margins reached the mid-16% goal ahead of schedule and deal wins are healthy, but the growth acceleration is still a management expectation for H2, not yet in the numbers.",
+  "source_url": "https://finance.yahoo.com/markets/stocks/articles/l-t-technology-services-ltd-010129826.html"
+ },
+ "news": [
+  {
+   "date": "2026-10-19",
+   "type": "Results",
+   "headline": "LTTS reports 12.1% YoY revenue growth and 66.8% net profit growth in Q2 FY27; interim dividend of Rs 20 per share",
+   "impact": "Positive: margins up 220 bps YoY and deal wins over USD 200 million, though profit is boosted by a one-time Rs 165 crore gain and constant-currency growth is only 4.8%.",
+   "source_name": "LTTS press release",
+   "source_url": "https://www.ltts.com/press-release/Q2FY27-results"
+  },
+  {
+   "date": "2026-10-19",
+   "type": "Divestment",
+   "headline": "Smart World (SWC) business divestment completed; one-time gain of Rs 165 crore, reporting now on continuing operations",
+   "impact": "Positive: removes a lower-quality business and helps the margin profile, but the gain is non-recurring.",
+   "source_name": "Yahoo Finance (GuruFocus call highlights)",
+   "source_url": "https://finance.yahoo.com/markets/stocks/articles/l-t-technology-services-ltd-010129826.html"
+  },
+  {
+   "date": "2026-10-26",
+   "type": "Deal win",
+   "headline": "LTTS and Nokia sign a five-year engineering and R&D deal in India with a dedicated offshore development centre",
+   "impact": "Positive: multi-year visibility for the soft Tech segment; the deal value was not in what I read. Read from a search summary, page not opened.",
+   "source_name": "LTTS press release",
+   "source_url": "https://www.ltts.com/press-release/nokia-forge-engineering-collaboration"
+  },
+  {
+   "date": "2026-08-19",
+   "type": "Deal win",
+   "headline": "LTTS wins a five-year deal worth over USD 75 million from a global technology enterprise",
+   "impact": "Positive: the largest deal of the quarter, AI-led, and confirmed in the Q2 press release. Article read from a search summary, page not opened.",
+   "source_name": "Business Standard",
+   "source_url": "https://www.business-standard.com/companies/news/l-t-technology-services-wins-75-million-plus-deal-from-global-tech-firm-126081900133_1.html"
+  },
+  {
+   "date": "2026-11-30",
+   "type": "Price action",
+   "headline": "LTTS surges about 5% intraday to Rs 4,450 on heavy volume; no company announcement identified",
+   "impact": "Neutral: a strong technical signal, but with no news trigger found it does not change the business view. Read from a search summary, page not opened.",
+   "source_name": "MarketsMojo",
+   "source_url": "https://www.marketsmojo.com/news/stocks-in-action/lt-technology-services-ltd-hits-intraday-high-with-52-surge-on-30-nov-2026-4279157"
+  },
+  {
+   "date": "2026-07-15",
+   "type": "Brokerage view",
+   "headline": "Prabhudas Lilladher keeps a neutral stance on LTTS with a revised target of Rs 3,350",
+   "impact": "Negative: the target is well below the current price, though it predates the Q2 result and the rally. Read from a search summary, page not opened.",
+   "source_name": "Alice Blue",
+   "source_url": "https://aliceblueonline.com/news/ltts-share-price-target-2026-pl-maintains-rating-at-3,350-mark"
+  }
+ ],
+ "final_view": {
+  "conclusion": "Do not buy at the current price; buy on dips towards 3,900-4,050 (near the 50-day average), starting with a small share of the portfolio and adding only if Q3 confirms the trend. The main reason is a cash-rich, high-return engineering services business with recovering margins and steady large-deal wins. The main risk is that constant-currency growth is only about 5% while the stock trades at about 33 times earnings after a 32% six-month rise. Watch the Q3 FY27 result (expected in January 2027) for constant-currency growth, the margin after wage hikes and large-deal TCV.",
+  "order_book_as_of": "2026-09-30 (Q2 FY27, reported 2026-10-19)",
+  "order_book": "Not applicable in the classic sense: LTTS reports large-deal TCV, not an order book. Large-deal TCV was USD 203 million in Q2 FY27 (over 50% AI-led), against quarterly revenue of USD 317 million; the sources do not compare it with annual revenue. Management said backlog was up year on year but gave no figure.",
+  "order_book_source_url": "https://finance.yahoo.com/markets/stocks/articles/l-t-technology-services-ltd-010129826.html",
+  "future_growth": "Management's stated aspiration is a 13-15% revenue CAGR and 16-17% EBIT margin over the next three to five years, with H2 FY27 expected to be stronger than H1; there is no formal annual guidance. AI-led work (about USD 120 million annualised), Sustainability and long-tenure large deals are the stated drivers. What could stop it: prolonged weakness in European auto, delay in the MedTech follow-on, wage inflation, clients using AI productivity to cut engineering budgets, and currency reversal. This is management's statement, not a fact, and current constant-currency growth of 4.8% is well below the aspiration.",
+  "future_growth_source_url": "https://www.ltts.com/press-release/Q2FY27-results"
+ },
+ "valuation": {
+  "view": "Fair",
+  "detail": "Screener shows a P/E of 33.0 at Rs 4,336 (market cap Rs 46,006 crore), against a peer median of 34.5: Tata Technologies 43.9, Coforge 43.3, Cyient 36.0, Tata Elxsi 33.0, Sasken 32.8, KPIT 24.3. On the Q2 annualised EPS of Rs 143.12 quoted on the call, the multiple is about 30x (my calculation). It is in line with peers, but full for a business growing about 5% in constant currency with 6% three-year profit CAGR. I did not find the stock's own historical median P/E on a page I read, so the comparison with its history is missing.",
+  "source_url": "https://www.screener.in/company/LTTS/consolidated/"
+ },
+ "multibagger_case": {
+  "potential": "Low",
+  "why": "The quality boxes are ticked: ROCE of 26.7%, net cash, an L&T parent with no pledge shown, steady dividends and a long runway in outsourced engineering and AI-led work. But at a Rs 46,000 crore market cap and about 33x earnings, even management's own 13-15% CAGR aspiration only roughly doubles revenue in five years, and the multiple leaves little room to expand. A steady compounder is plausible; a several-fold return would need growth well above what the company itself is aiming for. This is a judgement, not a forecast.",
+  "what_must_go_right": [
+   "Constant-currency growth accelerates from about 5% to the 13-15% management aspires to, and stays there for years.",
+   "EBIT margin holds or expands in the 16-17% band despite wage inflation.",
+   "AI-led engineering work adds revenue instead of deflating billing.",
+   "European auto and MedTech recover as management expects.",
+   "Acquisitions such as Intelliswift earn their cost and cash keeps converting above 100% of profit."
+  ],
+  "what_could_break_it": [
+   "AI productivity gains passed to clients shrink billable engineering effort faster than new work arrives.",
+   "A prolonged global R&D spending slowdown, especially in auto and telecom.",
+   "Client concentration or the ramp-down of a large programme, as just seen in MedTech.",
+   "Overpaying for acquisitions with the cash pile.",
+   "A de-rating of the sector multiple if growth stays in mid single digits."
+  ]
+ }
+}

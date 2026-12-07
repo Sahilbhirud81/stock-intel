@@ -1,0 +1,168 @@
+{
+ "symbol": "TATAPOWER",
+ "company_name": "Tata Power Company Limited",
+ "stock_id": "INE245A01021",
+ "isin": "INE245A01021",
+ "industry": "Power",
+ "reviewed_on": "2026-12-07",
+ "price_date": "2026-12-04",
+ "close_at_review": 323.0,
+ "technical_score": 3.8,
+ "trend": "Downtrend",
+ "screening_status": "Screened",
+ "owned": false,
+ "question": "Is the renewable capacity growing and is the debt a worry?",
+ "status": "ok",
+ "action": "KEEP ON EYE",
+ "confidence": "Medium",
+ "summary": "Renewable capacity is growing, but slower than management promised: 7.2 GW of utility-scale solar and wind is operating with 4.9 GW under construction, yet only 645 MW was added in H1 FY27 against a full-year target of 2.5 GW. Debt is a real but manageable worry: net debt is Rs 62,681 crore (net debt to equity 1.27, roughly 3.7 times annualised H1 EBITDA by my calculation), ratings are AA+ stable, and capex of about Rs 25,000 crore a year means debt will keep rising. An unprovided Singapore arbitration claim of about USD 650-700 million sits on top. The business is sound and the valuation is fair, but the chart is in a downtrend near its 52-week low and three events are due within weeks, so this is one to watch rather than buy today.",
+ "thesis": "Tata Power is a diversified utility with regulated distribution and transmission, thermal, renewables, rooftop solar and solar manufacturing, and Q2 FY27 profit was a record. The reason not to buy yet is that the growth story depends on heavy debt-funded capex earning about 10% return on capital, renewable commissioning is running behind, and curtailment is rising. Mundra's earnings rest on a temporary government direction that runs only to 31 December 2026. The Kleros award could cost about 16% of net worth if the appeal fails. At about 24 times earnings the price is fair, not cheap enough to pay for those open risks while the trend is still down.",
+ "reasons_for": [
+  "Record Q2 FY27 reported PAT of Rs 1,652 crore, up 33% YoY, on revenue of Rs 19,886 crore, up 26% (company release).",
+  "Profit is broad-based: transmission and distribution EBITDA rose 24% and renewables EBITDA 10% YoY (written reports of the company presentation).",
+  "Visible pipeline: 4.9 GW of renewables plus 696 MWh of battery storage under construction, and two pumped hydro projects (Bhivpuri 1,000 MW, Shirwata 1,800 MW).",
+  "Credit ratings of AA+ stable from the four domestic agencies and cash of Rs 11,165 crore (written report of the company presentation).",
+  "Valuation is in line with peers: P/E of 24.2 against a Screener peer median of 24.2, well below JSW Energy (38.1) and Adani Green (101.8).",
+  "Price is down about 21% in six months and RSI is near 36, so much of the bad news may already be in the price."
+ ],
+ "reasons_against": [
+  "Renewable additions are behind: 645 MW of utility-scale capacity in H1 FY27 against a 2.5 GW FY27 target; management admitted missing its Q1 and Q2 targets.",
+  "Curtailment of renewable output rose to about 11% in Q2 from 8.8% in Q1.",
+  "EBITDA grew only 5% YoY against 26% revenue growth, so margin fell to about 21% from about 26% (my calculation from company figures).",
+  "Net debt of Rs 62,681 crore and net debt to equity of 1.27, with about Rs 25,000 crore of annual capex planned through FY30, mostly debt-funded.",
+  "Kleros arbitration: exposure of about USD 650-700 million (about Rs 6,600 crore, roughly 16% of net worth per CLSA), with no provision made; a Singapore court has authorised seizure of shares in two Singapore subsidiaries.",
+  "Mundra runs under a Section 11 direction that expires on 31 December 2026; the supplementary PPA is signed only with Gujarat and awaits CERC approval.",
+  "No new third-party utility-scale solar EPC orders in the quarter; the third-party rooftop order book fell to Rs 501 crore.",
+  "Return on capital is modest (ROCE 10.5%, ROE 10.2%) and regulatory assets of about Rs 8,310 crore are up 28% YoY."
+ ],
+ "what_would_change_this_view": [
+  "Becomes a BUY if the Mundra supplementary PPA is approved by CERC and signed by most of the five states, and Q3 FY27 results (expected around February 2027) show renewable commissioning catching up to the 2.5 GW target.",
+  "A clear outcome or settlement in the Kleros appeal (hearing listed for 19 January 2027) that the balance sheet absorbs without an equity raise.",
+  "Price confirmation: the stock holding above the 52-week low of 319 and closing back above the 50 DMA (about 346); if bought then, keep it to a modest share of the portfolio.",
+  "Turns to AVOID if Section 11 lapses with no PPA in place, if the Kleros liability crystallises alongside a ratings downgrade, or if net debt to equity moves well above 1.5 without matching EBITDA growth."
+ ],
+ "sector_view": "Power demand was strong in Q2 FY27 on a weak monsoon, according to management, and the government has kept imported-coal plants running under emergency directions, which supports thermal and distribution earnings. Renewables face transmission bottlenecks and rising curtailment across the industry, and CLSA says power stocks had run ahead of fundamentals on retail flows. Storage and pumped hydro tenders are the emerging growth area.",
+ "data_gaps": [
+  "The official Q2 FY27 transcript and the investor presentation PDFs on tatapower.com did not open as readable text; the concall section relies on Investing.com's transcript write-up and other written reports.",
+  "The Rs 501 crore rooftop order book figure, the SJVN award details and the August Kleros ruling come from search-result excerpts of the cited pages, not from a full read of those pages.",
+  "Net debt, net debt to equity and FY2030 targets come from a written report of the presentation (Investing.com), not the presentation itself; net debt to EBITDA is my own calculation.",
+  "No current total third-party EPC order book figure was found.",
+  "Tata Power's own historical P/E range was not found; EV/EBITDA was not found on a page I read.",
+  "Promoter holding is 46.86% and unchanged (Screener); promoter pledge status was not found.",
+  "Whether the Mundra Section 11 direction is extended beyond 31 December 2026 was not found.",
+  "Sources differ on some Q2 figures (revenue of Rs 19,886 crore vs statutory Rs 19,636 crore; EBITDA growth of 5% vs 11-13% on other definitions); I used the company release."
+ ],
+ "latest_results": {
+  "period": "Q2 FY27 (quarter ended 30 September 2026), announced 11 November 2026",
+  "headline": "Highest-ever quarterly PAT of Rs 1,652 crore; revenue Rs 19,886 crore; EBITDA Rs 4,245 crore. H1 FY27 PAT Rs 3,053 crore, up 22%.",
+  "revenue_growth_yoy": "+26% (Rs 19,886 crore vs Rs 15,769 crore); Screener shows statutory sales of Rs 19,636 crore",
+  "profit_growth_yoy": "+33% reported PAT (Rs 1,652 crore vs Rs 1,245 crore); +22% before exceptional items (Rs 1,521 crore) per the company release",
+  "margin_comment": "EBITDA rose only 5% against 26% revenue growth, so EBITDA margin fell to about 21.3% from about 25.6% (my calculation). The prior-year quarter included a Rs 267 crore pre-tax regulatory one-off, written reports say third-party EPC reduced EBITDA by Rs 193 crore, and there was a Rs 96 crore impairment on the Georgia asset.",
+  "source_url": "https://www.tatapower.com/news-and-media/media-releases/tata-power-delivers-highest-ever-quarterly-profit-driven-by-broad-based-growth-across-businesses"
+ },
+ "concall": {
+  "quarter": "Q2 FY27",
+  "date": "2026-11-11",
+  "source_type": "Written report of the call",
+  "highlights": [
+   "Management reaffirmed the FY27 renewable addition target of 2.5 GW despite missing Q1 and Q2 targets, and said delayed evacuation lines are expected around December-January.",
+   "Curtailment was 8.8% in Q1 and 11% in Q2; the CFO expects it to ease as transmission connectivity and battery storage come in.",
+   "H1 capex was about Rs 10,000 crore, of which about Rs 6,000 crore went to renewables; FY27 capex guidance is about Rs 25,000 crore.",
+   "The Mundra supplementary PPA is signed with Gujarat and filed with CERC; two of the other four states are at an advanced stage and management expects most to conclude by 31 December.",
+   "The board approved the 1,800 MW Shirwata pumped hydro project at Rs 11,871 crore, funded 75% debt and 25% equity, with commissioning in calendar 2031; Bhivpuri is expected in H1 calendar 2029.",
+   "On Kleros, the appeal is listed for 19 January 2027; management said it has a strong case and has made no provision.",
+   "Coal JV profit was about Rs 400 crore in Q2 and is expected at similar levels for two more quarters.",
+   "Distribution regulatory assets are Rs 83.1 billion, up 28% YoY; tariff and true-up orders are awaited."
+  ],
+  "growth_guidance": "Management guided to 2.5 GW of renewable additions in FY27 and a stronger H2 than H1. It said the full-year renewable generation EBITDA run-rate should be a little more than double the H1 figure of Rs 2,231 crore. FY2030 targets were not discussed on the call.",
+  "margin_guidance": "No explicit margin guidance found. Management expects curtailment to ease and newer plants to contribute fully from the next quarter.",
+  "capex_expansion": "About Rs 25,000 crore of capex in FY27 (about Rs 10,000 crore done in H1). Shirwata pumped hydro 1,800 MW at Rs 11,871 crore by 2031; Bhivpuri 1,000 MW in H1 calendar 2029; a 10 GW ingot and wafer plant by March 2028.",
+  "order_book": "Third-party EPC and rooftop order book was not discussed on the call. Under construction: 4.9 GW of renewables plus 696 MWh of battery storage (company release).",
+  "key_risk": "The Kleros arbitration (about USD 650 million, unprovided) and Mundra's dependence on the Section 11 direction and unsigned supplementary PPAs; management gave no commitment on running the plant if Section 11 is not extended beyond 31 December.",
+  "key_takeaway": "Profit is at a record but growth execution is behind plan; the second half must deliver nearly three-quarters of the year's renewable additions while two legal and regulatory overhangs are resolved.",
+  "source_url": "https://www.investing.com/news/transcripts/earnings-call-transcript-tata-power-posts-record-q2-fy2027-profit-as-growth-accelerates-93CH-5018875"
+ },
+ "news": [
+  {
+   "date": "2026-12-03",
+   "type": "Contract award",
+   "headline": "Letter of Award from SJVN for 330 MW / 2,640 MWh of pumped storage services from the Bhivpuri project, 40-year term, annual fixed charge of about Rs 384 crore",
+   "impact": "Positive: 654 MW of the 1,000 MW Bhivpuri capacity is now awarded, but the agreement is still to be signed and revenue starts only after commissioning around 2029.",
+   "source_name": "Business Today",
+   "source_url": "https://businesstoday.in/markets/stocks/story/tata-power-secures-330-mw-energy-storage-award-from-sjvn-check-stock-reaction-571013-2026-12-03"
+  },
+  {
+   "date": "2026-11-27",
+   "type": "Brokerage action",
+   "headline": "CLSA cuts target to Rs 351 from Rs 415, keeps Hold, citing delayed renewable additions, curtailment risk and the arbitration liability",
+   "impact": "Negative: confirms the market's concerns on execution and puts adverse arbitration exposure at about USD 700 million, roughly 16% of net worth.",
+   "source_name": "Business Today",
+   "source_url": "https://www.businesstoday.in/markets/stocks/story/tata-power-share-price-why-clsa-cut-target-on-tata-stock-569815-2026-11-27"
+  },
+  {
+   "date": "2026-11-11",
+   "type": "Results",
+   "headline": "Q2 FY27: record PAT of Rs 1,652 crore, up 33%; revenue up 26%; EBITDA up 5%; Shirwata pumped hydro approved",
+   "impact": "Positive on profit, but neutral overall because EBITDA growth was weak and capacity additions lagged.",
+   "source_name": "Tata Power media release",
+   "source_url": "https://www.tatapower.com/news-and-media/media-releases/tata-power-delivers-highest-ever-quarterly-profit-driven-by-broad-based-growth-across-businesses"
+  },
+  {
+   "date": "2026-11-06",
+   "type": "Legal",
+   "headline": "Kleros says a Singapore court granted enforcement orders to seize and sell Tata Power's shares in two Singapore subsidiaries; it claims the debt exceeds USD 650 million",
+   "impact": "Negative: enforcement has begun on an unprovided liability. This is Kleros's own release; on the call management disputed the share-holding claim and said it would contest.",
+   "source_name": "UNI / PRNewswire (issued by Kleros Capital Partners)",
+   "source_url": "https://www.uniindia.com/prnewswire/singapore-court-grants-enforcement-orders-authorising-the-seizure-and-sale-of-tata-powers-shares-in/237449"
+  },
+  {
+   "date": "2026-09-26",
+   "type": "Regulatory",
+   "headline": "Ministry of Power extends the Section 11 direction for the 4,150 MW Mundra plant to 31 December 2026",
+   "impact": "Neutral: keeps Mundra running with fuel cost pass-through for now, but there is no long-term tariff framework after December.",
+   "source_name": "Discovery Alert",
+   "source_url": "https://discoveryalert.com/news/tata-power-mundra-extension-september-2026/"
+  },
+  {
+   "date": "2026-08-26",
+   "type": "Legal",
+   "headline": "Singapore International Commercial Court dismisses Tata Power's challenge to the USD 490.32 million Kleros arbitral award",
+   "impact": "Negative: the award stands plus interest; the company has appealed, with a hearing on 19 January 2027.",
+   "source_name": "Bar and Bench",
+   "source_url": "https://www.barandbench.com/news/litigation/singapore-court-rejects-tata-powers-challenge-to-490-million-arbitral-award"
+  }
+ ],
+ "final_view": {
+  "conclusion": "Do not buy yet; keep Tata Power on the watchlist. The business is sound and fairly priced, but renewable commissioning is behind target, debt is rising with capex, and the chart is still in a downtrend near its 52-week low. The main risk is the Kleros award of about USD 650-700 million together with Mundra's Section 11 cover ending on 31 December 2026. Watch the Mundra PPA outcome, the 19 January 2027 Kleros hearing and Q3 FY27 capacity additions; it becomes a buy if those go well and the price closes back above about 346.",
+  "order_book_as_of": "2026-09-30",
+  "order_book": "Third-party rooftop solar order book of Rs 501 crore at end of Q2 FY27, down from Rs 898 crore at end of Q4 FY26 per one written analysis. No new third-party utility-scale EPC orders were reported in the quarter. This is small against H1 FY27 revenue of Rs 38,784 crore (my comparison; the sources do not state a ratio). Most of the business is regulated or contracted generation and distribution, not order-book driven; the measure that matters more is 4.9 GW of renewables under construction.",
+  "order_book_source_url": "https://www.tatapower.com/stock-exchange-compliance/stock-exchange-intimation/2026/analysts-presentation-q2-financial-results-11-11-2026.pdf",
+  "future_growth": "Management targets for FY2030, as reported from its Q2 FY27 presentation, are total capacity above 30 GW (above 20 GW clean), revenue of Rs 1,00,000 crore, EBITDA of Rs 30,000 crore and PAT of Rs 10,000 crore (about 2x FY26). For FY27 it guides to 2.5 GW of renewable additions and about Rs 25,000 crore of capex. These are management statements, not facts. What could stop it: transmission delays and curtailment, the Kleros liability, Mundra's PPA resolution, slow recovery of regulatory assets, Chinese equipment export controls for the wafer plant, and leverage from debt-funded capex.",
+  "future_growth_source_url": "https://www.investing.com/news/company-news/tata-power-q2-fy27-slides-record-profit-clean-energy-expansion-accelerates-93CH-5018990"
+ },
+ "valuation": {
+  "view": "Fair",
+  "detail": "Screener (7 December 2026) shows a P/E of 24.2 at Rs 325, book value of Rs 130 per share (about 2.5x P/B, my calculation), ROCE of 10.5% and ROE of 10.2%. Peers: NTPC 10.6, CESC 10.7, Adani Power 20.9, Torrent Power 24.3, JSW Energy 38.1, Adani Green 101.8; the peer median shown is 24.2. So it is in line with private peers and at a large premium to NTPC, which is hard to call cheap at a 10% ROCE. The company's own historical P/E range was not available on the page. CLSA has a Hold with a target of Rs 351 (27 November 2026).",
+  "source_url": "https://www.screener.in/company/TATAPOWER/consolidated/"
+ },
+ "multibagger_case": {
+  "potential": "Low",
+  "why": "Management's own FY2030 target is roughly a doubling of PAT, which is good compounding but not a several-fold outcome. This is a capital-heavy, largely regulated utility earning about 10% on capital with net debt to equity of 1.27, so growth needs continuous borrowing. The Tata parentage and AA+ ratings support governance and funding, but an unprovided arbitration liability and execution slippage weigh against it. At 24 times earnings the price already assumes much of the FY2030 plan. This is a judgement, not a forecast.",
+  "what_must_go_right": [
+   "Renewable additions of about 2.5 GW a year delivered on time with curtailment falling.",
+   "Pumped hydro projects commissioned on budget in 2029 and 2031.",
+   "Mundra placed on a permanent cost pass-through PPA across all five states.",
+   "Regulatory assets in Delhi and Odisha recovered through tariff orders.",
+   "New distribution wins, such as possible UP discom privatisation, at sensible terms.",
+   "Return on capital rising above the current 10% as new assets mature."
+  ],
+  "what_could_break_it": [
+   "The Kleros award becoming payable in full, forcing asset sales or an equity raise.",
+   "Section 11 lapsing with no supplementary PPA, returning Mundra to losses.",
+   "Persistent transmission delays and curtailment lowering returns on new renewable assets.",
+   "Debt rising faster than EBITDA and a ratings downgrade.",
+   "Solar manufacturing margins falling from overcapacity or technology change, and equipment supply limits on the wafer plant.",
+   "Adverse tariff or regulatory orders in distribution."
+  ]
+ }
+}

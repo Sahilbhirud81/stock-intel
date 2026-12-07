@@ -159,3 +159,34 @@ sync stops and shows the conflict; nothing is overwritten.
 | `excel-update` fails with permission error | The workbook is open in Excel. Close it. |
 | Deep dive says AI narrative not available | Claude Code is not logged in on this PC; run `claude` once. |
 | File UNMATCHED on import | Rename the export to the NSE symbol. |
+
+## AI Portfolio Review, Ask the AI and Keep on Eye
+
+**AI Portfolio Review** (app page and HTML tab). After the per-stock reviews, one more AI pass looks at the
+whole portfolio and sorts every holding into buy more, accumulate on dips, keep / hold, hold with caution,
+partial sell, reduce or exit, ranks them from strongest to weakest, and names what to add to first and what
+to cut first. Below that, each holding has its **conclusion**, **order book** and **future growth**.
+Refresh: `python -m stockintel ai-review` (the portfolio review runs after it), or only the portfolio pass:
+`python -m stockintel portfolio-ai-review`.
+
+**Ask the AI** (app page, or `python -m stockintel ask "Tata Power" --question "is the order book growing?"`).
+Type any NSE or BSE company. The AI gets the stored price facts, researches the business on the web and
+answers with information, conclusion, order book, future growth, valuation, a multibagger case and a
+verdict: buy / buy on dips / keep on eye / avoid for a company you do not own; buy more / hold / book
+partial profit / reduce / exit for one you own. It takes a few minutes. Answers are saved in
+`data/research/ask/`.
+
+**Keep on Eye** (app page, HTML tab, `Watchlist` and `Multibagger_Candidates` sheets;
+`python -m stockintel keep-on-eye`). Two steps: a timing shortlist from the market scan (fixed rules), then
+AI web research on each shortlisted company. The app has no financial statements for the whole market, so
+it cannot rank every stock on valuation; only the shortlisted ones are checked. The list is candidates to
+research further. Most candidates do not become multibaggers and nothing is a promise.
+
+**About concalls.in.** That website is a tool: you upload a transcript PDF and it extracts growth guidance,
+margin guidance, capex, order book, key risk and key takeaway. It holds no library of calls, so the app
+cannot read anything from it. The AI review now extracts the same fields itself, and `concall-review SYMBOL
+transcript.pdf` does it from a PDF you supply.
+
+What every AI answer is: an opinion built from public web pages and the stored prices. Items without a
+source link are dropped. Management guidance is a statement, not a fact. No recording is listened to. No
+order is ever placed.

@@ -1,0 +1,160 @@
+{
+ "symbol": "AXISBANK",
+ "company_name": "Axis Bank Limited",
+ "stock_id": "INE238A01034",
+ "isin": "INE238A01034",
+ "industry": "Financial Services",
+ "reviewed_on": "2026-12-07",
+ "price_date": "2026-12-04",
+ "close_at_review": 1443.0,
+ "technical_score": 92.2,
+ "trend": "Uptrend",
+ "screening_status": "Screened",
+ "owned": false,
+ "question": null,
+ "status": "ok",
+ "action": "BUY ON DIPS",
+ "confidence": "Medium",
+ "summary": "Axis Bank's Q2 FY27 showed fast loan growth (+23% YoY), much better asset quality and a 38% rise in profit, but margins fell and return on equity (about 14%) is still below management's 16-18% goal. The valuation is fair at about 2x book and 15x earnings, but the stock has run 17% in a month to within 2% of its 52-week high. The business merits owning, but not at this price: buy on a pullback towards Rs 1,300-1,370.",
+ "thesis": "Axis is India's third-largest private bank and is gaining share in both loans and deposits, with a clean book (net NPA 0.35%), strong capital (CET1 14.61%) and no need for an equity raise, per management. The case for owning it is that margins recover from 3.36% towards management's 3.8% through-cycle figure and ROE moves from about 14% to 16-18%, which would narrow the valuation gap to ICICI Bank and Kotak. The case against is that this improvement has been promised for a while and, in Kotak Neo's words, progress on profitability 'has been slower than desired'. The price has also just re-rated quickly: it was about Rs 1,242 two days after results and is Rs 1,443 now.",
+ "reasons_for": [
+  "Q2 FY27 standalone profit was Rs 7,003 crore, up 38% YoY; advances grew 23% YoY (19% excluding FCNR-linked overseas loans) and deposits 21-23%, with market share gains in both.",
+  "Asset quality is at its best in years: gross NPA 1.16% (down 30 bps YoY), net NPA 0.35%, net credit cost 0.45% (down 28 bps YoY), provision cover about 70%, plus about Rs 8,000 crore of contingent provisions.",
+  "CET1 is 14.61% and management says it needs no equity capital for growth, so dilution risk is low.",
+  "The valuation is not stretched: P/E is 15.0 against 16.7 for HDFC Bank, 20.2 for ICICI Bank and 24.7 for Kotak (Screener), and P/B is about 1.9-2.0x against 3.0x for ICICI and 2.6x for Kotak (Value Research, 23 Nov 2026, via search summary).",
+  "The chart is strong: uptrend, fresh golden cross, heavier volume on up days, price within 2% of the 52-week high.",
+  "Management says the FCNR margin drag was concentrated in Q2 and expects sequential NIM improvement; the latest repo hike should help the existing loan book from Q4."
+ ],
+ "reasons_against": [
+  "NIM fell to 3.36%, down 37 bps YoY and 10 bps QoQ; management gave no timeline for reaching its 3.8% through-cycle figure.",
+  "Profit missed analyst estimates (about Rs 7,124-7,132 crore) because of costs: opex rose 11% QoQ, and Motilal Oswal flagged cost-to-income rising to 49.4% from 45.5%. The stock fell about 4% the next trading day.",
+  "The quality of growth is mixed: corporate loans grew 34% and retail only 16% (10% excluding the FCNR leverage facility), so retail share has slipped to 54%; CASA grew only 14% against 28% for term deposits.",
+  "Fee income grew just 6% YoY, with weak card fees; draft IRDAI bancassurance rules could hurt fees in 6-9 months, per management.",
+  "Consolidated ROE was 13.96% in Q2, well short of the 16-18% medium-term goal.",
+  "The price is up 17% in one month with RSI at 67, and it is about 12% above its 50- and 200-day averages (roughly Rs 1,290), so near-term entry risk is high.",
+  "FII holding fell from 42.04% (Mar 2026) to 38.05% (Sep 2026), per Screener."
+ ],
+ "what_would_change_this_view": [
+  "Upgrade to BUY at the current price if Q3 FY27 (due around January 2027) shows NIM clearly above 3.45%, opex growth back under control and ROE trending towards 15% or more.",
+  "BUY if the price pulls back to Rs 1,300-1,370 with the business trend intact.",
+  "Downgrade to KEEP ON EYE or AVOID if NIM falls again, slippages rise in the fast-growing corporate and SME books, or retail share keeps sliding.",
+  "Any adverse regulatory action, or an unclear succession as the MD & CEO's term approaches its reported end, would also lower the view."
+ ],
+ "sector_view": "From what the Axis call reports show, the sector has strong loan growth and benign credit costs, but margins are under pressure from deposit competition and mix; management cited a recent repo hike that should lift loan yields from Q4. Large private banks trade at roughly 15-25x earnings, with Axis at the low end. I did not find a separate sourced sector report, so this view rests only on the Axis sources.",
+ "data_gaps": [
+  "I could not open the official Q2 FY27 transcript (BSE filing returned 403; the bank's transcript page was not readable), so the call section relies on Investing.com's third-party transcript and GuruFocus highlights.",
+  "The exchange results filing and the investor presentation were not read; results figures come from Kotak Neo and the call reports.",
+  "Cost-to-income (49.4% vs 45.5%) and the Motilal Oswal comment come from a search summary, not a page I opened.",
+  "LCR is inconsistent between sources (about 119% in GuruFocus, 109% in the Investing.com extract); not resolved.",
+  "Deposit growth is quoted as 21% (month-end) and 23% (quarterly average); the CASA ratio as a percentage of deposits was not found.",
+  "Historical P/B medians and peer P/B figures come from search summaries (Value Research returned 403); the 1.96x P/B is my calculation from Screener's price and book value.",
+  "The MD & CEO's term reportedly ends on 31 December 2027; this is from a search summary only and I found no succession news.",
+  "An independent director's exit on 1 November 2026 (end of tenure) appeared only in a search summary and was not opened.",
+  "No sourced news in the last 6 months was found on RBI penalties, an Axis Finance stake sale, Axis Max Life or promoter pledging; Screener does not show pledge data (promoter holding 7.86%).",
+  "Subsidiary performance and branch or capex plans were not found.",
+  "The Business Standard piece on the CEO's liquidity comments returned 403 and was not used."
+ ],
+ "latest_results": {
+  "period": "Q2 FY27 (quarter ended 30 September 2026), announced 17 October 2026",
+  "headline": "Standalone net profit Rs 7,003 crore, up 38% YoY from Rs 5,089 crore but below the roughly Rs 7,124 crore estimate; NII Rs 15,371 crore; operating profit Rs 11,083 crore; advances up 23% YoY.",
+  "revenue_growth_yoy": "NII +12% YoY (Rs 15,371 crore); fee income +6% YoY; consolidated revenue +18% YoY per Screener",
+  "profit_growth_yoy": "+38% YoY standalone (Rs 7,003 crore); operating profit +6% and core operating profit +11%",
+  "margin_comment": "NIM was 3.36%, down 10 bps QoQ and 37 bps YoY; excluding the FCNR deposit drag it was 3.47%. Profit growth came mainly from lower provisions (Rs 1,694 crore, net credit cost 0.45%), not from margins. Gross NPA was 1.16% and net NPA 0.35%.",
+  "source_url": "https://www.kotakneo.com/news/stocks/axis-bank-q2-fy27-results/"
+ },
+ "concall": {
+  "quarter": "Q2 FY27",
+  "date": "2026-10-17",
+  "source_type": "Written report of the call",
+  "highlights": [
+   "I could not open the official transcript (the BSE filing returned 403 and the bank's page was not readable); these points come from Investing.com's third-party transcript, cross-checked against GuruFocus call highlights.",
+   "Advances grew 23% YoY and 9% QoQ (19% YoY excluding FCNR-linked overseas loans): retail +16%, SME +25%, wholesale +34%. Loan mix is retail 54%, corporate 34%, SME 12%.",
+   "Deposits (quarterly average) grew 23% YoY, with term deposits +28% and CASA +14%. About Rs 1,018 billion of FCNR deposits were raised in the quarter.",
+   "Reported NIM was 3.36%, or 3.47% excluding an 11 bps FCNR drag. The CFO expects sequential improvement as high-cost non-retail term deposits are retired.",
+   "Net credit cost was 0.45%, gross slippages Rs 4,762 crore and net slippages Rs 2,383 crore. Management said there were no unusual recoveries.",
+   "Opex was Rs 10,819 crore (+9% YoY, +11% QoQ), including Rs 254 crore of one-offs (labour code and FCNR mobilisation). Cost-to-assets was 2.14%, down 24 bps YoY.",
+   "Consolidated ROA was 1.49% and ROE 13.96%. CET1 was 14.61%, and management said it does not need equity capital.",
+   "Management expects no material impact from the move to expected-credit-loss provisioning in FY28, citing about Rs 8,000 crore of contingent provisions."
+  ],
+  "growth_guidance": "Management aims to grow the loan book about 300 bps faster than the industry over the medium term. It gave no NII or profit targets.",
+  "margin_guidance": "Management kept its through-cycle NIM guidance of 3.8% but gave no timeline. It expects sequential NIM improvement in Q3 and Q4, with the repo-hike benefit on the existing book arriving in Q4.",
+  "capex_expansion": "Not found in the sources read (no branch or capex figures). Management said about 13% of the adjusted QoQ cost increase was technology and digital spending.",
+  "order_book": "Not applicable: a bank. Advances +23% YoY and deposits +23% YoY (quarterly average) as of 30 September 2026.",
+  "key_risk": "Margin recovery slips while costs and the lower-yield corporate mix keep ROE stuck near 14%; fee pressure from weak card fees and proposed bancassurance rule changes.",
+  "key_takeaway": "Growth and asset quality are strong, but the profit jump leaned on lower credit costs. The next leg depends on NIM and fee recovery, which management promises without dates.",
+  "source_url": "https://in.investing.com/news/stock-market-news/earnings-call-transcript-axis-bank-posts-strong-q2-2026-profit-growth-93CH-5638561"
+ },
+ "news": [
+  {
+   "date": "2026-10-17",
+   "type": "Results",
+   "headline": "Axis Bank Q2 FY27 net profit rises 38% to Rs 7,003 crore, NII up 12%, NIM at 3.36%",
+   "impact": "Positive on growth and asset quality, Negative on margins and costs; profit missed estimates.",
+   "source_name": "Kotak Neo",
+   "source_url": "https://www.kotakneo.com/news/stocks/axis-bank-q2-fy27-results/"
+  },
+  {
+   "date": "2026-10-19",
+   "type": "Price reaction",
+   "headline": "Axis Bank shares fall about 4% after Q2 results, to around Rs 1,242",
+   "impact": "Negative: the market punished the profit miss and margin fall, though the stock has since recovered more than 16%.",
+   "source_name": "Kotak Neo",
+   "source_url": "https://www.kotakneo.com/news/stocks/axis-bank-q2-fy27-results/"
+  },
+  {
+   "date": "2026-11-04",
+   "type": "Management / regulatory approval",
+   "headline": "RBI approves re-appointment of Munish Sharda as Executive Director for three years from 27 February 2027",
+   "impact": "Neutral to mildly Positive: continuity in the senior team.",
+   "source_name": "TradingView (exchange filing via Reuters RNS)",
+   "source_url": "https://www.tradingview.com/news/reuters.com,2026-11-04:newsml_RSD8352Ba:0-reg-axis-bank-ltd-axis-bank-ltd-axba-updates/"
+  },
+  {
+   "date": "2026-12-02",
+   "type": "Analyst Day / broker view",
+   "headline": "After the Analyst Day, Kotak Neo keeps BUY with fair value Rs 1,600; management targets 16-18% ROE and about 3.8% NIM",
+   "impact": "Positive: targets reaffirmed, though the broker notes profitability progress has been slower than desired.",
+   "source_name": "Kotak Neo",
+   "source_url": "https://www.kotakneo.com/news/stocks/axis-bank-share-price-falls-nearly-1-percent-as-kotak-neo-sees-15-percent-upside/"
+  },
+  {
+   "date": "2026-12-04",
+   "type": "Price / rating",
+   "headline": "Axis Bank hits a 52-week high near Rs 1,462; MarketsMOJO upgrades to Buy from Hold",
+   "impact": "Positive for momentum, but the note itself calls the valuation on the higher side (P/B 2.1), which limits upside if growth slows.",
+   "source_name": "MarketsMOJO",
+   "source_url": "https://www.marketsmojo.com/news/stock-recommendation/marketsmojo-upgrades-axis-bank-ltd-to-buy-on-strong-technical-and-financial-performance-4285551"
+  }
+ ],
+ "final_view": {
+  "conclusion": "Do not buy at Rs 1,443 after a 17% one-month run; start a position only on a pullback to about Rs 1,300-1,370, and keep it a moderate share of the portfolio. The main reason to own it is a well-capitalised bank that is gaining share with very clean asset quality, at a fair valuation below ICICI Bank and Kotak. The main risk is that margins and ROE do not recover as management says, leaving it a permanently cheaper bank. Watch the Q3 FY27 results (around January 2027) for NIM, cost growth and retail loan share.",
+  "order_book_as_of": "2026-09-30",
+  "order_book": "Not applicable: Axis is a bank. The measures that matter are advances growth of 23% YoY (19% excluding FCNR-linked overseas loans) and deposit growth of 23% YoY on a quarterly-average basis (21% on a month-end basis), with CASA up 14%.",
+  "order_book_source_url": "https://www.gurufocus.com/news/9129126/axis-bank-ltd-frauzc-q2-2027-earnings-call-highlights-strong-23-advances-growth-and-improving-asset-quality-offset-nim-pressure",
+  "future_growth": "At its Analyst Day (reported 2 December 2026), management said it aims to grow about 300 bps faster than the banking industry and targets a medium-term ROE of 16-18% and a structural NIM of about 3.8%. It also aims to bring retail back above 55% of loans. These are management statements, not facts: H1 FY27 annualised consolidated ROE was 14.23% and NIM was 3.36% (3.47% excluding FCNR). What could stop it: slow deposit repricing and a rising corporate share holding margins down, weak fee growth, bancassurance rule changes, higher labour-code costs, and credit costs rising from today's low 0.45%.",
+  "future_growth_source_url": "https://www.kotakneo.com/news/stocks/axis-bank-share-price-falls-nearly-1-percent-as-kotak-neo-sees-15-percent-upside/"
+ },
+ "valuation": {
+  "view": "Fair",
+  "detail": "Screener (7 Dec 2026) shows P/E 15.0, book value Rs 738 and ROE 13.1% at Rs 1,444; that works out to about 1.96x book (my calculation). Peer P/Es on the same page are HDFC Bank 16.7, ICICI Bank 20.2, Kotak 24.7 and Federal Bank 17.0, against a peer-group median of 12.7. Search summaries, not pages I opened, put Axis's 5-year median P/B near 2.1 and its 10-year median near 2.05, with peer P/Bs on 23 Nov 2026 of HDFC Bank 2.09, ICICI 2.97 and Kotak 2.57. So Axis is roughly at its own historical average and at a discount to ICICI and Kotak, which its lower ROE (about 14% versus a 16-18% goal) justifies. Kotak Neo's fair value is Rs 1,600 (1.7x estimated book and 12x estimated EPS for September FY28).",
+  "source_url": "https://www.screener.in/company/AXISBANK/consolidated/"
+ },
+ "multibagger_case": {
+  "potential": "Low",
+  "why": "This is a judgement, not a forecast. Axis already has a market cap of about Rs 4.5 lakh crore, earns an ROE of about 14% and has a 10-year profit growth rate of 12% (Screener), so a several-fold gain in five years would need both sustained high-teens earnings growth and a large re-rating. A more realistic good outcome is steady compounding if ROE reaches 16-18% and the P/B gap to ICICI narrows. The balance sheet is clean and capital is strong, but the price near 2x book already assumes some of the improvement.",
+  "what_must_go_right": [
+   "NIM recovers towards 3.8% and ROE rises to 16-18% and stays there.",
+   "Loan growth stays about 300 bps above the industry without a rise in credit costs.",
+   "CASA and retail deposits grow faster, reducing dependence on term and FCNR money.",
+   "Fee income growth recovers, and subsidiaries add to earnings.",
+   "A smooth leadership transition when the current MD & CEO's term ends."
+  ],
+  "what_could_break_it": [
+   "A credit cycle turn in the fast-growing corporate and SME books, or in unsecured retail.",
+   "Deposit competition keeping margins near current levels for years.",
+   "Regulatory changes (bancassurance commissions, UPI/MDR, expected-credit-loss rules) hurting fees or provisions.",
+   "Costs growing faster than income again.",
+   "Continued FII selling, or a de-rating of the sector."
+  ]
+ }
+}

@@ -6,133 +6,136 @@
  "price_date": "2026-12-04",
  "close_at_review": 275.2,
  "status": "ok",
- "action": "HOLD WITH CAUTION",
+ "action": "HOLD",
  "confidence": "Medium",
- "summary": "The business is in its best reported shape in years: Q2 FY27 standalone profit rose 55% and stressed loans are at what management calls an all-time low. The share price is falling because of what lies ahead: the RBI raised the repo rate by 50 bps to 6% on 4 December 2026, the loan book is largely fixed-rate, and management itself flagged drought, a soft festive start and a possible fee-income hit. At about 1.1% of the portfolio, the position is worth keeping but not adding to until the Q3 FY27 numbers show how much margin is lost.",
- "thesis": "Mahindra Finance is a Mahindra-group vehicle and rural lender whose long-standing weakness, volatile asset quality, has clearly improved. Stage 3 loans are 3.4%, credit cost is 1.6% against a 1.3%-1.7% guided range, return on assets is 2.2% and capital adequacy is about 18%. The reason for caution is that the earnings tailwind is ending. Management said the 55%-70% profit growth is not sustainable, and it expects cost of funds to rise while margins sit at the low end of its 7% floor. The latest rate hike came after the Q2 call, so its effect is not in any reported number yet. The business is not deteriorating today, but margin pressure is likely, so this is a hold rather than a case for averaging down or for selling on price weakness alone.",
+ "summary": "The business is in its best shape in years: Q2 FY27 profit rose 55%, bad loans are at multi-year lows and capital is strong. But the RBI has raised rates by 75 bps since October, and the stock is falling because margins are expected to be squeezed and profit growth to slow. The case for adding and the case for cutting are balanced, so keep this small 1.1% position without adding until margins are clearer.",
+ "thesis": "Mahindra Finance is a Mahindra Group-backed vehicle and rural lender that has repaired its asset quality. Gross Stage 3 is 3.42%, credit cost sits inside the guided 1.3–1.7% range, and ROA has reached 2.2%. It is also diversifying into SME, mortgages and fee income. Nuvama put the stock at about 1.2x Sep-28E adjusted book on 22 Oct 2026, which is not expensive for that return profile. The weakness is that it lends largely on wheels (80% of the book) and borrows in a market where rates are now rising, so margins are the weak point. Management itself says the current 55–70% profit growth cannot last. It is a reasonable business to own at this price, but earnings are facing headwinds for the next few quarters.",
  "reasons_for": [
-  "Q2 FY27 standalone profit was Rs 882 crore, up 55% year on year, and H1 profit was up 68%.",
-  "Asset quality is the best the company has reported: Stage 3 fell to 3.4% from 3.9% and Stage 2 to 4.7% from 5.8%, with collection efficiency at 97%.",
-  "Credit cost was 1.6%, down 62 bps year on year and inside the reaffirmed 1.3%-1.7% range, with a Rs 852 crore overlay buffer held for El Nino and West Asia risks.",
-  "Growth is healthy: disbursements rose 22% to Rs 16,499 crore, business assets rose 15% to Rs 1,46,512 crore, and management kept its 16%-18% medium-term AUM growth aim.",
-  "Cost-to-income fell to under 37% from above 40%, and capital adequacy is about 18% (Tier 1 16.2%), so there is no visible near-term need for capital.",
-  "The loan mix is broadening (non-wheels is about 20% of AUM), and the board-approved merger of the 98.43%-owned housing subsidiary adds a mortgage business with negligible dilution.",
-  "Brokerage comments reported after Q2 (CLSA, Citi, HSBC) were positive on asset quality and underwriting; HSBC called the quarter a beat on its estimates."
+  "Q2 FY27 standalone profit was ₹882 crore, up 55% YoY; H1 FY27 profit was ₹1,780 crore, up 62%.",
+  "Disbursements grew 22% to ₹16,499 crore and AUM grew 15% to ₹1,46,512 crore.",
+  "Asset quality is the best in years: Gross Stage 3 is 3.42%, Stage 2+3 is 8.1% (9.7% a year ago), and Stage 3 coverage is 56.6%.",
+  "Credit cost was 1.55% in Q2 (2.17% a year ago), and management holds an ₹852 crore overlay buffer for El Niño and West Asia risks.",
+  "ROA improved to 2.2% from 1.6%, and H1 cost-to-income fell to 36.7% from 39.4%.",
+  "Capital adequacy is 18.0% (Tier I 16.2%) with a ₹16,150 crore liquidity buffer, so no equity raise looks needed.",
+  "Brokers were mostly positive after results: consensus target was about ₹371, with MOFSL Buy ₹375, CLSA Accumulate ₹405 and Investec Buy ₹425.",
+  "The position is only about 1.1% of the portfolio, so the cost of waiting is small."
  ],
  "reasons_against": [
-  "The RBI raised the repo rate 50 bps to 6% on 4 December 2026, and analysts quoted that day said auto financiers are hit hardest because fixed-rate books cannot pass on higher funding costs.",
-  "The CFO said on the Q2 call that cost of funds is on an upward path and that a 25 bps hike reprices about 10 bps of the existing book within a quarter; CLSA noted about 50% of borrowings are floating-rate against a largely fixed-rate loan book.",
-  "Margin is already at the low end of management's 7% floor, and Citi noted loan spreads narrowed by 30 bps.",
-  "Management said profit growth near 70% is not sustainable because credit costs are already near the low end of their range, so earnings growth should slow towards AUM growth.",
-  "Management flagged drought affecting the tractor portfolio and said the usual Q3-Q4 improvement in credit cost may not fully repeat.",
-  "Festive-season disbursements in the first 10 days were below last year, with tractors weaker.",
-  "A draft insurance distribution paper could materially cut fee income if adopted as proposed; management could not quantify the impact.",
-  "The market has not rewarded good results: the stock fell as much as 9.8% intraday the day after Q2, and it remains in a downtrend below its 50- and 200-day averages, with a recent death cross and a close of Rs 275.2 against a 52-week low of Rs 253.4."
+  "The RBI raised the repo rate by 50 bps to 6.00% on 4 Dec 2026, after a 25 bps hike in October, and kept a 'calibrated tightening' stance. This hike came after the Q2 call, so broker estimates from October may be too high.",
+  "NIM fell about 30 bps sequentially to 7.0%, the bottom of management's target, and management said NIM expansion will not be easy as cost of funds rises.",
+  "The company's November 2026 NCD was priced at an 8.45% fixed coupon, which shows borrowing costs are already higher.",
+  "Management said 55–70% profit growth is unsustainable because credit costs are largely optimised; future growth should track AUM growth of 16–18%.",
+  "Drought in 22 districts threatens the tractor book, and early festive disbursements were softer than last year, especially in tractors.",
+  "A draft insurance commission paper could cut fee income, which is now 1.6% of assets.",
+  "Nuvama (Hold) cut its target to ₹340 and its FY28–29 earnings by 6–7%; UBS is Neutral at ₹330.",
+  "The price trend is weak: the stock is below its 50- and 200-day averages, with a death cross 23 trading days ago and a 25% fall over three months."
  ],
  "what_would_change_this_view": [
-  "More positive: Q3 FY27 shows margin holding at or above 7% and credit cost staying within 1.3%-1.7% despite the rate hikes.",
-  "More positive: tractor collections come through the drought without a rise in Stage 2 and Stage 3, and disbursement growth recovers after the weak festive start.",
-  "More positive: the final insurance rules are milder than the draft, or the price moves back above its 200-day average on improving results.",
-  "More negative (towards REDUCE): margin slips clearly below 7% or return on assets falls well under the 2.2% management wants to protect.",
-  "More negative: combined Stage 2 and Stage 3 rises meaningfully from 8.1%, credit cost breaches 1.7%, or the overlay buffer is drawn down.",
-  "More negative: further rate hikes without visible repricing of new loans, or the insurance rules are adopted as drafted with a large fee-income loss."
+  "Upgrade to ACCUMULATE ON DIPS if Q3 FY27 results show NIM holding at or above 7% and credit cost staying within 1.3–1.7% despite the rate hikes.",
+  "Upgrade if the RBI signals a pause and the price stabilises above its 50-day average.",
+  "Downgrade to REDUCE if NIM slips clearly below 7% and ROA falls under about 2%.",
+  "Downgrade if Gross Stage 3 or Stage 2 rises meaningfully in Q3/Q4, when tractor instalments fall due in drought-hit districts.",
+  "Downgrade if management cuts the 16–18% AUM growth or 1.3–1.7% credit cost guidance, or draws down the ₹852 crore overlay.",
+  "Reassess if the final insurance commission rules materially reduce fee income."
  ],
- "sector_view": "Vehicle and rural NBFCs have moved from a favourable phase to a tougher one. Credit costs across the cycle have been benign, but the RBI is now raising rates (repo at 6% after a 50 bps hike on 4 December 2026) because inflation is running high. Fixed-rate vehicle lenders that borrow partly at floating rates face margin compression until new loans reprice. Rural demand also carries drought risk this season. NBFCs quoted after the hike still described credit demand as resilient, so the pressure is on margins more than on growth.",
+ "sector_view": "Vehicle and rural NBFCs are moving from a tailwind to a headwind. The RBI has raised the repo rate from 5.25% to 6.00% in two steps since October 2026, with CPI inflation at 6.1% in October, and it has kept a tightening stance. That raises funding costs for lenders whose loans reprice slowly. GDP growth is strong (7.9% in Q2 FY27, per the RBI), which supports loan demand, but brokers and management flag a weak monsoon, drought in some states and high crude prices as risks to rural cash flows. In this phase, lenders with strong parentage, AAA-type funding access and clean books should cope better than weaker peers, but sector earnings estimates are likely to be cut.",
  "data_gaps": [
-  "I did not read the company's exchange filing, investor presentation or the official transcript; all numbers come from financial media and call summaries.",
-  "Exact gross and net Stage 3, provision coverage and capital adequacy for Q2 (3.42%, 1.51%, 56.64% and 17.98% in search summaries) were not confirmed on a page I opened; I used the rounded figures from Upstox and Investing.com.",
-  "The Investing.com transcript page was read only in part and has apparent errors (disbursements shown as Rs 1,663 crore, AUM as Rs 1,56,000 crore, share price in dollars); I relied on Upstox and Kotak Neo where figures conflicted.",
-  "Sources disagree on the number of drought-affected districts (22 in one summary, 282 in another), so I have not quoted a number.",
-  "No monthly business update for October or November 2026 was found, so there is no data yet on post-festive disbursements, collections or the effect of the December rate hike.",
-  "The call summaries mention an earlier rate hike before October 2026; I did not find its date or size.",
-  "No current brokerage target prices were confirmed on a page I opened; a search result mentioned Emkay keeping a Buy with a reduced target of Rs 370 in October 2026, but I did not read that report.",
-  "No information was found on promoter stake changes, pledging, bulk or block deals, or credit rating actions in the last six months.",
-  "No valuation data (price-to-book or price-to-earnings) was sourced, so I have not judged whether the stock is cheap.",
-  "A Business Standard article of 4 December 2026 on NBFC reactions to the rate hike could not be opened (HTTP 403).",
-  "The draft insurance distribution paper itself was not read; its details and timing are known only from call summaries."
+  "The official Q2 FY27 call transcript on NSE (filed 27 Oct 2026) did not open after three attempts, so concall points come from a GuruFocus summary on Investing.com. That summary has some garbled figures, and exact wording and the call date are unverified.",
+  "The exchange filing of the results and the investor presentation were not read directly; figures come from financial media reports of them.",
+  "The Business Standard results article returned an access error and was not read.",
+  "No Q3 FY27 business update (expected early January 2027) or any monthly update for October–November 2026 was found.",
+  "No market or broker reaction to the 4 December 2026 rate hike specific to Mahindra Finance was found; broker targets quoted are from 22 October and pre-date it.",
+  "No information was found on promoter shareholding changes or pledging in the last six months.",
+  "November 2026 tractor and vehicle sales data and their effect on disbursements were not found.",
+  "Reports differ on the size of the post-results fall (about 2%, 5% and 10%); the 10% figure is an intraday low reported by Kotak Neo and Business Today.",
+  "The 1.2x Sep-28E adjusted book valuation is Nuvama's figure as reported on 22 October 2026, not recalculated at the current price."
  ],
  "latest_results": {
-  "period": "Q2 FY27 (quarter ended 30 September 2026), standalone, announced 21 October 2026",
-  "headline": "Net profit rose 55% to Rs 882 crore on lower credit costs and 22% disbursement growth; Stage 3 assets improved to 3.4%.",
-  "revenue_growth_yoy": "Revenue from operations up 15% to Rs 5,164 crore; net interest income up 17% to Rs 2,822 crore",
-  "profit_growth_yoy": "Up 55% to Rs 882 crore from Rs 569 crore",
-  "margin_comment": "Net interest margin was unchanged at 7%, which management described as the low end of its target, and return on assets was 2.2%. Credit cost fell to 1.6% from 2.2%. Management expects funding costs to rise.",
+  "period": "Q2 FY27 (quarter ended 30 September 2026), announced 21 October 2026",
+  "headline": "Standalone profit after tax was ₹882 crore against ₹569 crore a year earlier. Disbursements were ₹16,499 crore (+22%) and AUM was ₹1,46,512 crore (+15%). The shares fell as much as 10% intraday the next day.",
+  "revenue_growth_yoy": "Revenue from operations +15% to ₹5,164 crore; net interest income +17% to ₹2,822 crore",
+  "profit_growth_yoy": "+55% standalone (₹882 crore vs ₹569 crore); H1 FY27 standalone +62% to ₹1,780 crore",
+  "margin_comment": "NIM was 7.0%, flat YoY but about 30 bps lower sequentially, which management attributed to excess liquidity and low-yield trade advances. Credit cost was 1.6% of average assets against 2.2% a year ago. ROA was 2.2% against 1.6%.",
   "source_url": "https://www.kotakneo.com/news/stocks/mahindra-finance-share-price-and-q2-fy-27-results/"
  },
  "concall": {
   "quarter": "Q2 FY27",
-  "date": "2026-10-21",
+  "date": "2026-10-21 (date of the written report; the call date itself is not confirmed)",
+  "source_type": "Written report of the call",
   "highlights": [
-   "Profit was Rs 882 crore, up 55%, with H1 profit up 68%; return on assets was 2.2% against 1.6% a year earlier.",
-   "Combined Stage 2 and Stage 3 was 8.1%, described as an all-time low; credit cost was 1.6%.",
-   "Disbursements rose 22%, with passenger vehicles up 28%, three-wheelers up 32%, commercial vehicles up 16% and used vehicles up 15%; non-wheels is about 20% of lending.",
-   "Cost-to-income fell to under 37% from above 40%; capital adequacy is about 18%.",
-   "The CFO said cost of funds will rise, and a 25 bps rate hike reprices about 10 bps of the existing book within a quarter; new wheels loans will be priced higher.",
-   "Q2 loan income was held back by excess liquidity and seasonal trade advances, leaving margin at the low end of the 7% target.",
-   "The housing subsidiary merger has an appointed date of 1 April 2027 and a targeted effective date of June-July 2027, with NCLT and some regulatory approvals pending.",
-   "Festive disbursements in the first 10 days were weaker than last year, with tractors down more sharply."
+   "Management said AUM growth of 16–18% is the right proxy for income growth and that 70%-level profit growth is not sustainable.",
+   "Q2 NIM was at the lower end of the 7% target because of excess liquidity and trade advances. Management expects these to convert into earning assets and said NIM must stay above 7%.",
+   "The CFO said a 25 bps rate hike reprices about 10 bps of existing borrowings within a quarter. Offsetting levers are securitising priority-sector assets and pricing new wheels loans higher.",
+   "Credit cost guidance of 1.3–1.7% was reaffirmed with no near-term challenge seen; the ₹852 crore overlay is considered adequate for now.",
+   "Drought stress is not yet visible in tractor collections because instalments fall due later in the year. Funding has been cut in some stressed locations.",
+   "Early festive-season disbursements were softer than last year, especially in tractors.",
+   "On the draft insurance commission paper, the CEO said it is too early to quantify the impact.",
+   "The merger of housing subsidiary MRHFL has an appointed date of 1 April 2027 and a target effective date of June–July 2027, with NCLT and some regulatory approvals pending. Management expects an initial ROA drag."
   ],
-  "guidance": "Credit cost of 1.3%-1.7% was reaffirmed. Management wants margin above 7% and aims to protect return on assets of 2.2%, with an aspiration of 2.2%-2.5% by FY31. Medium-term AUM growth of 16%-18% was kept, with no quarterly or annual commitments. Management said profit growth at the roughly 70% level is not sustainable and that cost of funds will rise.",
-  "order_book": "Not applicable for a lender. The nearest equivalents are Q2 disbursements of Rs 16,499 crore (up 22%) and business assets of Rs 1,46,512 crore (up 15%), as reported by Upstox.",
-  "risks_mentioned": "Rising funding costs against a mostly fixed-rate book; drought affecting the tractor portfolio; a draft insurance paper that could cut fee income; weaker early festive demand; El Nino and West Asia risks, for which a Rs 852 crore overlay is held; a possible initial return-on-assets drag from the mortgage business.",
-  "source_url": "https://finance.yahoo.com/markets/stocks/articles/mahindra-mahindra-financial-services-ltd-050057152.html"
+  "growth_guidance": "Management guides medium-term AUM growth of 16–18% and says profit growth will slow from the current 55–70% toward that level.",
+  "margin_guidance": "Management says NIM needs to stay above 7% to support its 2.2–2.5% ROA aspiration, and aims to protect ROA at around 2.2%. It guides credit cost of 1.3–1.7% and expects cost of funds to rise with rate hikes.",
+  "capex_expansion": "Not a capex business. Expansion is through SME, personal loans and housing (management targets over 50% annual growth from a small base), the MRHFL merger bringing about 400 branches into the parent's roughly 1,400, and AI-enabled disbursements (₹1,663 crore in Q2).",
+  "order_book": "Not applicable: lender. Q2 FY27 disbursements were ₹16,499 crore (+22% YoY) and AUM was ₹1,46,512 crore (+15% YoY).",
+  "key_risk": "Rising cost of funds squeezing NIM on a largely wheels-based loan book, combined with drought stress in the tractor portfolio in the second half.",
+  "key_takeaway": "Asset quality and costs are under control, but the easy profit gains are over. Earnings now depend on holding NIM above 7% while rates rise.",
+  "source_url": "https://ca.investing.com/news/company-news/mahindra--mahindra-financial-services-ltd-bom532720-q2-2027-earnings-call-highlights--4895134"
  },
  "news": [
   {
    "date": "2026-12-04",
    "type": "Regulatory / macro",
-   "headline": "RBI raises the repo rate by 50 bps to 6%; NBFCs brace for higher borrowing costs",
-   "impact": "Negative: analysts quoted said auto financiers are the most exposed because largely fixed-rate loan books make it hard to pass on higher funding costs. Mahindra Finance is not named in the article.",
-   "source_name": "Business Today",
-   "source_url": "https://www.businesstoday.in/latest/corporate/story/nbfcs-brace-for-tough-time-as-repo-rate-hike-to-push-borrowing-costs-upwards-571384-2026-12-04"
+   "headline": "RBI raises repo rate by 50 bps to 6.00% and retains 'calibrated tightening' stance; second hike after October",
+   "impact": "Negative: borrowing costs rise faster than a largely wheels-based loan book can reprice, which adds to NIM pressure. The hike came after the Q2 call and broker estimates.",
+   "source_name": "SCC Online",
+   "source_url": "https://www.scconline.com/blog/post/2026/12/05/rbi-monetary-policy-december-2026-repo-rate-6-percent/"
+  },
+  {
+   "date": "2026-11-24",
+   "type": "Clarification",
+   "headline": "Mahindra Finance tells exchanges a report on gold loan acquisition plans is 'unfounded'",
+   "impact": "Neutral: removes the worry of an expensive acquisition, and no change in strategy was disclosed.",
+   "source_name": "Telangana Today",
+   "source_url": "https://telanganatoday.com/mahindra-finance-denies-report-on-gold-loan-acquisition-plans"
+  },
+  {
+   "date": "2026-11-11",
+   "type": "Fund raising",
+   "headline": "Board committee approves up to ₹2,000 crore of secured NCDs at 8.45% fixed coupon, redeemable September 2029",
+   "impact": "Neutral to Negative: routine funding, but the 8.45% coupon shows the higher cost of new borrowing.",
+   "source_name": "Multibagg",
+   "source_url": "https://www.multibagg.ai/market-pulse/articles/mahindra-finance-ncd-issue-approval-announcement-cmwbykrj1005b2rpb6vhjwh6r"
   },
   {
    "date": "2026-10-22",
-   "type": "Market reaction / brokerage views",
-   "headline": "Shares fall as much as 9.81% to Rs 268.25 despite a 55% jump in Q2 profit",
-   "impact": "Negative: the market looked past strong results. The article gives no single cause, but CLSA flagged spread pressure in a rate-hike cycle; CLSA, Citi and HSBC were otherwise positive on asset quality and the quarter.",
-   "source_name": "Upstox",
-   "source_url": "https://upstox.com/news/market-news/stocks/mahindra-and-mahindra-financial-services-shares-fall-despite-reporting-55-jump-in-profit-in-q2/article-202214/"
+   "type": "Results reaction / broker views",
+   "headline": "Shares fall about 10% after mixed Q2; Nuvama cuts target to ₹340 (Hold), MOFSL keeps Buy at ₹375, consensus target about ₹371",
+   "impact": "Negative: the market focused on the 30 bps sequential NIM fall, rate hikes, insurance commission caps and drought. Most brokers kept Buy ratings.",
+   "source_name": "Business Today",
+   "source_url": "https://www.businesstoday.in/markets/stocks/story/mahindra-mahindra-financial-shares-crash-10-after-mixed-q2-target-prices-562956-2026-10-22"
   },
   {
    "date": "2026-10-21",
    "type": "Quarterly results",
-   "headline": "Q2 FY27 profit up 55% to Rs 882 crore; disbursements up 22%; credit cost 1.6%",
-   "impact": "Positive: profit, growth and asset quality all improved, though margin was flat at 7%.",
+   "headline": "Q2 FY27 profit up 55% to ₹882 crore; disbursements up 22%, credit cost 1.6%, ROA 2.2%",
+   "impact": "Positive: strong profit and asset quality, though NIM was only flat YoY at 7%.",
    "source_name": "Kotak Neo",
    "source_url": "https://www.kotakneo.com/news/stocks/mahindra-finance-share-price-and-q2-fy-27-results/"
   },
   {
-   "date": "2026-10-21",
-   "type": "Earnings call",
-   "headline": "Management reaffirms credit cost guidance but warns on funding costs, drought and insurance fee rules",
-   "impact": "Neutral to negative: guidance is intact, but management itself said profit growth will slow and cost of funds will rise.",
-   "source_name": "Investing.com (call transcript)",
-   "source_url": "https://in.investing.com/news/stock-market-news/earnings-call-transcript-mahindra--mahindra-financial-posts-strong-q2-2026-93CH-5645924"
-  },
-  {
-   "date": "2026-08-05",
-   "type": "Merger / restructuring",
-   "headline": "Board approves merger of Mahindra Rural Housing Finance into Mahindra Finance; 1.8 shares for every 10 held by minority holders",
-   "impact": "Neutral to mildly positive: dilution is negligible (about 3.48 lakh new shares) and it adds a housing loan business, but benefits will take time and shareholder, creditor, regulatory and NCLT approvals are pending.",
-   "source_name": "Free Press Journal",
-   "source_url": "https://www.freepressjournal.in/business/mahindra-finance-approves-rural-housing-merger-shareholders-to-get-18-shares-for-every-10-held"
-  },
-  {
-   "date": "2026-07-22",
-   "type": "Quarterly results",
-   "headline": "Q1 FY27 standalone profit up 70% to Rs 899 crore; gross Stage 3 at 3.5%",
-   "impact": "Positive: net interest income rose 22% and provisions fell 14%. The stock rose about 15.9% to Rs 373.7 that day, so the later fall came despite two strong quarters.",
-   "source_name": "Kotak Neo",
-   "source_url": "https://www.kotakneo.com/news/stocks/mahindra-finance-q1-fy27-results-profit-up-70-percent/"
-  },
-  {
-   "date": "2026-07-13",
-   "type": "Dividend",
-   "headline": "Final dividend of Rs 7.5 per share (ex-date)",
-   "impact": "Neutral: a routine payout.",
-   "source_name": "Dhan",
-   "source_url": "https://dhan.co/stocks/mahindra-mahindra-financial-services-ltd-news/"
+   "date": "2026-10-03",
+   "type": "Business update",
+   "headline": "Q2 FY27 update: disbursements about ₹16,490 crore (+22%), collection efficiency 97%, Stage 3 estimated at 3.35–3.45%",
+   "impact": "Positive: growth and collections improved against a year earlier (collection efficiency 96%, Stage 3 3.94%).",
+   "source_name": "Angel One",
+   "source_url": "https://www.angelone.in/news/stocks/mahindra-mahindra-financial-services-share-price-in-focus-as-it-reports-q2-fy27-business-update"
   }
- ]
+ ],
+ "final_view": {
+  "conclusion": "Hold this position and do not add to it yet. The main reason to stay is that the business is healthy and reasonably priced: profit is up 55%, bad loans are at multi-year lows and the stock trades near 1.2x forward adjusted book. The main risk is that the RBI's 75 bps of rate hikes since October squeeze margins just as drought tests the tractor book, so profit growth slows more than expected. Watch the Q3 FY27 business update in early January and the results after it for NIM staying at or above 7% and credit cost staying within 1.3–1.7%.",
+  "order_book_as_of": "2026-09-30",
+  "order_book": "Not applicable: this is a lender, so the measures that matter are loan growth and disbursements. Q2 FY27 AUM was ₹1,46,512 crore, up 15% YoY, and disbursements were ₹16,499 crore, up 22% YoY. Consolidated lending AUM including MRHFL was ₹1,56,311 crore.",
+  "order_book_source_url": "https://in.investing.com/news/stock-market-news/mahindra-finance-q2-fy27-slides-55-profit-surge-ai-push-93CH-5645966",
+  "future_growth": "Management's stated targets through FY31 are AUM growth of 16–18%, credit cost of 1.3–1.7%, Gross Stage 2+3 below 10% and ROA of 2.2–2.5%. It also targets over 50% annual growth in SME, personal loans and housing from a small base, and plans to merge MRHFL with an appointed date of 1 April 2027. Management itself said the current 55–68% profit growth is not sustainable. What could stop it: rising cost of funds after the RBI's hikes pushing NIM below 7%, drought-led stress in tractors, softer rural and festive demand, insurance commission caps cutting fee income, and an initial ROA drag from the MRHFL merger. These are management statements, not facts.",
+  "future_growth_source_url": "https://in.investing.com/news/stock-market-news/mahindra-finance-q2-fy27-slides-55-profit-surge-ai-push-93CH-5645966"
+ }
 }

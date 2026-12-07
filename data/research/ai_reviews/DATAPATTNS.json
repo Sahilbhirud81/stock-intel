@@ -8,96 +8,120 @@
  "status": "ok",
  "action": "HOLD",
  "confidence": "Medium",
- "summary": "Data Patterns has its strongest order pipeline to date, about Rs 2,698 crore including negotiated orders, but first-half FY27 revenue and profit fell roughly 40% year on year. Management has kept its full-year guidance, which now depends on a very heavy second half. Keep the position at its current modest weight, but do not add until Q3 results show that execution and margins are catching up.",
- "thesis": "The reason to own it is that Data Patterns designs its own defence electronics (radar, electronic warfare, communications, seekers), has historically earned high margins (FY26 EBITDA margin was reported at about 40%), holds over Rs 500 crore of cash and investments, and is moving towards larger full-system contracts. The reason for caution is lumpy, Q4-heavy revenue that depends on government approvals. H1 FY27 EBITDA margin was about 25% against guidance of 35-40%. By my arithmetic from the reported figures, meeting the 20-25% growth guidance needs roughly Rs 860-900 crore of revenue in H2, against about Rs 520 crore in H2 FY26. The price has risen about 12% since results day on that expectation, so a miss would likely be punished.",
+ "summary": "Research is complete and the view is HOLD: order inflow has improved sharply, but H1 FY27 revenue and profit fell steeply and the full-year guidance now depends on a very heavy second half. At about 100 times trailing earnings (my calculation), the price already assumes that second half is delivered, so I would not add here, and at 2.3% of the portfolio the position is not large enough to force a trim.",
+ "thesis": "Data Patterns designs and builds defence electronics (radars, electronic warfare, avionics, seekers) in-house, earned about a 40% EBITDA margin in FY26 and holds more than Rs 500 crore of cash and investments. The reason to own it is the widening order book and the move from subsystems to complete systems. The reasons for caution are lumpy, Q4-heavy execution, orders that depend on government approval timing, and a valuation that leaves little room for a miss.",
  "reasons_for": [
-  "Order inflow in H1 FY27 was Rs 1,046 crore (Rs 929 crore in Q2 alone, against Rs 167 crore in Q2 FY26), about three times the H1 FY26 level.",
-  "Order visibility is about Rs 2,698 crore: roughly Rs 1,742 crore on hand plus Rs 956 crore negotiated but not yet formally received, against FY26 revenue of about Rs 925 crore.",
-  "Management reaffirmed FY27 guidance of 20-25% revenue growth and 35-40% EBITDA margin on the 9 November 2026 call, and said production for Q3 and Q4 deliveries has begun.",
-  "Management expects a further Rs 1,500-2,000 crore of orders before March 2027, described as largely single-vendor opportunities where only timing is uncertain.",
-  "Cash, bank balances and investments were over Rs 500 crore at 30 September 2026, and Rs 150 crore of capex is earmarked for development, a new building and factory, and test equipment.",
-  "Q2 gross margin improved, so EBITDA margin rose slightly year on year (about 23.5% against about 22%) despite much lower revenue.",
-  "The price trend is supportive: the stock is above its 50-day and 200-day averages, with heavier volume on rising days and an RSI near 60 that is not overbought."
+  "Order inflow was Rs 1,046 crore in H1 FY27 (Rs 929 crore in Q2), nearly three times H1 FY26, including a confirmed Rs 585.76 crore radar electronics order from BEL disclosed in August 2026.",
+  "Orders on hand rose to about Rs 1,742 crore from Rs 927 crore on 1 April 2026, which is about 1.9 times FY26 revenue of Rs 924.8 crore (my calculation).",
+  "Management kept FY27 guidance of 20-25% revenue growth and 35-40% EBITDA margin on the 9 November 2026 call and said Q3 and Q4 production has started.",
+  "Cash, bank balances and investments were above Rs 500 crore on 30 September 2026, per reports of the call.",
+  "The price trend is supportive: the stock is above its 50- and 200-day averages, with heavier volume on rising days and RSI near 60, which is not overbought."
  ],
  "reasons_against": [
-  "Q2 FY27 revenue fell 56.7% and PAT about 55% year on year; H1 revenue from operations fell about 39% and H1 PAT about 41%.",
-  "H1 EBITDA margin of about 25% is far below the 35-40% full-year guidance, so the second half has to deliver both much higher revenue and much higher margins.",
-  "Management acknowledged that roughly half of the Rs 1,742 crore order book must be executed in the next two quarters to meet guidance, which leaves little room for slippage.",
-  "The Rs 956 crore of negotiated orders is held up by customer-side approvals outside the company's control.",
-  "Hawk radar software integration is delayed with no clear timeline, and the BrahMos seeker is still in qualification testing with no production order yet.",
-  "Valuation is demanding: market capitalisation was about Rs 22,139 crore on 9 November 2026 at a lower share price, more than 20 times FY26 revenue of about Rs 925 crore.",
-  "The international order book is only Rs 32 crore, so exports will not cushion a domestic delay.",
-  "The stock fell from its Rs 5,000 high on 21 August 2026 to about Rs 3,675 before the results, which shows how quickly sentiment can reverse."
+  "Q2 FY27 revenue from operations fell 56.7% YoY to Rs 133.25 crore and PAT fell 55.3% to Rs 21.97 crore; H1 revenue from operations was Rs 249.28 crore against Rs 406.79 crore a year earlier.",
+  "Meeting guidance needs roughly Rs 860-907 crore of H2 revenue against about Rs 518 crore in H2 FY26, a rise of about 66-75% (my calculation); management accepted that about half the order book must be executed in two quarters.",
+  "H1 EBITDA margin was 25.2% against full-year guidance of 35-40%, so almost all the margin recovery must come in H2.",
+  "Rs 956 crore of the Rs 2,698 crore headline order book is negotiated but not yet formally received, and these orders have already been delayed by government approval processes.",
+  "Valuation is stretched: trailing twelve-month PAT is about Rs 241 crore against a market value of roughly Rs 24,700 crore at the latest close, or about 100 times earnings (my calculation from reported figures).",
+  "The stock rose about 8-10% on results day and is up 8% in a month on reiterated guidance, not on delivered numbers.",
+  "The international order book is small at Rs 32 crore, and the Hawk radar software integration is delayed with no clear timeline."
  ],
  "what_would_change_this_view": [
-  "More positive: Q3 FY27 results (expected around late January or February 2027) show a sharp step-up in revenue with EBITDA margin moving towards 35% or more, and the Rs 956 crore of negotiated orders converts into firm contracts.",
-  "More positive: a meaningful price correction with order conversion and execution on track would make adding reasonable.",
-  "More cautious (HOLD WITH CAUTION or REDUCE): management cuts FY27 revenue or margin guidance, or Q3 revenue is again weak, pushing the whole year's outcome into Q4.",
-  "More cautious: working capital and receivables stretch materially as execution scales up, or the expected Rs 1,500-2,000 crore of new orders slips beyond March 2027.",
-  "More cautious: promoter stake sale or fresh pledging; I found no evidence of either."
+  "More positive: Q3 FY27 revenue shows a clear step-up, the Rs 956 crore of negotiated orders converts to formal contracts, and part of the further Rs 1,500-2,000 crore that management expects before March 2027 is received. Then ACCUMULATE ON DIPS.",
+  "More negative: Q3 FY27 results (expected around February 2027) show weak execution or management cuts the FY27 guidance. Then REDUCE, because the valuation would have no support.",
+  "More negative: negotiated orders slip again beyond the one to two months management indicated, or receivables and working capital worsen.",
+  "A sharp price rise without matching order conversion or execution would justify booking partial profit."
  ],
- "sector_view": "From what I read on this company, order flow for domestic defence electronics is strong and moving towards larger full-system contracts in radar, electronic warfare and communications, routed directly and through public-sector primes such as BEL and HAL. The recurring weakness is timing: approvals, qualification testing and Q4-heavy deliveries make quarterly numbers lumpy, and valuations leave little margin for slippage. I did not research sector-wide data such as defence budget or peer results for this review.",
+ "sector_view": "The sources read point to steady domestic defence demand: management said there is no slowdown in the ecosystem, only delays in its own order approvals, and it cited an opportunity pipeline of Rs 2,000-4,000 crore over 24 months. The sector-wide issue visible in this company is the slow conversion of negotiated orders into contracts, which makes revenue lumpy and back-ended. I did not find an independent sector report in this search, so this view rests on company commentary.",
  "data_gaps": [
-  "I could not read the company's Q2 FY27 investor presentation (the PDF was not machine-readable) or the exchange results filing, so results figures come from financial media and aggregators, which differ slightly (PAT Rs 21.8-22.0 crore, EBITDA margin 23.3-23.6%, orders on hand Rs 1,742 crore or Rs 1,724 crore).",
-  "I read only a written summary of the concall, not the full transcript.",
-  "Promoter holding and pledging are not verified from exchange filings. Search summaries of aggregator pages (not opened) suggested promoter holding was unchanged at 42.41% in the September 2026 quarter and mentioned an undated release of pledged shares by a promoter.",
-  "I found no news dated after mid-November 2026, including whether the Rs 956 crore of negotiated orders has since been formalised.",
-  "FY26 revenue (about Rs 925 crore) and EBITDA margin (about 40%) come from a search summary, not a page I opened.",
-  "I did not find receivables, working-capital days or cash-flow figures for H1 FY27.",
-  "I did not find current broker target prices or consensus earnings estimates, so the valuation comment rests on market capitalisation against FY26 revenue only.",
-  "The Business Standard report on the stock touching Rs 5,000 on 21 August 2026 could not be opened; that high is confirmed by the Upstox article and the owner's price facts.",
-  "A reported fall in the stock in February 2026 on FY27 margin guidance appeared only in a search summary and was not verified."
+  "The official Q2 FY27 call transcript was not found on the company site or in exchange filings. The concall section relies on a third-party near-full transcript (gloom.sh) and a GuruFocus summary, both automated and unverified against the recording.",
+  "Exchange filings were not opened directly; results figures come from financial media reports of the filing. The Business Standard results article returned an access error.",
+  "Orders on hand are reported as Rs 1,742 crore in call reports and Rs 1,724 crore by Upstox. PAT is Rs 21.97 crore in one report and Rs 21.82 crore consolidated in another. EBITDA margin is given as 23.6% and 23.3%.",
+  "The H1 FY27 revenue decline is reported differently: 37.4% on total revenue, 31% by CNBC-TV18, and about 38.7% on revenue from operations by my calculation.",
+  "FY26 EBITDA of Rs 371 crore and the 40.1% margin come from a search summary, not a page I opened.",
+  "Promoter holding of about 42.41% (June 2026) is from an aggregator article. The zero-pledge status appeared only in a search summary and was not verified on a shareholding filing.",
+  "No order announcements dated November or December 2026 were found, so conversion of the Rs 956 crore of negotiated orders since the call is unknown.",
+  "Receivables, working capital and cash flow were not covered in any source read.",
+  "No brokerage target prices or consensus estimates were found on an opened page. The roughly 100 times trailing P/E and the market value at the latest close are my calculations from reported PAT, the 9 November market capitalisation and the owner's closing price.",
+  "The capex figure varies: about Rs 150 crore over two years on the Q2 call against Rs 200 crore in a Q1 call summary, and management says the final figure will be higher."
  ],
  "latest_results": {
-  "period": "Q2 FY27 (quarter ended 30 September 2026), announced on or just before 9 November 2026",
-  "headline": "Revenue from operations was Rs 133.25 crore against Rs 307.46 crore a year earlier; PAT was Rs 21.97 crore against Rs 49.19 crore. The company attributed the fall to an exceptionally strong Q2 FY26 base, and revenue was up 14.8% on Q1 FY27.",
-  "revenue_growth_yoy": "-56.7% for Q2; H1 FY27 revenue from operations was Rs 249.28 crore, down about 38.7%",
-  "profit_growth_yoy": "About -55% for Q2 (sources give -55.3% to -55.6%); H1 PAT was Rs 44.03 crore against Rs 74.69 crore, down about 41%",
-  "margin_comment": "Operational EBITDA was Rs 31.44 crore, a margin of about 23.6% (sources range from 23.3% to 23.6%), slightly up year on year on better gross margin. H1 EBITDA margin was about 25.2%, well below the 35-40% full-year guidance.",
-  "source_url": "https://www.investywise.com/data-patterns-india-q2-fy27-financial-results-order-book-update"
+  "period": "Q2 FY27 (quarter ended 30 September 2026), announced 6 November 2026",
+  "headline": "Revenue and profit more than halved against an unusually strong Q2 FY26, while order inflow jumped to Rs 929 crore in the quarter and management kept FY27 guidance unchanged.",
+  "revenue_growth_yoy": "Revenue from operations down 56.7% to Rs 133.25 crore from Rs 307.46 crore; up 14.8% from Rs 116 crore in Q1 FY27. H1 FY27 revenue from operations was Rs 249.28 crore against Rs 406.79 crore.",
+  "profit_growth_yoy": "PAT down 55.3% to Rs 21.97 crore from Rs 49.19 crore. H1 FY27 PAT was Rs 44.03 crore against Rs 74.69 crore.",
+  "margin_comment": "EBITDA was Rs 31.44 crore against Rs 68.48 crore. EBITDA margin was 23.6% against 22.3% a year ago (other reports give 23.3%), helped by better gross margin; H1 margin was 25.2%. This is well below the 35-40% full-year guidance and the roughly 40% FY26 margin.",
+  "source_url": "https://www.equitybulls.com/news/378713/data-patterns-announces-q2-h1-fy27-results-order-book-surges-to-2-697-83-crore"
  },
  "concall": {
   "quarter": "Q2 FY27",
   "date": "2026-11-09",
+  "source_type": "Written report of the call",
   "highlights": [
-   "Based on a written summary of the call, not the recording or the full transcript.",
-   "Management said the business is programme-based and Q4-heavy, and that production for Q3 and Q4 deliveries has begun.",
-   "Management expects most of the Rs 956 crore of negotiated orders to be formalised within one to two months; the CFO described them as approved, funded central government tenders with low cancellation risk.",
-   "Management expects a further Rs 1,500-2,000 crore of orders before March 2027, largely single-vendor.",
-   "Roughly half of the Rs 1,742 crore order book needs to be executed in the next two quarters to meet guidance.",
-   "Programme updates: Sukhoi-30 jammer pod flight testing is expected within a few months; the Tejas Mk1A negotiation with HAL should conclude in the next couple of months; the BrahMos seeker is in qualification testing; counter-drone production orders are a year or more away.",
-   "Capex of Rs 150 crore is earmarked for development, a new building and factory, and test equipment, with total investment likely to be substantially higher subject to board approval.",
-   "The company plans to build 100-500 kg class satellites, with details expected in six to eight months, and is pursuing export radar contracts."
+   "Management reaffirmed FY27 guidance of 20-25% revenue growth and 35-40% EBITDA margin, and said the business is project-based and Q4-heavy.",
+   "Orders on hand were Rs 1,742 crore against Rs 927 crore on 1 April 2026; a further Rs 956 crore is negotiated but awaiting formal receipt, giving total visibility of about Rs 2,698 crore.",
+   "Management expects another Rs 1,500-2,000 crore of orders before March 2027, largely single-vendor opportunities where timing is the uncertainty; one answer gave a lower bound of Rs 800 crore.",
+   "Management said the negotiated orders are funded central government programmes with no cancellation risk and expects most to be formalised within one to two months.",
+   "Programme updates: Hawk radar software integration is delayed; Su-30 jammer pod flight testing is expected within months; the BrahMos seeker is in qualification testing; Tejas Mk1A negotiation with HAL is expected to conclude in a couple of months.",
+   "Cash, bank balances and investments were above Rs 500 crore on 30 September 2026. Receivables and working capital were not discussed.",
+   "ST Advanced Composites became a wholly owned subsidiary effective 17 September 2026, bringing radome and composite work in-house."
   ],
-  "guidance": "FY27 guidance is unchanged at 20-25% revenue growth and 35-40% EBITDA margin, with H2 expected to be stronger than H1. Management's longer-term aim is to grow well beyond Rs 1,000 crore of annual revenue and sustain much higher order inflows over three to five years.",
-  "order_book": "Orders on hand were about Rs 1,742 crore at 30 September 2026 (one media report says Rs 1,724 crore), plus Rs 956 crore negotiated and awaiting formal receipt, for total visibility of about Rs 2,698 crore. Inflows were Rs 929 crore in Q2 and Rs 1,046 crore in H1. The international order book was Rs 32 crore.",
-  "risks_mentioned": "Negotiated orders are delayed by customer approvals outside the company's control. Hawk radar software integration is delayed with no clear timeline. Revenue is Q4-weighted, so H2 slippage would put guidance at risk. The export order book is small.",
-  "source_url": "https://www.gurufocus.com/news/9196133/data-patterns-india-ltd-bom543428-q2-2027-earnings-call-highlights-record-order-inflows-and-strong-h2-outlook-despite-revenue-dip"
+  "growth_guidance": "Management guided FY27 revenue growth of 20-25% with H2 stronger than H1. There is no numeric guidance beyond FY27; management said it aims for annual order inflow above Rs 2,000 crore over three to five years.",
+  "margin_guidance": "Management guided an FY27 EBITDA margin of 35-40%; H1 FY27 was 25.2%.",
+  "capex_expansion": "About Rs 150 crore over two years for a new building and factory, production infrastructure and test equipment. Management said the eventual figure will be substantially higher, subject to Board approval. A build-and-launch plan for 100-500 kg satellites is at an early stage, with details promised in six to eight months.",
+  "order_book": "Rs 1,742 crore of orders on hand, plus Rs 956 crore negotiated but not yet received, for about Rs 2,698 crore in total. Mix is 43% production, 36% development and 21% services. The international order book was Rs 32 crore on 30 September 2026.",
+  "key_risk": "About half the order book must be executed in two quarters to meet guidance, so any delivery or approval slippage in the Q4-heavy second half puts both the revenue and margin targets at risk.",
+  "key_takeaway": "Order flow is clearly better, but FY27 now rests almost entirely on H2 execution and on government paperwork arriving on time.",
+  "source_url": "https://gloom.sh/stocks/datapattns:nse/transcripts/q2-2027"
  },
  "news": [
   {
    "date": "2026-11-09",
-   "type": "Results / stock reaction",
-   "headline": "Data Patterns shares rally about 8% as management keeps FY27 guidance despite muted Q2 results",
-   "impact": "Neutral: revenue fell 57% and profit about 54%, but the market looked to record order inflows of Rs 929 crore in Q2 and the reaffirmed guidance. This raises the stakes for H2 delivery.",
+   "type": "Results reaction",
+   "headline": "Shares rose about 8-10% intraday after Q2 results as management kept FY27 guidance and said H2 would be stronger",
+   "impact": "Positive for sentiment, but the rally rests on guidance and not on delivered numbers, which raises the bar for Q3 and Q4.",
    "source_name": "Upstox News",
    "source_url": "https://upstox.com/news/market-news/stocks/data-patterns-shares-rally-8-on-positive-outlook-for-h2-fy-27-firm-sees-muted-q2-results/article-203204/"
   },
   {
-   "date": "2026-11-09",
+   "date": "2026-11-06",
+   "type": "Quarterly results",
+   "headline": "Q2 FY27 revenue from operations down 56.7% YoY to Rs 133.25 crore and PAT down 55.3% to Rs 21.97 crore; order book including negotiated orders at about Rs 2,698 crore",
+   "impact": "Negative on reported numbers, positive on order inflow of Rs 929 crore in the quarter.",
+   "source_name": "Equity Bulls",
+   "source_url": "https://www.equitybulls.com/news/378713/data-patterns-announces-q2-h1-fy27-results-order-book-surges-to-2-697-83-crore"
+  },
+  {
+   "date": "2026-09-17",
    "type": "Acquisition",
-   "headline": "Data Patterns acquires 100% of ST Advanced Composites Private Limited, effective 17 September 2026, reported with the Q2 results",
-   "impact": "Neutral: the consideration is reported at only Rs 1.50 crore, so it is financially immaterial. It is a small capability addition, not a balance-sheet event.",
-   "source_name": "Kotak Neo",
-   "source_url": "https://www.kotakneo.com/news/stocks/data-patterns-shares-in-focus-q2-results/"
+   "headline": "ST Advanced Composites became a wholly owned subsidiary; reported cost about Rs 10 crore (Rs 1.50 crore for equity, the rest reportedly a loan to settle its liabilities)",
+   "impact": "Neutral to mildly positive: a small deal that brings radome and composite structures in-house, with no material financial effect.",
+   "source_name": "CNBC-TV18 via TradingView",
+   "source_url": "https://www.tradingview.com/news/cnbctv:d04a596f5094b:0/"
   },
   {
    "date": "2026-08-21",
    "type": "Order win",
-   "headline": "Data Patterns secures a Rs 585.76 crore radar electronics order from Bharat Electronics; the stock trades near Rs 4,860",
-   "impact": "Positive: it is a large order relative to FY26 revenue of about Rs 925 crore. Most of it was already counted in negotiated orders, though, and the execution period is stated only as 'as per contract'.",
-   "source_name": "Angel One",
-   "source_url": "https://www.angelone.in/news/stocks/data-patterns-share-price-surges-over-3-secures-585-76-crore-radar-electronics-order-from-bel"
+   "headline": "Confirmed work order of Rs 585.76 crore from Bharat Electronics for radar electronics",
+   "impact": "Positive: a confirmed order equal to about 63% of FY26 revenue (my calculation), though most of it converted previously negotiated business and was not new.",
+   "source_name": "Multibagg.ai",
+   "source_url": "https://www.multibagg.ai/market-pulse/articles/data-patterns-bel-radar-order-cmt2fsq7wcnqz0zpbmd2mr4aj"
+  },
+  {
+   "date": "2026-05-14",
+   "type": "Annual results",
+   "headline": "FY26 revenue from operations up 31% to Rs 924.8 crore and PAT up 22% to Rs 271.4 crore; Q4 FY26 PAT Rs 138.4 crore",
+   "impact": "Positive as the base year, and it shows how Q4-weighted the business is: Q4 produced about half of FY26 profit.",
+   "source_name": "Free Press Journal",
+   "source_url": "https://www.freepressjournal.in/business/data-patterns-q4-profit-rises-21-to-138-crore-despite-revenue-decline-fy26-revenue-tops-924-crore"
   }
- ]
+ ],
+ "final_view": {
+  "conclusion": "Hold the position; do not add at the current price and do not sell on the weak first half alone. The main reason to stay is that confirmed orders on hand have nearly doubled since April to about Rs 1,742 crore and management has kept its FY27 guidance. The main risk is that the second half must deliver roughly 70% more revenue than last year's second half at much higher margins, while the stock trades at about 100 times trailing earnings. Watch the Q3 FY27 results, conversion of the Rs 956 crore of negotiated orders into formal contracts, and any change to guidance.",
+  "order_book_as_of": "2026-09-30 for the Upstox figure; reports of the 9 November 2026 call give Rs 1,742 crore without a clear as-of date",
+  "order_book": "Confirmed orders on hand are about Rs 1,742 crore (one report says Rs 1,724 crore), up from Rs 927 crore on 1 April 2026. That is about 1.9 times FY26 revenue from operations of Rs 924.8 crore (my calculation; the source does not state the ratio). The company's headline figure of Rs 2,698 crore also includes Rs 956 crore of negotiated orders not yet formally received, which are not confirmed orders. Order inflow was Rs 1,046 crore in H1 FY27, of which Rs 929 crore came in Q2.",
+  "order_book_source_url": "https://upstox.com/news/market-news/stocks/data-patterns-shares-rally-8-on-positive-outlook-for-h2-fy-27-firm-sees-muted-q2-results/article-203204/",
+  "future_growth": "Management has guided FY27 revenue growth of 20-25% and an EBITDA margin of 35-40%, with H2 stronger than H1. It expects a further Rs 1,500-2,000 crore of orders before March 2027 and aims for annual inflow above Rs 2,000 crore over three to five years. It plans capex of about Rs 150 crore over two years, likely to rise, for a new factory and test infrastructure, and is developing counter-drone systems, complete radar and electronic warfare systems, and small satellites. These are management statements, not facts. What could stop it: delays in government approvals and order conversion, H2 delivery slippage, failure to win the expected single-vendor contracts, programme delays such as the Hawk radar software, and heavy product investment ahead of confirmed contracts. No numeric guidance beyond FY27 was found.",
+  "future_growth_source_url": "https://www.gurufocus.com/news/9196133/data-patterns-india-ltd-bom543428-q2-2027-earnings-call-highlights-record-order-inflows-and-strong-h2-outlook-despite-revenue-dip"
+ }
 }

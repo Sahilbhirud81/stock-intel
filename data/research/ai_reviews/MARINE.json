@@ -8,116 +8,134 @@
  "status": "ok",
  "action": "HOLD",
  "confidence": "Medium",
- "summary": "The business is in the strongest phase of its history: Q2 FY27 revenue rose 82% and profit 93%, and the order book of ₹3,514 crore is far larger than a year ago. But the stock has already risen about 90% in a year and trades at roughly 77 times earnings, the promoter sold about 3% in September, and cash is thin while receivables swell. Keep the holding, but do not add at this price; at 6.6% of the portfolio the position is already meaningful.",
- "thesis": "Marine Electricals has shifted from a small naval and marine electrical supplier into a power-distribution supplier for data centres, with repeat orders from Princeton Digital, STT GDC, Digital Edge, Equinix and Siemens. The order book stands at about 3 times the last four quarters' revenue (about ₹1,151 crore on Screener's quarterly figures), and a new Goa plant is meant to triple capacity, so growth visibility is good. The reasons for caution are that margins are modest (about 12% EBITDA), cash conversion is weak, 87% of the backlog sits in one division, and the valuation already assumes near-flawless execution.",
+ "summary": "The business is accelerating sharply: Q2 FY27 revenue rose 82% and profit 93%, and the order backlog reached ₹3,514 crore, about four times FY26 revenue. But the stock is up 76% in six months to roughly 77 times trailing earnings, a promoter entity sold about 3% of the company in September, and cash collection lags reported profit. Keep the holding, but do not add at this price.",
+ "thesis": "Marine Electricals has turned from a navy and shipyard electrical supplier into a supplier of power distribution systems for data centres, which now drive 87% of its backlog and most of its growth. The reason to own it is the visible, confirmed order book from repeat data-centre customers and a new Goa plant that management says will triple capacity. The reason not to add is that the price already assumes clean execution, while margins are only about 12-13%, receivables are heavy and the business is increasingly dependent on one capex cycle.",
  "reasons_for": [
-  "Q2 FY27 consolidated revenue was ₹404.65 crore, up 82% year on year, and net profit was about ₹32 crore, up 93%.",
-  "The order book was ₹3,514 crore at 30 September 2026, up 386% year on year, with ₹2,059 crore of inflows in Q2 alone and stated revenue visibility of about 6 to 30 months.",
-  "Orders kept coming after the quarter: ₹362.34 crore (27 Oct), ₹26.10 crore (6 Nov), ₹233.21 crore (16 Nov) and ₹83.97 crore (2 Dec, including Equinix).",
-  "A sixth plant in Goa has been inaugurated for data-centre power transfer units; management expects it to triple overall manufacturing capacity.",
-  "Borrowings are low at about ₹94 crore (September 2026) against a market cap of about ₹6,179 crore.",
-  "The price trend is intact: the stock is above its 50-day and 200-day averages, RSI is a neutral 55, and SBI Funds Management bought 11.6 lakh shares in the September bulk deal."
+  "Q2 FY27 consolidated revenue was ₹404.65 crore, up 82% year on year, and net profit attributable to owners was ₹31.79 crore, up 93%.",
+  "The order backlog was ₹3,514 crore on 30 September 2026, up 386% year on year, with ₹2,059 crore of inflow in Q2 alone; that is about 4 times FY26 revenue of ₹877 crore (my calculation).",
+  "Orders have continued since quarter end: ₹26.10 crore (6 November), ₹233.21 crore (16 November) and ₹83.97 crore (2 December), from customers including STT Global Data Centres, Equinix and Princeton Digital Group.",
+  "Borrowings are modest: short-term debt fell to ₹51.2 crore and long-term debt to ₹16 crore at September 2026, and no promoter pledge entries appear on the Trendlyne disclosure page.",
+  "The price trend is intact: the stock is above its 50-day and 200-day averages and RSI is neutral at about 55."
  ],
  "reasons_against": [
-  "Valuation is stretched: about 77 times earnings and 11.5 times book, with ROE of only 13% and ROCE of 18% (Screener).",
-  "Promoter entity KDU Enterprises sold 42 lakh shares (about ₹162 crore at about ₹386.5) on 23 September 2026; promoter holding fell from 68.20% to 65.19%.",
-  "Cash conversion is weak: H1 operating cash flow was ₹30.8 crore against profit of ₹49.6 crore, receivables rose to ₹544.9 crore, inventories to ₹149.7 crore, and cash fell to ₹9.2 crore. Debtor days were 178 at March 2026.",
-  "Margins did not expand with scale: EBITDA margin including other income was 13.0% against 13.2% a year ago, and one report puts material cost at about 76.5% of revenue against 69.0%.",
-  "Concentration: 87% of the backlog (₹3,065 crore) is in the Industry division, largely a handful of data-centre customers, so a slowdown in data-centre capex would hit hard.",
-  "Execution risk is real: the backlog is several times what the company has ever delivered in a year, and no ramp-up schedule for the Goa plant has been disclosed.",
-  "The stock is up 76% in six months but flat over the last three, and is about 10% below its 52-week high; much of the good news appears priced in."
+  "Valuation is rich: Screener shows a P/E of about 77 on trailing profit of ₹80 crore, with ROE of about 13% and ROCE of 18%.",
+  "Promoter entity KDU Enterprises sold 42 lakh shares in the open market on 23 September 2026, and promoter holding fell from 68.20% to 65.19% in the September quarter; I found no stated reason.",
+  "Cash conversion is weak: trade receivables rose to ₹544.9 crore and inventory to ₹149.7 crore at September 2026, H1 operating cash flow was only ₹30.8 crore against ₹49.6 crore profit, and FY26 operating cash flow was negative ₹16 crore per Screener.",
+  "Margins are not expanding with scale: Q2 EBITDA margin including other income was 13.0% against 13.2% a year earlier, and Q1 gross margin fell to 28.9% from 32.3%.",
+  "Concentration is rising: 87% of the backlog is in the Industry segment, mostly data centres, so a slowdown or delay in that capex cycle would hit hard.",
+  "At 6.6% of the portfolio after a 76% six-month rise, the position is already meaningful; the price is 46% above the 200-day average."
  ],
  "what_would_change_this_view": [
-  "More positive (ACCUMULATE ON DIPS): two more quarters of revenue around or above ₹400 crore with EBITDA margin holding at 12% or better, operating cash flow catching up with profit, and a price correction that brings valuation down.",
-  "More negative (REDUCE): further promoter selling, receivables growing faster than revenue, a margin drop below about 10%, or any need to raise equity or sharply higher debt to fund working capital.",
-  "More negative: order cancellations or delays by data-centre customers, or a slip in the Goa plant ramp-up.",
-  "A sustained break below the 200-day average (about ₹303) accompanied by weaker results would signal the trend has turned."
+  "More positive (ACCUMULATE ON DIPS): a meaningful price correction with the backlog intact, or H2 FY27 showing receivables falling relative to sales and operating cash flow catching up with profit.",
+  "More positive: management giving explicit revenue and margin guidance and the Goa plant ramping on schedule.",
+  "More negative (BOOK PARTIAL PROFIT or REDUCE): further promoter selling, or any pledge appearing.",
+  "More negative: quarterly revenue failing to step up despite the backlog, EBITDA margin slipping below about 11-12%, or order cancellations or deferrals by data-centre customers.",
+  "More negative: borrowings rising sharply to fund working capital."
  ],
- "sector_view": "From the sources read here, demand for data-centre power distribution in India looks strong, with repeat orders from several global operators, and naval and shipbuilding orders add a smaller, steadier stream. I did not find an independent sector report, so this view rests on the company's own order flow. The risks named in the coverage are copper and electrical-steel price swings on fixed-price contracts, execution delays on large projects, and dependence on a few data-centre customers.",
+ "sector_view": "From this company's own disclosures, demand for power distribution equipment from Indian data-centre builders is very strong, and it now outweighs the company's defence and marine work. I did not research the wider sector, so I cannot say how peers are faring or how long the data-centre capex cycle will run; the stock's fortunes are tied to that one cycle.",
  "data_gaps": [
-  "No written transcript or summary of a Q2 FY27 earnings call was found. Screener lists a November 2026 transcript entry but I could not open it, so the concall is left as null.",
-  "The company's 23 November 2026 investor presentation on the NSE archive timed out; its figures are taken from Multibagg and Sahi coverage, not the filing itself.",
-  "The exchange filing of the Q2 FY27 results was not opened; result figures come from financial media, and sources differ slightly (PAT ₹31.79 crore attributable against ₹32.09 crore total; EBITDA ₹49.53 crore against ₹53 crore including other income).",
-  "No numeric management guidance on FY27 revenue, margins or capex was found.",
-  "The price and value of the promoter sale (about ₹386.5 per share, about ₹162.3 crore) and the SBI Funds purchase come from a search summary of Trendlyne's bulk-deal data, not a page I opened. The reason for the sale was not found.",
-  "Promoter pledge status could not be positively confirmed: no pledge entries appear on Trendlyne, and Screener shows no pledge figure.",
-  "The material-cost figure (76.5% against 69.0% of revenue) and the 27 October and 6 November order values are from search summaries or secondary mentions, not the original filings.",
-  "No capacity figures, capex amount or ramp-up timeline for the Goa plant were disclosed in what I read.",
-  "No segment-level margins, so I cannot tell whether data-centre work earns more or less than marine work."
+  "No Q2 FY27 earnings call, transcript or written report of a call was found; Screener lists a November 2026 transcript but I could not reach its link.",
+  "The NSE investor presentation PDF (23 November 2026) timed out and the company-site PDF was unreadable, so presentation content comes from a secondary summary (Multibagg).",
+  "I did not read the exchange results filing itself; Q2 figures come from Business Upturn, whose EBITDA is its own derivation.",
+  "No numeric management guidance on revenue, margin or capex was found.",
+  "The price and value of the promoter sale (about ₹386 a share, about ₹162 crore) and SBI Funds Management as a buyer appeared only in search snippets; I did not verify them on a page I opened. No reason for the sale was found.",
+  "An October 2026 order of ₹362.34 crore from Princeton Digital Group and DXDC Chennai, and the June 2026 sale of 70% of MEL Shipyard to promoters, appeared only in search snippets and are not included as news.",
+  "Pledge status rests on the absence of entries on Trendlyne; Screener did not show a pledged percentage.",
+  "The backlog split within Industry by customer or end market, and a project-wise execution schedule, were not disclosed."
  ],
  "latest_results": {
-  "period": "Q2 FY27 (quarter ended 30 September 2026), consolidated; approved 4 November 2026",
-  "headline": "Revenue ₹404.65 crore against ₹222.25 crore a year ago; net profit ₹32.09 crore against ₹16.62 crore; EBITDA ₹49.53 crore against ₹25.89 crore.",
-  "revenue_growth_yoy": "+82.07%",
-  "profit_growth_yoy": "+93.08% (about +92.8% on profit attributable to owners, ₹31.79 crore, per another report)",
-  "margin_comment": "EBITDA margin about 12.2% against about 11.7% a year ago, calculated from the reported figures. Including other income, the investor-presentation coverage gives 13.0% against 13.2%, so margins are broadly flat despite 82% growth. Industry revenue rose 164% to ₹263 crore; Defence and Marine rose 16% to ₹142 crore.",
-  "source_url": "https://www.multibagg.ai/market-pulse/articles/marine-electricals-q2-fy27-results-cmw2qaa4i00il2mtky5rg3mbt"
+  "period": "Q2 FY27 (quarter ended 30 September 2026), consolidated, unaudited",
+  "headline": "Revenue from operations ₹404.65 crore and net profit attributable to owners ₹31.79 crore; H1 FY27 revenue ₹663.81 crore and net profit ₹49.06 crore.",
+  "revenue_growth_yoy": "+82.1% (₹404.65 crore against ₹222.25 crore); H1 FY27 +70.5%",
+  "profit_growth_yoy": "+92.8% net profit attributable to owners (₹31.79 crore against ₹16.49 crore); H1 FY27 +74.5%",
+  "margin_comment": "EBITDA margin excluding other income was 12.24% against 11.65% a year earlier (the article's own derivation, not a company figure). A report of the company presentation gives 13.0% against 13.2% including other income, so margins are roughly flat; profit growth came from volume.",
+  "source_url": "https://businessupturn.com/business/marine-electricals-q2-results-net-profit-nearly-doubles-to-rs31-8-crore-revenue-jumps-82-to-rs404-7-crore/"
  },
- "concall": null,
+ "concall": {
+  "quarter": "Q2 FY27",
+  "date": "2026-11-23",
+  "source_type": "Company presentation or filing",
+  "highlights": [
+   "I found no earnings call or transcript for Q2 FY27. This section rests on the company's investor presentation of 23 November 2026, read through a written summary because the NSE PDF did not open.",
+   "Order backlog was ₹3,514 crore at 30 September 2026, up 386% year on year, with Q2 inflow of ₹2,059 crore.",
+   "Industry is ₹3,065 crore (87%) of the backlog and Defence and Marine ₹449 crore (13%).",
+   "Q2 Industry revenue grew 164% to ₹263 crore; Defence and Marine grew 16% to ₹142 crore.",
+   "The company inaugurated its sixth manufacturing facility, in Goa, making power transfer units for data centres and shore conversion systems.",
+   "Chairman Vinay Uchil said repeat orders from leading data-centre developers reinforced customer confidence.",
+   "H1 working-capital outflow was ₹45.1 crore against ₹17.5 crore a year earlier; cash and equivalents fell to ₹9.2 crore."
+  ],
+  "growth_guidance": "No numeric revenue guidance found. The company states revenue visibility of about 6 to 30 months from the backlog.",
+  "margin_guidance": "No margin guidance found in the Q2 material. A report on the Q1 FY27 presentation mentions a hope of sustaining an EBITDA margin above 12%; treat this as loosely sourced.",
+  "capex_expansion": "Management expects the new Goa facility to triple overall manufacturing capacity. No capex amount, capacity figure or ramp-up schedule was given.",
+  "order_book": "₹3,514 crore backlog at 30 September 2026; Q2 FY27 inflow ₹2,059 crore; up from ₹2,073 crore at 30 June 2026.",
+  "key_risk": "Working capital: receivables of ₹544.9 crore and rising inventory mean fast growth is absorbing cash, and the backlog is concentrated in data-centre customers.",
+  "key_takeaway": "The backlog gives strong revenue visibility, but management has not put numbers on growth or margins and no call transcript was found to test them.",
+  "source_url": "https://www.multibagg.ai/market-pulse/articles/marine-electricals-q2-order-backlog-ppt-cmwttr96o003m2yptglljc44w"
+ },
  "news": [
   {
    "date": "2026-12-02",
    "type": "Order win",
-   "headline": "Three orders worth ₹83.97 crore from Equinix India, Shoft Shipyard and Core Greentech; execution 5 to 18 months",
-   "impact": "Positive: adds another global data-centre operator (Equinix) to the customer list, though the size is small against the backlog.",
-   "source_name": "HDFC Sky",
-   "source_url": "https://hdfcsky.com/news/marine-electricals-83-crore-electrical-system-orders"
+   "headline": "Orders worth ₹83.97 crore from Equinix, Shoft Shipyard and Core Greentech",
+   "impact": "Positive: adds to the backlog and shows repeat data-centre demand, though small against ₹3,514 crore.",
+   "source_name": "Screener (exchange announcements list)",
+   "source_url": "https://www.screener.in/company/MARINE/consolidated/"
   },
   {
    "date": "2026-11-30",
    "type": "Regulatory",
-   "headline": "NSE penalty notice of ₹3.94 lakh for a delay in complying with listing regulations (received 27 November)",
-   "impact": "Neutral: the amount is trivial and the company says it is now compliant, but it is a small mark against compliance discipline.",
-   "source_name": "Business Upturn",
-   "source_url": "https://businessupturn.com/business/marine-electricals-receives-rs3-94-000-penalty-notice-from-nse-for-compliance-delay/"
+   "headline": "NSE levied a small penalty for a listing compliance lapse; company says no material impact",
+   "impact": "Neutral: minor, but repeated lapses would be a governance flag.",
+   "source_name": "Screener (exchange announcements list)",
+   "source_url": "https://www.screener.in/company/MARINE/consolidated/"
   },
   {
    "date": "2026-11-23",
-   "type": "Order book / capacity expansion",
-   "headline": "Investor presentation: order book ₹3,514 crore (up 386%), Q2 inflows ₹2,059 crore, sixth plant in Goa expected to triple capacity",
-   "impact": "Positive: strong multi-year visibility. The caveat is that 87% is in the Industry division and no ramp-up schedule or numeric guidance was given.",
+   "type": "Capacity expansion",
+   "headline": "Sixth manufacturing facility inaugurated in Goa; management expects it to triple overall capacity",
+   "impact": "Positive: needed to execute the backlog, but no capex or ramp-up details were given.",
    "source_name": "Multibagg",
    "source_url": "https://www.multibagg.ai/market-pulse/articles/marine-electricals-q2-order-backlog-ppt-cmwttr96o003m2yptglljc44w"
   },
   {
    "date": "2026-11-23",
-   "type": "Cash flow / balance sheet",
-   "headline": "H1 FY27 profit up 76% to ₹49.6 crore, but cash fell to ₹9.2 crore as receivables rose to ₹544.9 crore and inventories to ₹149.7 crore",
-   "impact": "Negative: growth is absorbing working capital faster than it generates cash, which could force more borrowing or an equity raise if it continues.",
+   "type": "Balance sheet",
+   "headline": "H1 FY27 profit up 76% while cash falls; receivables rise to ₹544.9 crore",
+   "impact": "Negative: growth is absorbing cash, with operating cash flow of ₹30.8 crore well below profit.",
    "source_name": "Multibagg",
    "source_url": "https://www.multibagg.ai/market-pulse/articles/marine-electricals-h1-cash-movement-ppt-cmwttrhps003p2yptu5i41yhf"
   },
   {
    "date": "2026-11-16",
    "type": "Order win",
-   "headline": "Orders worth ₹233.21 crore from STT Global Data Centres India (18 months) and Ganges Shipyard (5 to 7 months); article also cites ₹362.34 crore on 27 October and ₹26.10 crore on 6 November",
-   "impact": "Positive: repeat data-centre business and continued inflows after the quarter end.",
-   "source_name": "Sahi",
-   "source_url": "https://www.sahi.com/news/marine-electricals-receives-233-crore-order-for-electrical-solutions"
+   "headline": "Orders worth about ₹233.21 crore from STT Global Data Centres and Ganges Shipyard",
+   "impact": "Positive: a sizeable addition after quarter end.",
+   "source_name": "Screener (exchange announcements list)",
+   "source_url": "https://www.screener.in/company/MARINE/consolidated/"
   },
   {
    "date": "2026-11-04",
-   "type": "Subsidiary funding",
-   "headline": "Board approved converting up to ₹17 crore of loans to subsidiary MEL Heavy Industries into equity",
-   "impact": "Neutral: a small amount, but it suggests the subsidiary cannot yet repay the parent's loans.",
-   "source_name": "Multibagg",
-   "source_url": "https://www.multibagg.ai/market-pulse/articles/marine-electricals-q2-fy27-results-cmw2qaa4i00il2mtky5rg3mbt"
+   "type": "Results",
+   "headline": "Q2 FY27 net profit nearly doubles to ₹31.8 crore; revenue up 82% to ₹404.7 crore",
+   "impact": "Positive: the strongest quarter on record in the data I saw, driven by the Industry segment.",
+   "source_name": "Business Upturn",
+   "source_url": "https://businessupturn.com/business/marine-electricals-q2-results-net-profit-nearly-doubles-to-rs31-8-crore-revenue-jumps-82-to-rs404-7-crore/"
   },
   {
    "date": "2026-09-23",
    "type": "Promoter action",
-   "headline": "Promoter KDU Enterprises sold 42 lakh shares (about 3%) in the open market; holding after sale 6,22,06,875 shares",
-   "impact": "Negative: a promoter selling about ₹162 crore of stock after a sharp rally is a caution signal, even though promoters still hold 65.19%. No pledge entries appear on the disclosure page.",
+   "headline": "Promoter KDU Enterprises sold 42,00,000 shares in the open market (SAST disclosure reported 8 October 2026)",
+   "impact": "Negative: a promoter selling about 3% after a sharp rally is a caution signal, though the group still holds about 65% and no pledge is shown.",
    "source_name": "Trendlyne",
    "source_url": "https://trendlyne.com/equity/insider-trading-sast/all/MARINE/111258/marine-electricals-india-ltd/"
-  },
-  {
-   "date": "2026-07-24",
-   "type": "Order win",
-   "headline": "Orders worth ₹376.22 crore from Siemens (hyperscaler project, about 21 months), Titagarh Naval Systems and Princeton Digital Group",
-   "impact": "Positive: a large package and a Siemens relationship on a hyperscaler project.",
-   "source_name": "HDFC Sky",
-   "source_url": "https://hdfcsky.com/news/marine-electricals-wins-rs376-22-crore-orders-shares-rise-2-08-percent"
   }
- ]
+ ],
+ "final_view": {
+  "conclusion": "Hold the position and do not add at the current price. The main reason is that the business is growing very fast on a confirmed ₹3,514 crore order backlog, but at about 77 times trailing earnings the price already reflects much of that. The main risk is weak cash collection and a promoter sale of about 3% in September, alongside heavy dependence on data-centre spending. Watch Q3 FY27 results for receivables, operating cash flow and margin, and watch for any further promoter selling.",
+  "order_book_as_of": "2026-09-30",
+  "order_book": "Order backlog of ₹3,514 crore at 30 September 2026, up 386% year on year, with ₹2,059 crore of inflow in Q2 FY27. Industry (mainly data centres) is ₹3,065 crore (87%); Defence and Marine is ₹449 crore (13%). The source does not compare it with annual revenue; against FY26 revenue of ₹877 crore it is about 4 times (my calculation). Further orders of ₹26.10 crore, ₹233.21 crore and ₹83.97 crore were announced on 6 November, 16 November and 2 December 2026.",
+  "order_book_source_url": "https://www.multibagg.ai/market-pulse/articles/marine-electricals-q2-order-backlog-ppt-cmwttr96o003m2yptglljc44w",
+  "future_growth": "Management has given no numeric revenue or margin guidance that I could find. It states the backlog gives revenue visibility of about 6 to 30 months, and expects the newly inaugurated Goa plant to triple overall manufacturing capacity, with data centres, semiconductor and industrial infrastructure named as the main opportunities. These are management statements, not facts. What could stop it: execution delays, a slowdown in data-centre capex, customer concentration, gross-margin pressure and working capital outrunning cash flow.",
+  "future_growth_source_url": "https://www.multibagg.ai/market-pulse/articles/marine-electricals-q2-order-backlog-ppt-cmwttr96o003m2yptglljc44w"
+ }
 }

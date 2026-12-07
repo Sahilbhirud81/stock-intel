@@ -1,0 +1,167 @@
+{
+ "symbol": "LICHSGFIN",
+ "company_name": "LIC Housing Finance Limited",
+ "stock_id": "INE115A01026",
+ "isin": "INE115A01026",
+ "industry": "Financial Services",
+ "reviewed_on": "2026-12-06",
+ "price_date": "2026-12-04",
+ "close_at_review": 604.0,
+ "technical_score": 86.0,
+ "trend": "Uptrend",
+ "screening_status": "Screened",
+ "owned": false,
+ "question": null,
+ "status": "ok",
+ "action": "BUY ON DIPS",
+ "confidence": "Medium",
+ "summary": "LIC Housing Finance is a cheap, well-capitalised but slow-growing home-loan lender: it trades at about 0.75 times book and 5.5 times earnings with a return on equity of roughly 13-14%. Q2 FY27 profit rose 11%, but that came mainly from provision write-backs, while net interest income grew only 2% and the loan book 5%. The stock has run about 22% in a month to near its 52-week high with no company-specific trigger found, so a new buyer should wait for a pullback towards Rs 550-575 rather than chase it at Rs 604.",
+ "thesis": "This is a valuation and mean-reversion case, not a growth case. The reasons to own it are a Rs 3.26 lakh crore, 97% retail loan book backed by LIC's parentage, improving asset quality, capital adequacy of 25.48%, and a price below book value while peers trade at 1.4-3 times book. The discount exists for a reason: growth is in mid-single digits, public sector banks are taking prime salaried business, the spread has narrowed to 1.75%, and recent profit growth leaned on impairment reversals that will not repeat indefinitely. It suits a modest position (about 2-3% of the portfolio) bought with a margin of safety, not at a one-month high.",
+ "reasons_for": [
+  "Valuation is low: P/E 5.54 and P/B 0.74 on a book value of Rs 797.71 per share, against an industry P/E of 17.49 (Groww); a Univest article puts the peer median P/B at 1.36.",
+  "Asset quality is improving: Stage 3 fell to 2.05% from 2.51% a year earlier, with about 49% coverage and total ECL provisions of Rs 4,292 crore.",
+  "Capital adequacy is 25.48% against a 15% requirement, so no dilutive capital raise is needed; management said other capital-return options may be considered at the next board meeting.",
+  "Disbursements are growing faster than the book: Rs 18,127 crore in Q2 (up 11%) and Rs 33,140 crore in H1 (up 13%).",
+  "A 25 bps lending-rate increase took effect on 31 October 2026 and reprices the 99% floating-rate book over the next two quarters, which should support margins in H2.",
+  "Management expects recovery on the Zee Group exposure (about Rs 1,365 crore across two accounts, 100% and 75% provided) and two project-loan resolutions through ARCs in Q3 and Q4; these would release provisions if they happen.",
+  "The chart is strong: price is above the 50- and 200-day averages, a golden cross occurred 27 trading days ago, and 4 December was a rising day on 2.6 times normal volume."
+ ],
+ "reasons_against": [
+  "Core earnings are flat: Q2 revenue rose 1% and net interest income 2%; the 11% profit rise came from a Rs 164.56 crore swing from an impairment charge to an impairment gain.",
+  "Loan book growth is only 5% year on year (retail 4%), far below management's stated 'double-digit' ambition; the growth guidance on the call was itself inconsistent (12-14% in one answer, 8-10% AUM in another).",
+  "Margins are under pressure: yield on advances fell to 9.04% from 9.40% and the spread to 1.75% from 1.98%; management expects bank-borrowing repricing to add about 10 bps to funding costs by year-end.",
+  "Competition is intense: management said public sector banks remain aggressive in salaried home loans and net balance-transfer-out runs at about Rs 500 crore a month.",
+  "The move into self-employed, loan-against-property and project finance lifts yield but also risk; project-loan NPAs are about 20% of that book by management's own figure.",
+  "The stock is up about 16% in one month and is within 4% of its 52-week high of Rs 625.80; I found no company announcement behind the rally, only momentum and valuation write-ups.",
+  "Not every broker agrees with the rally: a search summary of Trendlyne (page not opened) says ICICI Securities kept HOLD with a Rs 520 target on 2 November 2026, while Macquarie has Outperform with Rs 690."
+ ],
+ "what_would_change_this_view": [
+  "Upgrade to BUY at the current price if Q3 FY27 shows loan book growth above 8% and NIM at or above 2.6% without relying on provision write-backs.",
+  "Upgrade if the price pulls back to Rs 550-575 (near the 50-day average of Rs 552) while the uptrend holds above the 200-day average of Rs 539.",
+  "Downgrade to AVOID if Stage 3 rises again, particularly from the newer self-employed, LAP or project loans.",
+  "Downgrade if NIM falls below the guided 2.5% floor or loan growth stays near 5% through FY27.",
+  "Downgrade if the Zee Group recovery or the planned ARC resolutions fail and credit costs move well above the guided 7-10 bps."
+ ],
+ "sector_view": "Housing finance demand is stable, by management's account, but the prime salaried segment is dominated by banks with cheaper deposits, which squeezes spreads for large housing finance companies. Per the call transcript, the RBI raised the repo rate 25 bps to 5.5% in October 2026 and management expects rates to stay elevated; that helps a floating-rate book reprice but also raises funding costs. The market pays 1.4-3 times book for faster-growing housing lenders and under 1 times for slow ones, so growth, not cheapness, is what earns a re-rating in this sector.",
+ "data_gaps": [
+  "The official transcript and investor presentation on the company's site or exchange filings were not read. The concall section relies on a third-party transcript on Investing.com, of which the final ~10% was not read; the GuruFocus transcript was paywalled.",
+  "Growth guidance on the call is internally inconsistent (12-14% versus 8-10% AUM) and the two executives described the rate-reset schedule differently; I could not resolve this against an official document.",
+  "A search summary mentioned Rs 19,610 crore of loans identified for reclassification from housing to non-housing; I could not confirm it on any page I opened.",
+  "Peer P/B figures and the company's own P/B history come from search summaries; the Value Research peer page returned an error. Sources also disagree on ROE (13.44% to 14.41%) and on the industry P/E benchmark (10.72 versus 17.49).",
+  "Promoter (LIC) holding is 45.24% at September 2026 per Groww; pledge status was not shown and no promoter-action news was found.",
+  "No specific trigger for the roughly 22% rally since early November was found; the 20 November 52-week high and the MarketsMojo write-ups were seen only in search summaries.",
+  "Broker targets (ICICI Securities HOLD Rs 520, Trendlyne consensus Rs 588.24, Macquarie Outperform Rs 690) were not read in the original reports.",
+  "Dates for the Groww news items are approximate because the page shows only relative timestamps.",
+  "GNPA and NNPA under regulatory norms were not found; only Stage 3 exposure at default (2.05%) is reported.",
+  "The Q3 FY27 results date was not found; the late January or early February 2027 timing is my expectation, not a sourced date."
+ ],
+ "latest_results": {
+  "period": "Q2 FY27 (quarter ended 30 September 2026), announced 30 October 2026",
+  "headline": "Standalone net profit Rs 1,508.78 crore, up 11% from Rs 1,353.87 crore, driven mainly by an impairment gain of Rs 92.57 crore against a charge of Rs 71.99 crore a year earlier.",
+  "revenue_growth_yoy": "Revenue from operations Rs 7,175.08 crore, up 1%; net interest income Rs 2,087.86 crore, up 2%",
+  "profit_growth_yoy": "PAT up 11%; PBT up 13% to Rs 1,918.55 crore; H1 FY27 PAT Rs 2,997.10 crore, up 10%",
+  "margin_comment": "NIM was 2.58% against 2.62% a year earlier and 2.58% in Q1 FY27. Yield on advances fell to 9.04% from 9.40% and spread to 1.75% from 1.98%; weighted cost of funds was 7.29% and incremental cost 6.91%.",
+  "source_url": "https://www.multibagg.ai/market-pulse/articles/lichfl-q2-profit-impairment-gain-ppt-cmvvqak7w00qu2klzprhnna44"
+ },
+ "concall": {
+  "quarter": "Q2 FY27",
+  "date": "2026-11-02",
+  "source_type": "Written report of the call",
+  "highlights": [
+   "Management (MD & CEO Sandeep Kumar) spoke of 'double-digit growth around 12% to 14%' for the year; CFO Lokesh Mundhra targeted about 15% disbursement growth, but in a later answer gave an AUM target of 'around 8%-10%'.",
+   "NIM guidance for FY27 is 2.5%-2.6%, which the CFO called a conservative outlook; Q2 NIM was 2.58%.",
+   "The benchmark lending rate was raised 25 bps effective 31 October 2026 (starting rate 7.15% to 7.40%); the CEO said one-third of the book reprices from 1 November and two-thirds from 1 January 2027, though the CFO described the reset differently.",
+   "Credit cost is guided at about 7-10 bps by year-end; it was negative 3 bps in Q2.",
+   "Management said public sector banks remain aggressive in salaried loans, so the company is shifting towards self-employed borrowers (yield about 9.15% against 7.40% for salaried) and LAP, targeting 20% of sales from LAP this year.",
+   "Stage 3 is 2.05% overall: individual home loans 1.09%, non-housing individual 2.36%, project loans about 20%; coverage is 48-49%.",
+   "Zee Group exposure is about Rs 1,365 crore across two accounts, one 100% and one 75% provided; two project resolutions through ARCs are lined up for Q3 and Q4.",
+   "Capital adequacy is 25.48% and ROE 14%; a dividend of Rs 10 per share was declared and other capital-return options may be considered at the next board meeting."
+  ],
+  "growth_guidance": "Management guided 'double-digit' growth of 12-14% and about 15% disbursement growth for FY27, but the CFO also cited an AUM target of 8-10%. Actual loan book growth at September 2026 was 5%, so the guidance needs a sharp H2 pick-up.",
+  "margin_guidance": "Management guided FY27 NIM of 2.5%-2.6%, with the 25 bps lending-rate increase offset by an expected rise of about 10 bps in funding costs by year-end.",
+  "capex_expansion": "Not a capex business. Expansion is by loan mix: smaller project loans of Rs 50-100 crore in tier 2-4 cities, more self-employed and LAP lending; the CFO called affordable housing 'risky' and negligible in the book.",
+  "order_book": "Not applicable: this is a lender. Loan book Rs 3,26,173 crore at 30 September 2026, up 5% year on year; Q2 disbursements Rs 18,127 crore, up 11%.",
+  "key_risk": "Loan growth stays in mid-single digits because of bank competition and balance transfers (about Rs 500 crore a month net), while the move into higher-yield segments raises credit risk.",
+  "key_takeaway": "Management is promising a stronger second half on growth and margins after the rate increase, but the first half delivered 5% book growth and a lower spread, so the guidance has yet to be proven.",
+  "source_url": "https://www.investing.com/news/transcripts/earnings-call-transcript-lic-housing-finance-posts-mixed-q2-2026-results-93CH-4990036"
+ },
+ "news": [
+  {
+   "date": "2026-10-30",
+   "type": "Results",
+   "headline": "Q2 FY27 net profit up 11% to Rs 1,508.78 crore; disbursements up 11% to Rs 18,127 crore; loan book Rs 3,26,173 crore, up 5%",
+   "impact": "Neutral: headline profit growth is decent, but it came from an impairment gain while net interest income grew only 2%.",
+   "source_name": "Free Press Journal",
+   "source_url": "https://www.freepressjournal.in/business/lic-housing-finance-reports-11-surge-in-q2-fy27-profit-to-150878-crore-disbursements-also-rise-11"
+  },
+  {
+   "date": "2026-10-31",
+   "type": "Pricing action",
+   "headline": "Benchmark lending rate raised 25 bps effective 31 October 2026 (starting home-loan rate 7.15% to 7.40%), as stated on the Q2 call",
+   "impact": "Positive: reprices a 99% floating-rate book and supports H2 margins, though it may add to balance-transfer pressure.",
+   "source_name": "Investing.com (call transcript)",
+   "source_url": "https://www.investing.com/news/transcripts/earnings-call-transcript-lic-housing-finance-posts-mixed-q2-2026-results-93CH-4990036"
+  },
+  {
+   "date": "2026-11-02",
+   "type": "Management guidance",
+   "headline": "On the Q2 call management guided FY27 NIM of 2.5-2.6%, about 15% disbursement growth and credit cost of 7-10 bps, and expects recovery on Zee Group exposure of about Rs 1,365 crore",
+   "impact": "Positive if delivered: but the growth guidance was inconsistent and H1 book growth was only 5%.",
+   "source_name": "Investing.com (call transcript)",
+   "source_url": "https://www.investing.com/news/transcripts/earnings-call-transcript-lic-housing-finance-posts-mixed-q2-2026-results-93CH-4990036"
+  },
+  {
+   "date": "2026-11-15",
+   "type": "Fund raising (debt)",
+   "headline": "Plans to raise Rs 32.5 billion through bonds maturing in two years and three months, including a Rs 25 billion greenshoe (date approximate: listed as '3 weeks ago')",
+   "impact": "Neutral: routine borrowing for a lender; the cost of these bonds matters for margins.",
+   "source_name": "Groww (MarketScreener item)",
+   "source_url": "https://groww.in/stocks/lic-housing-finance-ltd"
+  },
+  {
+   "date": "2026-11-22",
+   "type": "Legal / recovery",
+   "headline": "NCLT ordered CBI and other parties to respond within three weeks in Subhash Chandra's personal insolvency case, involving alleged loan defaults causing losses of over Rs 1,322 crore (date approximate: listed as '2 weeks ago')",
+   "impact": "Neutral: the exposure is largely provided for; a recovery would be a gain, a delay costs little more.",
+   "source_name": "Groww (NDTV Profit item)",
+   "source_url": "https://groww.in/stocks/lic-housing-finance-ltd"
+  },
+  {
+   "date": "2026-12-01",
+   "type": "Price action",
+   "headline": "Shares rose 2.58% to Rs 609.8 on a two-session gain streak; the article found no company-specific cause",
+   "impact": "Neutral: the rally is momentum- and valuation-led, not driven by new business information.",
+   "source_name": "Univest",
+   "source_url": "https://univest.in/blogs/why-lic-housing-finance-ltd-share-consecutive-price-rise-2026"
+  }
+ ],
+ "final_view": {
+  "conclusion": "Do not buy at Rs 604 after a 16% one-month run; buy on a dip into Rs 550-575 and keep it to a modest 2-3% of the portfolio. The main reason is price: a well-capitalised lender with improving asset quality and a 13-14% ROE is available at about 0.75 times book. The main risk is that it stays cheap because loan growth remains near 5%, margins are squeezed by bank competition, and the recent profit growth came from provision write-backs. Watch the Q3 FY27 results (expected late January or early February 2027) for loan growth above 8%, NIM within 2.5-2.6% and progress on the Zee and project-loan recoveries.",
+  "order_book_as_of": "2026-09-30",
+  "order_book": "Not applicable: a housing finance lender has no order book. The measures that matter are loan book Rs 3,26,173 crore, up 5% year on year (retail Rs 3,16,433 crore, up 4%; project Rs 9,740 crore, up 12%), and disbursements of Rs 18,127 crore in Q2 FY27 (up 11%) and Rs 33,140 crore in H1 FY27 (up 13%).",
+  "order_book_source_url": "https://www.freepressjournal.in/business/lic-housing-finance-reports-11-surge-in-q2-fy27-profit-to-150878-crore-disbursements-also-rise-11",
+  "future_growth": "Management has guided double-digit growth for FY27 (12-14% in one answer, 8-10% AUM in another), about 15% disbursement growth, NIM of 2.5-2.6% and credit cost of 7-10 bps; these are management statements, not facts, and the first half delivered only 5% book growth. Growth is meant to come from self-employed, LAP (target 20% of sales) and smaller project loans. No guidance beyond FY27 was found. What could stop it: aggressive pricing by public sector banks, balance transfers of about Rs 500 crore a month, higher funding costs, and credit losses in the riskier new segments.",
+  "future_growth_source_url": "https://www.investing.com/news/transcripts/earnings-call-transcript-lic-housing-finance-posts-mixed-q2-2026-results-93CH-4990036"
+ },
+ "valuation": {
+  "view": "Cheap",
+  "detail": "Groww shows P/E (TTM) 5.54, P/B 0.74, book value Rs 797.71, ROE 13.44% and dividend yield 1.69%, against an industry P/E of 17.49. A Univest article of 1 December 2026 gives P/E 5.55 against a peer median of 10.72 and P/B 0.75 against a peer median of 1.36. Search summaries (pages not opened) put PNB Housing at about 1.4-1.56 times book and Bajaj Housing at about 3 times, and LIC Housing's own year-end P/B at about 1.26 in 2019 and 0.78 at end-2025, so it is in line with its recent history and far below peers. Cheap, but the discount reflects slow growth and a thin spread, and it has been cheap for years.",
+  "source_url": "https://groww.in/stocks/lic-housing-finance-ltd"
+ },
+ "multibagger_case": {
+  "potential": "Low",
+  "why": "A several-fold gain needs fast compounding of book value plus a re-rating. This lender is growing its book at 5%, earns a 13-14% ROE on a spread under 2%, and competes with banks that have cheaper deposits. A realistic good outcome is steady book-value growth, dividends and a partial re-rating towards book value, which is a decent return but not a multibagger. The balance sheet and parentage are sound and the price is not demanding, but the growth runway and pricing power are missing. This is a judgement, not a forecast.",
+  "what_must_go_right": [
+   "Loan growth sustainably returns to 12-15% without a rise in bad loans.",
+   "NIM holds at or above 2.6% as the mix shifts to self-employed, LAP and project loans.",
+   "Stage 3 keeps falling and legacy project and Zee exposures are recovered.",
+   "The market re-rates the stock from 0.75 times book towards or above book value."
+  ],
+  "what_could_break_it": [
+   "Banks keep taking prime salaried borrowers and the book grows at only 4-6%.",
+   "Fresh slippages from the newer higher-yield segments; project-loan NPAs are already about 20%.",
+   "Funding costs rise faster than lending yields in a tightening rate cycle.",
+   "Provision write-backs run out and reported profit growth falls to the 1-2% pace of core income."
+  ]
+ }
+}

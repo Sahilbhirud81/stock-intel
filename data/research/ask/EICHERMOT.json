@@ -1,0 +1,154 @@
+{
+ "symbol": "EICHERMOT",
+ "company_name": "Eicher Motors Limited",
+ "stock_id": "INE066A01021",
+ "isin": "INE066A01021",
+ "industry": "Automobile and Auto Components",
+ "reviewed_on": "2026-12-06",
+ "price_date": "2026-12-04",
+ "close_at_review": 8100.0,
+ "technical_score": 76.8,
+ "trend": "Uptrend",
+ "screening_status": "Screened",
+ "owned": false,
+ "question": null,
+ "status": "ok",
+ "action": "BUY ON DIPS",
+ "confidence": "Medium",
+ "summary": "Eicher Motors is a net-cash, high-return business with record Royal Enfield volumes and demand running ahead of supply, but profit is growing slower than revenue because margins are slipping. At Rs 8,100 the stock trades at about 37 times trailing earnings, a premium to most two-wheeler peers, and sits within about 3% of its 52-week high. The business is worth owning, but the price is paying for much of the good news, so buy in stages on a pullback rather than chase the breakout.",
+ "thesis": "Royal Enfield holds about 80-82% of the mid-size (250-750cc) motorcycle market, per management on the Q2 FY27 call. The company is almost debt free with about Rs 8,957 crore of net cash, and ROCE is about 30%. Management says retail in the festive season was limited only by supply, and capacity is being raised from 15 lakh to 20 lakh units by Q2 FY28. Against this, material costs are rising faster than sales, only about half of commodity inflation has been passed on, and exports are flat. At about 37 times trailing earnings with profit growing about 15%, there is little margin of safety at today's price.",
+ "reasons_for": [
+  "Q2 FY27 revenue rose 20.3% to Rs 7,421.72 crore and net profit rose 14.9% to Rs 1,573.37 crore, both records for a second quarter.",
+  "Royal Enfield sold a record 376,722 motorcycles in Q2 (+15%), and April-November 2026 volumes are up 17% at 9,53,307 units.",
+  "Management said bookings are up about 20-21% year to date and dealer stock is only 7-8 days against a normal 3-4 weeks, so demand exceeds supply.",
+  "Capacity is rising in steps: 16.5 lakh now, 18 lakh by Q4 FY27, 20 lakh by Q2 FY28 and about 24.5 lakh by FY30, funded from internal cash.",
+  "The balance sheet is strong: borrowings of about Rs 514 crore against cash of about Rs 9,472 crore, ROCE 30.5% and ROE 24%.",
+  "VECV, the commercial vehicle joint venture, grew revenue 24% and profit 37% in Q2, and Eicher's share of its profit rose to Rs 186 crore.",
+  "The chart is supportive: uptrend, a fresh golden cross, higher highs and higher lows, and a high-volume up day on 2026-11-30."
+ ],
+ "reasons_against": [
+  "EBITDA margin fell to about 23.7% from 24.5% a year earlier, as material costs rose to 58.0% of revenue from 56.3%.",
+  "Management said price increases have covered only about 50% of commodity inflation and that it cannot pass all of it on now.",
+  "The trailing P/E of about 37 is above the peer median of 29.0 shown on Screener, and above Bajaj Auto (21.0) and Hero MotoCorp (17.8).",
+  "Profit growth of about 15% is modest for a 37 times multiple; standalone profit grew only 9.7% in Q2.",
+  "Exports are weak: down 14% in November 2026 and down 1% for April-November.",
+  "Growth is coming from the up-to-350cc range; sales above 350cc fell 9% in H1 FY27, which may weigh on mix and margin.",
+  "An analyst on the call estimated retail registrations trailed wholesale dispatches by about 55,000 units over April-October; management said it would check the numbers.",
+  "The stock is within about 3% of its 52-week high after a 9% rise in one month, so the entry point is not favourable."
+ ],
+ "what_would_change_this_view": [
+  "A pullback to about Rs 7,450-7,700 (near the 50-day and 200-day averages at about Rs 7,480) with the business trend intact would make it a buy.",
+  "EBITDA margin recovering to 24.5% or above in Q3 FY27 would justify paying closer to the current price.",
+  "A further margin fall towards 23% or below, or monthly volume growth dropping to low single digits once dealer restocking ends, would move this to KEEP ON EYE.",
+  "A widening gap between retail registrations and wholesale dispatches would suggest channel filling rather than real demand.",
+  "Any delay in Cheyyar Module 2 (due Q4 FY27) or Module 3 (due Q2 FY28) would cap volume growth."
+ ],
+ "sector_view": "Premium two-wheeler demand in India looks healthy: Royal Enfield's domestic volumes are up 19% in April-November 2026 and management reports no rural slowdown. Commercial vehicles are also strong, with VECV volumes up 28% in Q2. The sector-wide worry is input-cost inflation that manufacturers cannot fully pass on, plus soft export markets. I did not find a sourced industry-wide volume figure, so this view rests on Eicher's own numbers.",
+ "data_gaps": [
+  "The official Q2 FY27 call transcript was not found on eicher.in. The concall section relies on Investing.com's third-party transcript, which says it was produced with AI support and has internal inconsistencies; the call date is from Autocar Professional's report.",
+  "The company's results filing and investor presentation were not opened; results figures come from Autocar Professional and INDmoney.",
+  "The Business Standard results article and the Value Research page returned errors and were not read.",
+  "No sourced comparison of the current P/E with Eicher's own 5- or 10-year history was found.",
+  "Promoter pledging: Screener shows promoter holding of 49.02% (September 2026) but no pledge figure. A June 2026 filing saying promoters have no encumbrance appeared only in a search summary, not on a page I opened.",
+  "The Rs 750 crore, 50:50 financing joint venture with Volvo Financial Services (agreements dated 21 May 2026, closing expected in H1 2027, subject to RBI approval) appeared only in search summaries; the pages were not opened.",
+  "The Rs 2,200 crore FY27 capex plan and a Citi price target of Rs 8,850 appeared only in search summaries and are not relied on.",
+  "Sources conflict on the Cheyyar expansion cost (Rs 958 crore vs Rs 1,050 crore) and on the Andhra Pradesh plant's location (Tada vs Guntur).",
+  "No management guidance on revenue or margin exists to report; management said it does not give numeric guidance.",
+  "No search turned up a promoter stake sale, regulatory action or tax notice in the last six months; that is an absence of results, not confirmation that none exists."
+ ],
+ "latest_results": {
+  "period": "Q2 FY27 (quarter ended 30 September 2026), consolidated",
+  "headline": "Record second-quarter revenue of Rs 7,421.72 crore and net profit of Rs 1,573.37 crore, but margins narrowed as material costs rose faster than sales.",
+  "revenue_growth_yoy": "+20.3% (Rs 7,421.72 crore vs Rs 6,171.59 crore)",
+  "profit_growth_yoy": "+14.9% (Rs 1,573.37 crore vs Rs 1,369.45 crore)",
+  "margin_comment": "Net profit margin was 21.2% against 22.2% a year ago. Material costs rose 23.9% to 58.0% of revenue from 56.3%. EBITDA was Rs 1,760 crore (+16.4%), a margin of about 23.7% against 24.5%, per the INDmoney analysis (https://www.indmoney.com/blog/stocks/eicher-motors-q2-results-analysis).",
+  "source_url": "https://www.autocarpro.in/news/eicher-motors-q2-fy2027-net-profit-rises-149-percent-135905"
+ },
+ "concall": {
+  "quarter": "Q2 FY27",
+  "date": "2026-11-13",
+  "source_type": "Written report of the call",
+  "highlights": [
+   "Management said festive retail 'was limited only by the supplies'; dealer stock after Diwali was about 7-8 days against a normal 3-4 weeks, and restocking will take about two months.",
+   "Bookings are up about 20-21% year to date, and some models have a waiting period of about two months.",
+   "Management said rural and semi-urban demand shows no slowdown, with H1 booking growth above 23% in UP, West Bengal, Bihar and Rajasthan.",
+   "Royal Enfield took its fourth price action of calendar 2026 (about 0.7% in October); price increases have covered about 50% of the commodity impact.",
+   "Management put Royal Enfield's mid-size (250-750cc) market share at about 80-82% and said it sees no sign of premiumisation reversing.",
+   "The Himalayan 440 sold out in 17 days and bookings were paused after about six months of capacity was sold.",
+   "On the Flying Flea electric motorcycle, management said it is 'not in any tearing rush' and that adoption will take more time.",
+   "VECV sold 28,071 vehicles in Q2 (+28.2%) with revenue of Rs 7,568.6 crore (+24%) and PAT of Rs 341.6 crore (+37%)."
+  ],
+  "growth_guidance": "Management gave no numeric growth guidance; it said it does not give exact numbers as guidance. It pointed to bookings growth of about 20-21% and supply as the constraint.",
+  "margin_guidance": "No margin guidance was given. Management said pricing is 'calibrated' and 'not cost-plus', and that it is not feasible to pass all inflation on to customers now.",
+  "capex_expansion": "Capacity started FY27 at about 15 lakh units a year. Cheyyar Module 1 took it to 16.5 lakh in Q2 FY27, Module 2 is pulled forward to Q4 FY27 (18 lakh, possibly from January 2027) and Module 3 is due in Q2 FY28 (20 lakh). The Andhra Pradesh greenfield plant adds 4.5 lakh units by about FY30, with Rs 1,225 crore approved for phase one. Sources differ on the Cheyyar cost (Rs 958 crore vs Rs 1,050 crore) and on the plant's location (Tada vs Guntur).",
+  "order_book": "Not applicable for the motorcycle business; management did not disclose a total booking backlog. For VECV, management said the order book looks 'quite robust' for Q4 but gave no amount.",
+  "key_risk": "Commodity inflation with only partial pass-through is squeezing margins, and supply-chain pressure linked to the West Asia situation was flagged for VECV.",
+  "key_takeaway": "Demand is not the problem; supply and margins are. Volume growth over the next year depends on the new Cheyyar modules coming on time, and profit growth depends on margins stabilising.",
+  "source_url": "https://www.investing.com/news/transcripts/earnings-call-transcript-eicher-motors-posts-record-q2-2027-results-93CH-5025229"
+ },
+ "news": [
+  {
+   "date": "2026-12-01",
+   "type": "Monthly sales",
+   "headline": "Royal Enfield November 2026 dispatches up 10% to 1,10,769 units; domestic up 13%, exports down 14%",
+   "impact": "Positive: domestic growth holds and above-350cc sales rose 27%, though exports stay weak and growth slowed from the year-to-date 17%.",
+   "source_name": "Autocar Professional",
+   "source_url": "https://www.autocarpro.in/news/royal-enfield-records-10-percent-growth-in-dispatches-with-110769-units-in-november-2026-136282"
+  },
+  {
+   "date": "2026-11-13",
+   "type": "Quarterly results",
+   "headline": "Eicher Motors Q2 FY27 net profit rises 14.9% to Rs 1,573.37 crore on revenue up 20.3%",
+   "impact": "Neutral: record revenue and profit, but profit lagged sales because material costs rose to 58.0% of revenue.",
+   "source_name": "Autocar Professional",
+   "source_url": "https://www.autocarpro.in/news/eicher-motors-q2-fy2027-net-profit-rises-149-percent-135905"
+  },
+  {
+   "date": "2026-11-13",
+   "type": "Capacity expansion",
+   "headline": "Royal Enfield fast-tracks capacity expansion as bookings rise 21% and dealer stocks fall to one week",
+   "impact": "Positive: demand exceeds supply and Module 2 is pulled forward to Q4 FY27, which supports volume growth next year.",
+   "source_name": "Autocar Professional",
+   "source_url": "https://www.autocarpro.in/news/royal-enfield-fast-tracks-capacity-expansion-as-bookings-rise-21-percent-dealer-stocks-fall-to-one-week-135911"
+  },
+  {
+   "date": "2026-11-16",
+   "type": "Analysis",
+   "headline": "Eicher Motors Q2: record sales, but EBITDA margin falls to 23.7% from 24.5%",
+   "impact": "Negative: growth is not converting fully into profit, and sales above 350cc fell 9% in H1 FY27.",
+   "source_name": "INDmoney",
+   "source_url": "https://www.indmoney.com/blog/stocks/eicher-motors-q2-results-analysis"
+  }
+ ],
+ "final_view": {
+  "conclusion": "Do not buy the full position at Rs 8,100; build it in stages on a pullback to about Rs 7,450-7,700, keeping it a modest share of the portfolio. The main reason is a dominant, debt-free franchise where demand exceeds supply and capacity is being raised by a third by Q2 FY28. The main risk is that margins keep slipping while the stock trades at about 37 times earnings, which leaves little room for disappointment. Watch the Q3 FY27 EBITDA margin, monthly Royal Enfield volumes after dealer restocking, and whether Cheyyar Module 2 starts in Q4 FY27.",
+  "order_book_as_of": "2026-11-30",
+  "order_book": "Not applicable: Eicher's motorcycle business runs on volumes, not an order book. Royal Enfield sold 9,53,307 motorcycles in April-November 2026, up 17% year on year (domestic +19%, exports -1%). Management said bookings are up about 20-21% year to date, but disclosed no backlog amount.",
+  "order_book_source_url": "https://www.autocarpro.in/news/royal-enfield-records-10-percent-growth-in-dispatches-with-110769-units-in-november-2026-136282",
+  "future_growth": "Management has not given revenue or margin guidance. It has stated capacity plans: 18 lakh units by Q4 FY27, 20 lakh by Q2 FY28 and about 24.5 lakh by FY30 once the Andhra Pradesh plant's first phase (Rs 1,225 crore approved) is fully used, subject to market conditions. These are management statements, not facts. What could stop it: commodity costs that cannot be fully passed on, delays in the new modules, weak exports, slow electric adoption, and a slowdown in demand once dealer restocking is done.",
+  "future_growth_source_url": "https://www.autocarpro.in/news/royal-enfield-fast-tracks-capacity-expansion-as-bookings-rise-21-percent-dealer-stocks-fall-to-one-week-135911"
+ },
+ "valuation": {
+  "view": "Expensive",
+  "detail": "Screener shows a P/E of 36.9 and price at 8.57 times book at Rs 8,100, against a peer median P/E of 29.0 (Bajaj Auto 21.0, Hero MotoCorp 17.8, TVS Motor 53.9, Maruti 31.6, M&M 21.0). StockAnalysis shows a trailing P/E of 37.27, forward P/E of 30.74 and EV/EBITDA of 30.51 (https://stockanalysis.com/quote/bom/505200/statistics/). The premium is moderate rather than extreme given ROCE of 30.5% and net cash, but profit is growing only about 15%. I could not find a sourced comparison with the company's own historical P/E.",
+  "source_url": "https://www.screener.in/company/EICHERMOT/consolidated/"
+ },
+ "multibagger_case": {
+  "potential": "Low",
+  "why": "This is a high-quality compounder, not a likely multibagger from here. Market value is already about Rs 2.22 lakh crore, the P/E is about 37, and stated capacity grows only about 63% (15 lakh to 24.5 lakh units) by FY30. Five-year profit growth has been 33% a year, but the last three years slowed to 24% and the latest quarter to 15%. Returns on capital, the balance sheet and unpledged promoter shares (per a June 2026 filing reported in search results) are all supportive, but the price already reflects them. Steady compounding broadly in line with earnings is a more reasonable expectation than a several-fold gain, and even that is not assured.",
+  "what_must_go_right": [
+   "Volumes keep growing in the mid-teens as each new capacity module comes on stream on time.",
+   "Margins stabilise or recover as commodity costs ease or pricing catches up.",
+   "Exports become a real second engine, led by Brazil and other markets management named.",
+   "Larger motorcycles (above 350cc) and electric models add to mix rather than dilute it.",
+   "VECV keeps growing profit faster than the motorcycle business."
+  ],
+  "what_could_break_it": [
+   "Sustained margin erosion from input costs and a mix shift to cheaper models.",
+   "A fall in the P/E multiple if profit growth stays near 15% or slows.",
+   "Stronger competition in mid-size motorcycles eroding the 80-82% share.",
+   "A demand slowdown once dealer inventory is rebuilt, leaving new capacity under-used.",
+   "Electric adoption staying slow while development spending continues."
+  ]
+ }
+}

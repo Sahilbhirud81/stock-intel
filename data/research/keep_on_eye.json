@@ -1,0 +1,141 @@
+{
+ "built_on": "2026-12-07",
+ "scan_date": "2026-12-04",
+ "criteria": "Step 1, timing (fixed rules on the market scan): liquid stock, price above its 200-day average, not more than 12% above its 50-day average, RSI under 75, and at least 3 timing points from a recent or approaching golden cross, a chart pattern at or near breakout, a rounding-bottom breakout, buying volume or nearness to the 52-week high; at most 2 per industry; stocks you already own are left out. Step 2: the AI researches each one on the web for growth, valuation, order book and risks. The app has no financial statements for the whole market, so companies outside the shortlist were not checked on valuation.",
+ "shortlisted": 12,
+ "researched": 12,
+ "entries": [
+  {
+   "symbol": "AXISBANK",
+   "company_name": "Axis Bank Limited",
+   "industry": "Financial Services",
+   "timing_points": 8,
+   "timing_reasons": "golden cross in the last 30 trading days; Higher Highs and Higher Lows near breakout; more volume on up days than down days; within 5% of 52w high",
+   "technical_score": 92.2,
+   "close": 1443.0,
+   "researched": true,
+   "status": "ok"
+  },
+  {
+   "symbol": "LICHSGFIN",
+   "company_name": "LIC Housing Finance Limited",
+   "industry": "Financial Services",
+   "timing_points": 8,
+   "timing_reasons": "golden cross in the last 30 trading days; Bullish Flag near breakout; more volume on up days than down days; within 5% of 52w high",
+   "technical_score": 86.0,
+   "close": 604.0,
+   "researched": true,
+   "status": "ok"
+  },
+  {
+   "symbol": "VRLLOG",
+   "company_name": "VRL Logistics Limited",
+   "industry": null,
+   "timing_points": 8,
+   "timing_reasons": "Rounding Bottom near breakout; rounding bottom: breakout confirmed; more volume on up days than down days; within 5% of 52w high",
+   "technical_score": 82.2,
+   "close": 335.65,
+   "researched": true,
+   "status": "ok"
+  },
+  {
+   "symbol": "EICHERMOT",
+   "company_name": "Eicher Motors Limited",
+   "industry": "Automobile and Auto Components",
+   "timing_points": 8,
+   "timing_reasons": "golden cross in the last 30 trading days; Higher Highs and Higher Lows near breakout; more volume on up days than down days; within 5% of 52w high",
+   "technical_score": 76.8,
+   "close": 8100.0,
+   "researched": true,
+   "status": "ok"
+  },
+  {
+   "symbol": "LTTS",
+   "company_name": "L&T Technology Services Limited",
+   "industry": "Information Technology",
+   "timing_points": 7,
+   "timing_reasons": "golden cross in the last 30 trading days; Flat Base near breakout; more volume on up days than down days",
+   "technical_score": 75.7,
+   "close": 4336.3,
+   "researched": true,
+   "status": "ok"
+  },
+  {
+   "symbol": "BANCOINDIA",
+   "company_name": "Banco Products (I) Limited",
+   "industry": "Automobile and Auto Components",
+   "timing_points": 7,
+   "timing_reasons": "golden cross in the last 30 trading days; Bullish Flag near breakout; more volume on up days than down days",
+   "technical_score": 69.8,
+   "close": 702.7,
+   "researched": true,
+   "status": "ok"
+  },
+  {
+   "symbol": "LEMONTREE",
+   "company_name": "Lemon Tree Hotels Limited",
+   "industry": "Consumer Services",
+   "timing_points": 6,
+   "timing_reasons": "golden cross in the last 30 trading days; Higher Highs and Higher Lows breakout; more volume on up days than down days",
+   "technical_score": 61.1,
+   "close": 124.04,
+   "researched": true,
+   "status": "ok"
+  },
+  {
+   "symbol": "ZENSARTECH",
+   "company_name": "Zensar Technologies Limited",
+   "industry": "Information Technology",
+   "timing_points": 6,
+   "timing_reasons": "50-day average close to crossing above the 200-day; Flat Base near breakout; more volume on up days than down days",
+   "technical_score": 52.4,
+   "close": 558.45,
+   "researched": true,
+   "status": "ok"
+  },
+  {
+   "symbol": "TCPLPACK",
+   "company_name": "TCPL Packaging Limited",
+   "industry": null,
+   "timing_points": 5,
+   "timing_reasons": "Flat Base near breakout; more volume on up days than down days; within 5% of 52w high",
+   "technical_score": 88.7,
+   "close": 4537.3,
+   "researched": true,
+   "status": "ok"
+  },
+  {
+   "symbol": "SIMPLEXINF",
+   "company_name": "Simplex Infrastructures Limited",
+   "industry": null,
+   "timing_points": 5,
+   "timing_reasons": "Bullish Flag near breakout; more volume on up days than down days; within 5% of 52w high",
+   "technical_score": 83.5,
+   "close": 301.25,
+   "researched": true,
+   "status": "ok"
+  },
+  {
+   "symbol": "TFCILTD",
+   "company_name": "Tourism Finance Corporation of India Limited",
+   "industry": null,
+   "timing_points": 5,
+   "timing_reasons": "Higher Highs and Higher Lows near breakout; more volume on up days than down days; within 5% of 52w high",
+   "technical_score": 79.6,
+   "close": 174.6,
+   "researched": true,
+   "status": "ok"
+  },
+  {
+   "symbol": "JAGRAN",
+   "company_name": "Jagran Prakashan Limited",
+   "industry": null,
+   "timing_points": 5,
+   "timing_reasons": "50-day average close to crossing above the 200-day; Double Bottom near breakout",
+   "technical_score": 61.3,
+   "close": 66.84,
+   "researched": true,
+   "status": "ok"
+  }
+ ]
+}

@@ -1,0 +1,168 @@
+{
+ "symbol": "VRLLOG",
+ "company_name": "VRL Logistics Limited",
+ "stock_id": "INE366I01010",
+ "isin": "INE366I01010",
+ "industry": null,
+ "reviewed_on": "2026-12-06",
+ "price_date": "2026-12-04",
+ "close_at_review": 335.65,
+ "technical_score": 82.2,
+ "trend": "Uptrend",
+ "screening_status": "Screened",
+ "owned": false,
+ "question": null,
+ "status": "ok",
+ "action": "BUY ON DIPS",
+ "confidence": "Medium",
+ "summary": "VRL Logistics is India's largest less-than-truckload road carrier and has just reported its best quarter: revenue up about 21% and profit more than doubled in Q2 FY27 (July to September 2026). The business is in good shape and the valuation is reasonable at about 18 times trailing earnings, but the stock is up about 45% in six months and sits within 5% of its 52-week high. Management itself says the 23% margin will settle back to 21-22% and revenue growth will slow to 10-12%, so I would start small and add in the Rs 300-320 zone rather than chase it here.",
+ "thesis": "Own it for a steady compounder, not a fast grower. VRL runs its own fleet of 5,941 trucks, serves more than 10 lakh small-parcel customers, collects cash in 10-11 days and has repriced its freight and dropped low-margin contracts. That lifted EBITDA margin from 19.7% to 23.3% in a year and cut net debt to Rs 337 crore. The catch is that about half of the recent growth came from price rather than volume, part of that price is diesel pass-through that reverses if fuel falls, and management guides to only 9-10% tonnage growth. At about 18 times trailing earnings the price is fair, not cheap enough to ignore a margin step-down.",
+ "reasons_for": [
+  "Q2 FY27 revenue from operations rose about 21% to Rs 961.9 crore and profit rose 106% to Rs 103 crore; tonnage grew 11% and realisation per tonne 9%.",
+  "EBITDA margin widened to 23.3% from 19.7% a year earlier; management calls 21-22% sustainable, still above past levels.",
+  "Net debt fell to Rs 337 crore at 30 September 2026 from Rs 440 crore at 31 March 2026; about 76% of the fleet is debt-free and the receivable cycle is 10-11 days.",
+  "Promoters hold 60.24%, unchanged for twelve quarters, with no pledged shares reported; they did not tender in the Rs 280 crore buyback at Rs 320, so their stake rises.",
+  "Management raised its tonnage growth view to 9-10% from about 8% at the start of the year and said October tonnage was up over 20% year on year.",
+  "Trailing P/E of about 18 and EV/EBITDA of about 8.9 are below most listed logistics peers; return on equity is about 26%.",
+  "The chart supports it: uptrend, 50 DMA above 200 DMA since 31 August 2026, heavier volume on rising days, RSI of 58 (not overbought)."
+ ],
+ "reasons_against": [
+  "The price is up about 45% in six months and is within 5% of the 52-week high of Rs 350.3; it is about 11% above the 50 DMA and 24% above the 200 DMA.",
+  "Management says margin will ease to 21-22% from 23.3% as toll and overhead costs rise, and a wage hike is under review with no timeline.",
+  "Revenue growth is guided to slow to 10-12% from about 20%; only about half of Q2 growth came from volume.",
+  "Fuel cost rose to about Rs 97 per litre from about Rs 85; management said a 5% diesel cut could lower realisation by about 2.5%, so price-led growth can reverse.",
+  "Capex of Rs 250-300 crore a year is planned, which limits free cash flow, and returns from new branches in UP, Bihar and West Bengal are unproven.",
+  "Road freight is cyclical and competitive; VRL's margin fell sharply in earlier years when costs rose faster than freight rates."
+ ],
+ "what_would_change_this_view": [
+  "A pullback to Rs 300-320 (near the 50 DMA of Rs 303 and the Rs 320 buyback price) with the trend intact would make it a straightforward buy.",
+  "Q3 FY27 results (due around February 2027) showing tonnage growth of 9-10% or more and EBITDA margin at or above 21% would raise confidence.",
+  "EBITDA margin slipping below 20%, or tonnage growth falling under about 6%, would move this to KEEP ON EYE.",
+  "A sharp diesel price cut forcing freight rate cuts, or a large wage hike not passed on, would weaken the case.",
+  "A decisive close above Rs 350 on heavy volume after results would confirm the breakout, but the entry would then carry less margin of safety.",
+  "Any promoter pledge or stake sale would be a clear negative; none was found."
+ ],
+ "sector_view": "Road freight in India is large and fragmented, and organised less-than-truckload carriers with their own fleets and branch networks have been able to raise freight rates and pass on fuel costs through 2026. Diesel at about Rs 97 per litre against Rs 85 a year ago, rising tolls and driver costs are the sector's pressure points, and crude oil swings cut both ways for realisation. Listed peers mostly trade at higher P/E multiples than VRL, though several have much weaker earnings. I found no sourced industry-wide volume data, so this view rests on VRL's own commentary.",
+ "data_gaps": [
+  "The official Q2 FY27 call transcript on NSE (filed 7 November 2026) timed out twice; concall details come from written reports by GuruFocus and Multibagg, not the transcript.",
+  "The company's results filing and investor presentation were not opened; result figures come from financial media and aggregator reports.",
+  "EBITDA is reported as Rs 226 crore (23.3%) in call reports and Rs 221 crore (23.0%) by Kotak Neo; the gap is probably treatment of other income, not confirmed.",
+  "Leverage is described as net debt to equity 0.3x in one report and net debt to EBITDA 0.3x in another; only the Rs 337 crore net debt figure is consistent.",
+  "VRL's own historical average P/E or EV/EBITDA was not found on any page read.",
+  "Peer multiples come from different dates (6 August and 10 November 2026) and are not strictly comparable with VRL's 4 December figure.",
+  "The September 2026 shareholding and nil pledge come from an aggregator, not the exchange filing.",
+  "Buyback completion and the director resignation rest on search summaries; the underlying pages were not opened, and the ICRA upgrade date was not found.",
+  "FY26 full-year revenue, profit and dividend were not verified from a source read in this session.",
+  "No broker target prices or consensus estimates were read directly."
+ ],
+ "latest_results": {
+  "period": "Q2 FY27 (quarter ended 30 September 2026)",
+  "headline": "Profit more than doubled to Rs 103 crore on 21% revenue growth; EBITDA margin at a record of about 23%.",
+  "revenue_growth_yoy": "Revenue from operations up about 21% to Rs 961.9 crore; total income up 20% to Rs 966.6 crore from Rs 803.9 crore.",
+  "profit_growth_yoy": "PAT up 106% to Rs 102.97 crore from Rs 49.90 crore.",
+  "margin_comment": "EBITDA of about Rs 226 crore, up 43%, with margin at 23.3% against 19.7% a year earlier (one report excluding other income gives Rs 221 crore and 23.0%). PAT margin was 10.7% against 6.2%. Employee cost fell to 16.5% of income from 18%, while fuel cost per litre rose to about Rs 97 from about Rs 85.",
+  "source_url": "https://www.multibagg.ai/market-pulse/articles/vrl-logistics-q2-profit-doubles-concall-cmw64e2q8009g2bnx0hzf8yhx"
+ },
+ "concall": {
+  "quarter": "Q2 FY27",
+  "date": "2026-11-05",
+  "source_type": "Written report of the call",
+  "highlights": [
+   "Tonnage was 10.79 lakh tonnes, up 11% from 9.76 lakh tonnes; realisation was Rs 8,840 per tonne, up 9% from Rs 8,079.",
+   "Management said H1 tonnage growth was about 9.5-10% against about 8% expected at the start of the year, and October tonnage was up over 20% year on year.",
+   "51 branches were added in Q2 and 67 in H1; new branches contributed about 2% to H1 volume growth.",
+   "Net debt was Rs 337 crore at 30 September 2026, down from Rs 440 crore at 31 March 2026; about 76% of the 5,941 vehicles are debt-free.",
+   "Buyback of up to Rs 280 crore at Rs 320 per share (about 5% of equity); promoters did not participate.",
+   "Management said return on capital was about 25% last year and expects it above 30% this year.",
+   "Contract customers are 17-18% of revenue and have fuel escalation clauses; every Rs 2 change in fuel is about a 1% change in freight rates."
+  ],
+  "growth_guidance": "Management guided to tonnage growth of 9-10% in H2 FY27 and called it achievable over the medium term; revenue growth of at least 10-12% without further price increases.",
+  "margin_guidance": "Management said EBITDA margin of 21-22% is sustainable, after absorbing up to about 1.5% from higher tolls and overheads; Q2's 23.3% is above that range.",
+  "capex_expansion": "Capex was Rs 158 crore in H1 FY27 (vehicles, and land and buildings at Vijayawada, Nagpur, Lucknow and Raipur). Management plans Rs 150-160 crore in H2 FY27 and at least Rs 250-300 crore a year after that.",
+  "order_book": "Not applicable: VRL is a freight carrier and does not run on an order book. The measure that matters is tonnage: 10.79 lakh tonnes in Q2 FY27, up 11% year on year.",
+  "key_risk": "Part of the growth is freight repricing and fuel pass-through. A fall in diesel prices, a wage hike, toll increases from 1 April or new industry capacity could cut realisation and margin.",
+  "key_takeaway": "Volume and margin are both ahead of management's own start-of-year view, but management is guiding to slower growth of 10-12% and a lower margin of 21-22% from here.",
+  "source_url": "https://www.gurufocus.com/news/9182928/vrl-logistics-ltd-bom539118-q2-2027-earnings-call-highlights-profit-doubles-as-ebitda-margin-expands-to-233"
+ },
+ "news": [
+  {
+   "date": "2026-11-03",
+   "type": "Results",
+   "headline": "VRL Logistics shares hit a 52-week high after Q2 FY27 profit doubles to Rs 103 crore",
+   "impact": "Positive: revenue up 20.7% and EBITDA margin at about 23%; the stock rose as much as 14% intraday to Rs 319.",
+   "source_name": "Kotak Neo",
+   "source_url": "https://www.kotakneo.com/news/stocks/vrl-logistics-share-price-q2-results-profit-buyback-details/"
+  },
+  {
+   "date": "2026-11-05",
+   "type": "Earnings call",
+   "headline": "Management guides to 9-10% tonnage growth and a 21-22% sustainable EBITDA margin",
+   "impact": "Positive for volume, which is ahead of the earlier 8% view; Neutral to Negative for margin, as it implies a step down from Q2's 23.3%.",
+   "source_name": "GuruFocus",
+   "source_url": "https://www.gurufocus.com/news/9182928/vrl-logistics-ltd-bom539118-q2-2027-earnings-call-highlights-profit-doubles-as-ebitda-margin-expands-to-233"
+  },
+  {
+   "date": "2026-11-09",
+   "type": "Buyback",
+   "headline": "VRL Logistics completes Rs 280 crore buyback of 87.5 lakh shares at Rs 320; tender offer subscribed 3.94 times",
+   "impact": "Positive: share count falls about 5% to 16,61,86,990 and promoters did not tender; Rs 320 is now a reference price. The date is the reported settlement date; the search summary was used, the article itself was not opened.",
+   "source_name": "Multibagg",
+   "source_url": "https://www.multibagg.ai/market-pulse/articles/vrl-logistics-buyback-completion-cmwm4bkhl001o2mr97mhs4c68"
+  },
+  {
+   "date": "2026-11-05",
+   "type": "Credit rating",
+   "headline": "Report notes ICRA upgraded VRL Logistics' rating to A+ alongside the Rs 280 crore buyback approval",
+   "impact": "Positive: reflects lower debt and better cash flow. The article does not give the upgrade date and marks some figures as not independently verified.",
+   "source_name": "Sahi",
+   "source_url": "https://www.sahi.com/news/vrl-logistics-raises-volume-growth-guidance-and-ebitda-target-amid-debt-reduction"
+  },
+  {
+   "date": "2026-10-08",
+   "type": "Board change",
+   "headline": "Non-executive director Ashok Shettar resigns citing professional commitments",
+   "impact": "Neutral: a long-serving non-independent director leaving for stated personal reasons; no replacement found. Taken from the search summary of the NSE filing, which I could not open.",
+   "source_name": "NSE filing",
+   "source_url": "https://nsearchives.nseindia.com/corporate/VRLLOGI_08102026171320_ResignationofAshokShettar.pdf"
+  },
+  {
+   "date": "2026-09-30",
+   "type": "Shareholding",
+   "headline": "Promoter holding unchanged at 60.24% with no pledged shares; FIIs at 3.69%, DIIs at 24.50%",
+   "impact": "Positive: a stable, unpledged promoter stake for twelve straight quarters. This is aggregator data, not the exchange filing.",
+   "source_name": "Arthneeti",
+   "source_url": "https://www.arthneeti.com/stocks/vrl-logistics-ltd/shareholding"
+  }
+ ],
+ "final_view": {
+  "conclusion": "Buy on dips: start with a small position (about 1-2% of the portfolio) and add in the Rs 300-320 zone rather than chasing it near the 52-week high. The main reason is a well-run, low-debt freight business with better pricing, about 26% return on equity and a fair price of about 18 times trailing earnings. The main risk is that margin slips back below the guided 21-22% if diesel falls, wages rise or volume growth fades. Watch Q3 FY27 tonnage growth and EBITDA margin, and whether the stock holds above Rs 300.",
+  "order_book_as_of": "2026-09-30",
+  "order_book": "Not applicable: VRL is a goods transport company without an order book. The measure that matters is tonnage: 10.79 lakh tonnes in Q2 FY27, up 11% year on year, with realisation of Rs 8,840 per tonne, up 9%. Management guides to 9-10% tonnage growth.",
+  "order_book_source_url": "https://www.multibagg.ai/market-pulse/articles/vrl-logistics-q2-profit-doubles-concall-cmw64e2q8009g2bnx0hzf8yhx",
+  "future_growth": "Management has guided to tonnage growth of 9-10% in H2 FY27 and over the medium term, revenue growth of at least 10-12% without further price increases, a sustainable EBITDA margin of 21-22%, capex of Rs 150-160 crore in H2 FY27 and at least Rs 250-300 crore a year after, and return on capital above 30% in FY27. These are management statements, not facts. What could stop it: a fall in diesel prices forcing rate cuts, a wage hike under review, toll increases, slow payback from new branches in UP, Bihar and West Bengal, and more competition if industry capacity rises.",
+  "future_growth_source_url": "https://www.gurufocus.com/news/9182928/vrl-logistics-ltd-bom539118-q2-2027-earnings-call-highlights-profit-doubles-as-ebitda-margin-expands-to-233"
+ },
+ "valuation": {
+  "view": "Fair",
+  "detail": "At Rs 335.30 on 4 December 2026, StockAnalysis shows trailing P/E 18.3, forward P/E 15.6, EV/EBITDA 8.9, P/B 4.4, ROE 26.5% and ROCE 21.0%. Its market cap of Rs 5,866 crore appears to use the pre-buyback share count, so per-share multiples may be slightly overstated. Peers on a Motilal Oswal peer page dated 6 August 2026: Blue Dart at 42.8 times, Delhivery at 230.7, Mahindra Logistics at 107.3, Gateway Distriparks at 11.5, with VRL then at 18.8. A 10 November 2026 analysis put Transport Corporation of India at about 14 and TCI Express at about 22. VRL is cheaper than most peers, but P/B of 4.4 is not low for a trucking business and earnings sit on a margin management expects to ease. I could not find a sourced figure for VRL's own historical average P/E, so the comparison with its own history is missing.",
+  "source_url": "https://stockanalysis.com/quote/nse/VRLLOG/statistics/"
+ },
+ "multibagger_case": {
+  "potential": "Medium",
+  "why": "Positives: a large, fragmented road freight market where organised carriers can take share, about 26% return on equity, low debt, a stable unpledged 60.24% promoter stake, a buyback, and a starting P/E of about 18 that does not price in perfection. Negatives: management guides to only 9-10% volume growth and 10-12% revenue growth, the business needs Rs 250-300 crore of capex every year, and margins have swung with fuel and wages in the past. On that guidance, doubling in five to six years is plausible if margins hold; several-fold would need faster volume growth or a much higher multiple. This is a judgement, not a forecast, and most candidates do not become multibaggers.",
+  "what_must_go_right": [
+   "Tonnage growth sustains at or above 9-10% for several years as new branches in northern and eastern states mature.",
+   "EBITDA margin holds at 21-22% through fuel, wage and toll cycles.",
+   "Capex earns the 25-30% return on capital management cites, without debt building up again.",
+   "Freight repricing sticks and customers who left low-margin contracts keep returning.",
+   "Surplus cash keeps going to buybacks and dividends, with promoter holding staying unpledged."
+  ],
+  "what_could_break_it": [
+   "A diesel price fall or price competition cutting realisation, as management itself flagged.",
+   "A large wage hike or toll increases not passed on to customers.",
+   "An economic slowdown reducing goods movement by small and mid-sized businesses.",
+   "New branches in UP, Bihar and West Bengal failing to reach profitable volumes.",
+   "Rail or organised express competitors taking share, or heavy fleet capex ahead of demand."
+  ]
+ }
+}

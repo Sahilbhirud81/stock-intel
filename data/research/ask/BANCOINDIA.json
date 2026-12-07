@@ -1,0 +1,139 @@
+{
+ "symbol": "BANCOINDIA",
+ "company_name": "Banco Products (I) Limited",
+ "stock_id": "INE213C01025",
+ "isin": "INE213C01025",
+ "industry": "Automobile and Auto Components",
+ "reviewed_on": "2026-12-06",
+ "price_date": "2026-12-04",
+ "close_at_review": 702.7,
+ "technical_score": 69.8,
+ "trend": "Uptrend",
+ "screening_status": "Screened",
+ "owned": false,
+ "question": null,
+ "status": "ok",
+ "action": "BUY ON DIPS",
+ "confidence": "Medium",
+ "summary": "Banco Products is a profitable, low-debt radiator and engine-cooling maker (India plus the NRF aftermarket business in Europe) that reported about 22% revenue growth and 19% profit growth in Q2 FY27. At about 20 times earnings it is priced well below most auto-component peers, but the stock has risen 15% in a month and I could not read any management guidance. The business is good enough to own, but I would buy on a pullback rather than chase the current move.",
+ "thesis": "Why own it: return on capital is about 30%, long-term debt is small, the promoter holds 67.88% with no pledge, the dividend yield is about 3.3%, and profit has compounded at 31.7% a year over five years (Screener). The price-to-earnings multiple of about 20 is well below the 30-40 range of most peers. Why be careful: quarterly operating margin has swung between 14.5% and 24.7% over seven quarters, working capital is heavy, and standalone (India) profit fell sharply year on year in Q2. Management gives little forward disclosure, institutions own only about 4%, and CRISIL rates the company on an 'issuer not cooperating' basis. That mix justifies a discount to peers, so the stock is fairly priced rather than an obvious bargain.",
+ "reasons_for": [
+  "Q2 FY27 consolidated revenue was Rs 1,264.55 crore, up 21.8% year on year, and net profit was Rs 165.37 crore, up 19.06%; H1 FY27 revenue was up 21.9% and profit up 15.8% (MarketsMojo, 7 Nov 2026).",
+  "Quality of profit improved: operating margin excluding other income was 20.9% against 14.47% a year earlier, while other income fell to Rs 5.73 crore from Rs 58.53 crore.",
+  "Returns are high and debt is low: ROCE 30.9% and ROE 30.2%, with borrowings down to Rs 516 crore in Sep 2026 from Rs 614 crore in Mar 2026 (Screener); long-term debt is Rs 22 crore and net debt-to-equity 0.27 (MarketsMojo).",
+  "Promoter holding is steady at 67.88% with no pledging reported, and the dividend yield is about 3.3% on a payout of roughly 39-40%.",
+  "The P/E of 19.8 compares with 32-42 for Schaeffler India, Endurance, Sundram Fasteners and NRB Bearings on Screener's peer table.",
+  "The chart supports it: price is above the 50-day and 200-day averages, there is a fresh golden cross, volume is heavier on rising days, and RSI at 62 is not overbought."
+ ],
+ "reasons_against": [
+  "Margins are volatile: operating margin ranged from 14.47% to 24.68% over the last seven quarters, and the FY26 margin (17.5%) was below FY25 (19.0%).",
+  "Standalone Q2 FY27 net profit fell to Rs 75.46 crore from Rs 137.77 crore a year earlier (Quartr summary of the filing); I could not find a sourced explanation.",
+  "Disclosure is thin: I found no readable concall transcript, presentation or guidance, and CRISIL cut its rating on a Rs 20 crore bank facility to BB/Stable 'Issuer Not Cooperating' on 25 Jun 2026 because the company did not share information.",
+  "Working capital is heavy: the FY26 working-capital change was minus Rs 359 crore against operating cash flow of Rs 380 crore (MarketsMojo).",
+  "Institutional ownership is only about 4% (FII 3.98%, mutual funds 0.10%), and beta is 1.38.",
+  "The stock is up 15% in one month and sits about 11% above its 50-day and 200-day averages; the bullish flag has not yet broken out.",
+  "A large part of the business is the European aftermarket through NRF, which brings currency swings (past quarters show translation gains and losses) and exposure to European demand."
+ ],
+ "what_would_change_this_view": [
+  "Upgrade to BUY: a pullback to roughly Rs 630-665 (near the 50-day and 200-day averages at Rs 625-630) with the uptrend intact.",
+  "Upgrade to BUY: a clean breakout above the 52-week high of Rs 757 on strong volume, backed by a Q3 FY27 operating margin that stays near 19-21%.",
+  "Downgrade to KEEP ON EYE or AVOID: operating margin slipping back to 14-16%, or standalone profit continuing to fall without explanation.",
+  "Downgrade: a large debt-funded acquisition or capex, further working-capital build-up, or any promoter pledge or stake sale.",
+  "More confidence: management publishing clear guidance, or the CRISIL non-cooperation status being resolved or withdrawn."
+ ],
+ "sector_view": "Auto components are valued richly in India: MarketsMojo cites an industry P/E of about 39 and most Screener peers trade at 32-42 times earnings. Banco's 21-22% growth in H1 FY27 shows healthy demand in its segments. I did not read a dedicated sector report, so this view rests on peer multiples and the company's own numbers. The long-term question for an engine-cooling specialist is how its product mix adapts as vehicles electrify.",
+ "data_gaps": [
+  "No concall transcript, investor presentation or written report of a call could be read. Quartr lists a Q2 FY27 event dated 6 Nov 2026 but shows no content, so concall is null and there is no management guidance.",
+  "The exchange filing for Q2 FY27 was not opened (the BSE PDFs returned 403 and the NSE PDF timed out). Result figures come from MarketsMojo, Whalesbook, Screener and Quartr, which differ slightly on revenue (Rs 1,256-1,270 crore).",
+  "No sourced reason was found for the fall in standalone Q2 profit.",
+  "The CARE Ratings press release of 6 Jul 2026 could not be read (unreadable PDF). A search summary only, not a page I read, said it kept a Stable outlook and cited 3.33 million radiators of capacity, about 21.8% domestic market share and a 170-day working-capital cycle. The CARE rating level is not confirmed.",
+  "The NRF Poland factory (reported as due to start by end-February 2026), the fire at the NRF France warehouse with its pending insurance claim, and NRF's Alanko turbocharger deal appeared only in search summaries; I could not open a source page, and they are outside or at the edge of the six-month window.",
+  "The NSE filing dated 4 Aug 2026 (Regulation 30 intimation) could not be opened, so its content is unknown.",
+  "The company's own historical P/E range was not found on a page I read.",
+  "FY27 capex plans, revenue mix (OEM, aftermarket, exports, India versus Europe) and any electric-vehicle product plans were not found.",
+  "MarketsMojo quoted a price of Rs 598.50 and a 52-week high of Rs 865.45 on 7 Nov 2026, which does not match the app's 52-week high of Rs 757 or Screener's Rs 748. I used the app's price facts and Screener's valuation at Rs 703.",
+  "No promoter transactions, bulk deals or regulatory actions in the last six months were found. This is an absence of results, not confirmation that none occurred."
+ ],
+ "latest_results": {
+  "period": "Q2 FY27 (quarter ended 30 September 2026), consolidated, unaudited",
+  "headline": "Consolidated net profit was Rs 165.37 crore on revenue of Rs 1,264.55 crore; profit rose 35% over the previous quarter. The revenue figure varies slightly by outlet (Rs 1,256-1,270 crore) and was not checked against the exchange filing.",
+  "revenue_growth_yoy": "+21.80% (Rs 1,264.55 crore vs Rs 1,038.19 crore)",
+  "profit_growth_yoy": "+19.06% (Rs 165.37 crore vs Rs 138.90 crore)",
+  "margin_comment": "Operating margin excluding other income was 20.90%, up from 18.16% in Q1 FY27 and 14.47% in Q2 FY26. PAT margin was 13.16%. Other income fell to Rs 5.73 crore from Rs 58.53 crore a year earlier, so the profit growth came from operations. Margins have been volatile from quarter to quarter.",
+  "source_url": "https://www.marketsmojo.com/news/result-analysis/banco-products-q2-fy27-strong-profit-surge-masks-underlying-margin-pressures-4255710"
+ },
+ "concall": null,
+ "news": [
+  {
+   "date": "2026-11-07",
+   "type": "Results analysis",
+   "headline": "Banco Products Q2 FY27: profit up 19% YoY, revenue up 21.8%, with margin volatility flagged",
+   "impact": "Positive: strong operating growth and margin recovery to 20.9%. The article also flags volatile margins, a negative working-capital change and low institutional holding.",
+   "source_name": "MarketsMojo",
+   "source_url": "https://www.marketsmojo.com/news/result-analysis/banco-products-q2-fy27-strong-profit-surge-masks-underlying-margin-pressures-4255710"
+  },
+  {
+   "date": "2026-11-06",
+   "type": "Results",
+   "headline": "Board approves Q2 FY27 results: consolidated net profit Rs 165.37 crore, standalone net profit Rs 75.46 crore on revenue of Rs 568.21 crore",
+   "impact": "Positive: consolidated profit rose about 35% over the previous quarter, with an unmodified limited review by the auditors.",
+   "source_name": "Whalesbook",
+   "source_url": "https://www.whalesbook.com/corporate-news/English/auto/Banco-Products-Q2-Net-Profit-Jumps-to-Rs-16537-Crore/6aedbc92c6c6dccbb9173297"
+  },
+  {
+   "date": "2026-11-06",
+   "type": "Results",
+   "headline": "Standalone Q2 FY27 net profit fell to Rs 7,546 lakh from Rs 13,777 lakh a year earlier despite slightly higher standalone revenue; next results listed for 8 Feb 2027",
+   "impact": "Negative: the India standalone profit decline is unexplained in the sources I read and needs checking in the filing.",
+   "source_name": "Quartr",
+   "source_url": "https://quartr.com/companies/banco-products-india-limited_24897"
+  },
+  {
+   "date": "2026-11-06",
+   "type": "Exchange filing",
+   "headline": "Revised board-meeting outcome filed to add an omitted page of the standalone limited review report; no change to the financial results",
+   "impact": "Neutral: a clerical correction, and promoter holding is unchanged at 67.88%.",
+   "source_name": "Screener (announcements list)",
+   "source_url": "https://www.screener.in/company/BANCOINDIA/consolidated/"
+  },
+  {
+   "date": "2026-06-25",
+   "type": "Credit rating",
+   "headline": "CRISIL revises rating on Rs 20 crore bank facility to BB/Stable 'Issuer Not Cooperating' from BB+/Stable, citing no information from the company",
+   "impact": "Negative: this is about disclosure, not a view on the financials (the rating was AA/Stable in 2023 before cooperation stopped). It still shows weak engagement with outside parties.",
+   "source_name": "CRISIL Ratings",
+   "source_url": "https://www.crisil.com/mnt/winshare/Ratings/RatingList/RatingDocs/BancoProductsIndiaLimited_June%2025_%202026_RR_395513.html"
+  }
+ ],
+ "final_view": {
+  "conclusion": "Do not chase the stock at Rs 703 after a 15% rise in a month; start a small position (a low single-digit share of the portfolio) only on a dip to about Rs 630-665. The main reason to own it is roughly 20% growth with about 30% return on capital and low debt, at a P/E of about 20 against 30-plus for most peers. The main risk is that margins and standalone profit are volatile and management shares very little forward information, as the CRISIL 'issuer not cooperating' status shows. Watch the Q3 FY27 results (Quartr lists 8 Feb 2027) for operating margin holding near 19-21% and for an explanation of the standalone profit fall.",
+  "order_book_as_of": "2026-09-30",
+  "order_book": "Not applicable: Banco sells radiators and engine-cooling products to vehicle makers and the replacement market and does not report an order book. The measure that matters is sales growth: consolidated revenue rose 21.8% year on year in Q2 FY27 and 21.9% in H1 FY27, with operating margin at 20.9%.",
+  "order_book_source_url": "https://www.marketsmojo.com/news/result-analysis/banco-products-q2-fy27-strong-profit-surge-masks-underlying-margin-pressures-4255710",
+  "future_growth": "Not found. I could not read any management guidance on revenue, margin, capex or new products; no concall transcript or presentation opened, and CRISIL says the company gave it no information on performance or strategic intent. What could stop growth, from the sources read: margin volatility, heavy working capital, currency swings and European aftermarket demand through NRF.",
+  "future_growth_source_url": "https://www.crisil.com/mnt/winshare/Ratings/RatingList/RatingDocs/BancoProductsIndiaLimited_June%2025_%202026_RR_395513.html"
+ },
+ "valuation": {
+  "view": "Fair",
+  "detail": "Screener (4 Dec 2026 close, Rs 703): P/E 19.8, market cap Rs 10,051 crore, book value Rs 130 per share (about 5.4 times book), dividend yield 3.27%, ROCE 30.9%. Peers on the same page: Schaeffler India 42.2, Endurance 35.4, Sundram Fasteners 33.8, NRB Bearings 32.1, Sharda Motor 17.7, Menon Pistons 12.7. MarketsMojo (7 Nov 2026) showed P/E 17.84, EV/EBITDA 12.63 and P/BV 5.07 against a peer average P/E of about 41, with a fair value estimate of Rs 720-750. The stock is cheap against peers on P/E, but the discount is partly earned by volatile margins, low institutional ownership and thin disclosure. I did not find the company's own historical P/E range on a page I read, so the comparison with its own history is missing.",
+  "source_url": "https://www.screener.in/company/BANCOINDIA/consolidated/"
+ },
+ "multibagger_case": {
+  "potential": "Medium",
+  "why": "The ingredients are partly there: profit compounded at 31.7% a year over five years, ROE is about 30%, debt is low, the promoter is unpledged and the P/E of about 20 is not paying for perfection. Against that, radiators and engine cooling are a mature, cyclical product, and margins swing widely. I found no stated growth plan, capex programme or new-product roadmap to show how a Rs 10,000 crore company multiplies several-fold. This is a judgement, not a forecast; most candidates do not become multibaggers.",
+  "what_must_go_right": [
+   "Revenue keeps growing in the mid-to-high teens, with NRF's European aftermarket business gaining share.",
+   "Operating margin settles near 19-21% instead of swinging between 14% and 25%.",
+   "Working capital is brought under control so that profit converts to cash.",
+   "The company finds growth beyond conventional engine radiators as vehicles electrify; I found no sourced evidence on this.",
+   "Disclosure improves enough to attract institutional investors and narrow the valuation discount to peers."
+  ],
+  "what_could_break_it": [
+   "A shift to electric vehicles reducing demand for conventional engine-cooling products faster than the company adapts.",
+   "A European slowdown or adverse currency moves hitting NRF.",
+   "Aluminium and copper price swings or pricing pressure from vehicle makers squeezing margins.",
+   "A large debt-funded acquisition or poor capital allocation.",
+   "Continued opacity towards rating agencies and investors, keeping the stock at a permanent discount."
+  ]
+ }
+}

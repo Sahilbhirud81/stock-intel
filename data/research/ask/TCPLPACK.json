@@ -1,0 +1,170 @@
+{
+ "symbol": "TCPLPACK",
+ "company_name": "TCPL Packaging Limited",
+ "stock_id": "INE822C01015",
+ "isin": "INE822C01015",
+ "industry": null,
+ "reviewed_on": "2026-12-07",
+ "price_date": "2026-12-04",
+ "close_at_review": 4537.3,
+ "technical_score": 88.7,
+ "trend": "Uptrend",
+ "screening_status": "Screened",
+ "owned": false,
+ "question": null,
+ "status": "ok",
+ "action": "BUY ON DIPS",
+ "confidence": "Medium",
+ "summary": "TCPL Packaging reported a record September 2026 quarter, with sales up about 22% and profit up about 58%, though against a weak year-ago base. The stock has risen about 74% in six months to roughly 30 times trailing earnings, well above its own history and its packaging peers. The business is worth owning, but the price is already paying for the recovery and for an unproven battery-film venture, so buy on a pullback rather than at the 52-week high.",
+ "thesis": "TCPL is one of India's larger folding-carton and flexible-packaging converters, with 10 plants, about 29% of FY26 revenue from exports, roughly 18% return on equity, 55.7% promoter holding with no pledge and 26 straight years of dividends. Earnings are recovering sharply after a poor FY26 (profit about Rs 98 crore, Q4 down 43%), and margins are widening with scale. Against that, debt is meaningful (about Rs 580-650 crore, roughly 2x EBITDA), core growth has been about 14% a year rather than exceptional, and the stock has re-rated from a high-teens to a roughly 30x multiple, partly on a lithium-ion battery separator plan with no customers, no revenue and no proven technology yet. It is a good business at a full price.",
+ "reasons_for": [
+  "Record Q2 FY27: revenue from operations about Rs 561 crore (+22% YoY), EBITDA about Rs 100 crore (+28%), PAT Rs 45.3 crore (+58%); H1 FY27 PAT Rs 85.3 crore (+67%).",
+  "EBITDA margin rose about 100 bps to 17.7% despite higher raw-material and freight costs; management attributes it to pricing and operating leverage.",
+  "Growth was described as a mix of volume and price, led by domestic cartons and flexible packaging; quarterly interest cost fell to Rs 15.2 crore from Rs 19.7 crore.",
+  "Promoter holding steady at 55.74% with zero pledging; institutional holding rising (about 15.8%).",
+  "Chart is strong: price above the 50 and 200 DMA, RSI 59 (not overbought), flat base within 5% of the 52-week high, heavy volume on 4 December.",
+  "Battery separator film is a real long-term option, entered in small phases (about Rs 125 crore over 18 months) rather than as a balance-sheet bet."
+ ],
+ "reasons_against": [
+  "Valuation is stretched: trailing P/E about 29-33x versus a reported 5-year average near 19x and peers mostly at 11-20x; P/B above 5x.",
+  "The 58% profit growth is flattered by a weak Q2 FY26 base; FY26 revenue grew only about 2% and profit fell about 31%.",
+  "Debt of about Rs 580-650 crore against net worth of about Rs 783 crore (debt/equity about 0.8); management says debt reduction is not a priority, and the battery capex adds to it.",
+  "Battery separators are not a natural extension of packaging: no signed contracts, no near-term revenue, and Chinese imports set prices.",
+  "The Noida subsidiary (smartphone packaging) underperformed and expected exports did not materialise; US export ramp-up is slower than management hoped.",
+  "Working capital of about 110 days is a level management itself says it is unhappy with.",
+  "Liquidity is only moderate (median turnover about Rs 3.6 crore a day) and volatility is high, so falls can be sharp.",
+  "One research site (MarketsMojo) put fair value at Rs 3,800-4,000 at results time, below the current price."
+ ],
+ "what_would_change_this_view": [
+  "Upgrade to BUY: a pullback into the Rs 3,800-4,000 zone with the business trend intact, or two more quarters of 20%+ revenue growth with EBITDA margin at or above 17.5% that pull the trailing P/E toward the mid-20s.",
+  "Upgrade: signed supply contracts or customer qualification for separator films with a named battery maker.",
+  "Downgrade to AVOID: EBITDA margin slipping back toward 15% on paperboard, polymer or freight costs, as happened in Q4 FY26.",
+  "Downgrade: debt/EBITDA rising well above 2.5x because of battery capex or the Brandart joint venture, or battery capex escalating before any customer is signed.",
+  "Downgrade: any promoter pledging or a meaningful promoter stake sale.",
+  "A decisive close below the 50 DMA (about Rs 4,250) would say the breakout has failed and the lower buy zone is more likely."
+ ],
+ "sector_view": "Indian folding-carton and flexible-packaging demand is tied to FMCG, food, pharma and electronics consumption and grows steadily; one analyst estimates about 8-10% a year, which is the author's estimate and not sourced data. The sector is competitive and exposed to paperboard and polymer prices, which is why most listed packaging peers trade at 11-20x earnings. TCPL earns a premium for better returns and its export base. Battery separator film is a near-zero market in India today that depends on domestic cell factories actually being built.",
+ "data_gaps": [
+  "The official concall transcript (company site PDF and BSE filing) could not be read: the BSE link returned 403 and the company PDF did not parse as text. The concall section relies on written reports from GuruFocus and Multibagg.",
+  "The company's own Q2 FY27 press release, investor presentation and August 2026 new-business press release also did not parse, so result figures come from MarketsMojo and secondary reports, which differ slightly on revenue (Rs 561.0 crore net sales vs Rs 564.6 crore total income).",
+  "Separator project capex (about Rs 125 crore), capacity (70 million sq m) and timeline come from secondary sources, not a company document I could read. A Q4 FY28 commercial-production target and an eventual 500 million sq m capacity appeared only in search summaries and are unverified.",
+  "The company's own 5-year average or median P/E was seen only in a search summary (Wisesheets, about 18.9x average); the page was not opened and its date is unclear. The Value Research page returned 403.",
+  "Debt figures are inconsistent across sources (Rs 579-650 crore total borrowings; debt/equity 0.34 vs 0.83-0.85; debt/EBITDA 1.9x vs 2.36x); the September 2026 balance sheet was not read directly.",
+  "No sourced volume growth percentage, capacity utilisation or FY27 capex figure from management; the 'normal capex of Rs 140-150 crore a year' is a Substack author's statement.",
+  "No reason was found for the volume spike on 4 December 2026 (the owner's app shows 10.6x, one source says about 7-8x the 60-day average); bulk and block deal data were not checked.",
+  "A company-site headline about Sangita Jindal reducing her stake to 0.22% (June 2026) appeared only in a search summary and was not verified; she is not identified as a promoter in the sources read.",
+  "Brandart joint venture stake and investment amount are not disclosed.",
+  "The 200 DMA differs between the owner's app (Rs 3,308) and one external source (Rs 3,623); the app figure was used."
+ ],
+ "latest_results": {
+  "period": "Q2 FY27 (quarter ended 30 September 2026), consolidated",
+  "headline": "Record quarter: net sales Rs 561.01 crore and PAT Rs 45.30 crore; quarterly income crossed Rs 500 crore and EBITDA Rs 100 crore for the first time.",
+  "revenue_growth_yoy": "+21.83% (net sales Rs 561.01 crore vs Rs 460.48 crore); total income Rs 564.6 crore, +20.2%",
+  "profit_growth_yoy": "+57.73% (PAT Rs 45.30 crore vs Rs 28.72 crore); +13.2% QoQ",
+  "margin_comment": "Operating margin excluding other income 17.20%, up 212 bps YoY; EBITDA margin including other income about 17.7%, up about 100 bps. PAT margin 8.07% vs 6.24%. Effective tax rate rose to 26.66%.",
+  "source_url": "https://www.marketsmojo.com/news/result-analysis/tcpl-packaging-q2-fy27-strong-volume-growth-drives-5773-profit-surge-despite-premium-valuation-4254558"
+ },
+ "concall": {
+  "quarter": "Q2 FY27",
+  "date": "2026-11-06",
+  "source_type": "Written report of the call",
+  "highlights": [
+   "Total income rose 20.2% to Rs 564.6 crore, PAT 57.7% to Rs 45.3 crore and cash profit 44% to Rs 84.9 crore.",
+   "Management said growth was a healthy mix of volume and price, led by domestic paperboard cartons and flexible packaging; exports were 'satisfactory'.",
+   "Battery separator film: phase one could support up to Rs 200 crore of revenue, and management spoke of Rs 1,000-2,000 crore at full scale. It starts with water-based coating and later integrates backward into wet-process extrusion. No contracts are signed; prospects named publicly include Reliance, Amara Raja, Exide and Ola.",
+   "The Noida subsidiary underperformed because higher memory-chip prices hurt smartphone volumes and expected exports did not materialise; management called this temporary.",
+   "Chennai plant utilisation is improving; management hopes to add another line in 2027.",
+   "Leverage is about 2x debt/EBITDA; management considers debt reasonable and does not prioritise reducing it.",
+   "Management is not satisfied with working capital and aims to improve it; no target given.",
+   "In flexible packaging the stated focus is return on capital, not volume."
+  ],
+  "growth_guidance": "No formal numeric guidance. Management said the separator project will occupy it for the next few years while it stays focused on the growing Indian packaging market; no other new project was announced.",
+  "margin_guidance": "No number. Management said margins can keep improving if scale and operating leverage continue, but called the environment unpredictable.",
+  "capex_expansion": "Battery separator film through wholly owned TCPL Energy Materials Ltd (incorporated 24 September 2026), built in phases; possible additional line at Chennai in 2027. The reports of the call gave no overall capex figure.",
+  "order_book": "Not applicable: packaging converter supplying FMCG, tobacco and other customers on a running basis; no order book disclosed.",
+  "key_risk": "The separator business has no customers or revenue yet and must compete with Chinese imports that set global prices; in the core business, raw-material and freight costs and slow export customer additions.",
+  "key_takeaway": "The core packaging business is at record scale with improving margins. The battery venture is a long-dated, unproven option that management is funding cautiously.",
+  "source_url": "https://www.gurufocus.com/news/9186853/tcpl-packaging-ltd-bom523301-q2-2027-earnings-call-highlights-record-quarterly-revenue-and-ebitda-as-tcpl-packaging-ltd-crosses-rs-500-crore-income-milestone"
+ },
+ "news": [
+  {
+   "date": "2026-12-04",
+   "type": "Price action",
+   "headline": "Stock closed up 6.74% on heavy volume after an intraday high of Rs 4,712; no company-specific catalyst reported",
+   "impact": "Neutral: it shows buying interest near the 52-week high, but no fundamental reason was found, so it does not change the business view.",
+   "source_name": "MarketsMojo",
+   "source_url": "https://www.marketsmojo.com/news/stocks-in-action/tcpl-packaging-gains-415-key-momentum-shifts-and-intraday-surge-highlight-week-4284971"
+  },
+  {
+   "date": "2026-11-17",
+   "type": "Joint venture",
+   "headline": "TCPL announces strategic joint venture with Brandart S.p.A., Italy, through a Singapore company, to explore Asia-Pacific packaging opportunities",
+   "impact": "Neutral: it opens a new avenue, but the stake and investment amount are not yet disclosed.",
+   "source_name": "6ix (NSE filing summary)",
+   "source_url": "https://6ix.com/news/tcpl-packaging-limited-has-informed-the-exchange-regarding-a-press-release-dated-november-17-2026-titled-strategic-joint-venture"
+  },
+  {
+   "date": "2026-11-06",
+   "type": "Results",
+   "headline": "Q2 FY27: net sales up 21.8% to Rs 561 crore, PAT up 57.7% to Rs 45.3 crore; record quarter",
+   "impact": "Positive: strong recovery with margin expansion, though against a weak base.",
+   "source_name": "MarketsMojo",
+   "source_url": "https://www.marketsmojo.com/news/result-analysis/tcpl-packaging-q2-fy27-strong-volume-growth-drives-5773-profit-surge-despite-premium-valuation-4254558"
+  },
+  {
+   "date": "2026-11-06",
+   "type": "Concall",
+   "headline": "Management reiterates phased battery separator plan, flags Noida weakness and slow export customer additions; no formal guidance",
+   "impact": "Neutral: confident tone on the core business, but no numbers to hold management to and the new venture has no customers.",
+   "source_name": "Multibagg",
+   "source_url": "https://www.multibagg.ai/market-pulse/articles/tcpl-packaging-crosses-quarterly-milestones-concall-cmwc03r6r006m2rpblina472k"
+  },
+  {
+   "date": "2026-09-24",
+   "type": "New subsidiary",
+   "headline": "TCPL Energy Materials Ltd incorporated for the lithium-ion battery separator film business",
+   "impact": "Neutral: a formal step on the diversification; revenue is years away.",
+   "source_name": "Equity Essence India (Substack)",
+   "source_url": "https://equityessenceindia.substack.com/p/tcpl-packaging-q2-fy27-decoded"
+  },
+  {
+   "date": "2026-08-12",
+   "type": "Diversification and price action",
+   "headline": "Stock jumped about 20% on roughly 40 times normal volume after Q1 FY27 results and the battery separator film announcement (about Rs 125 crore over 18 months, 70 million sq m a year)",
+   "impact": "Positive for sentiment, mixed for the business: it adds a growth option, but also execution risk in an unrelated field and much of the re-rating.",
+   "source_name": "Equity Essence India (Substack)",
+   "source_url": "https://equityessenceindia.substack.com/p/tcpl-packaging-q2-fy27-decoded"
+  }
+ ],
+ "final_view": {
+  "conclusion": "Do not buy at the current price near Rs 4,537; build a small starter position only on a dip into roughly Rs 3,800-4,000, and keep it a modest share of the portfolio given moderate liquidity. The main reason is that the core packaging business is growing about 20% with widening margins, a stable unpledged promoter holding and returns on equity near 18%. The main risk is paying about 30 times trailing earnings, against a history near 19 times, for a business with meaningful debt and an untested battery-film venture, when a single bad quarter on input costs could de-rate the stock. Watch the Q3 FY27 results (due around February 2027) for margin holding near 17.5%, the debt level, and any signed separator customer.",
+  "order_book_as_of": "2026-09-30",
+  "order_book": "Not applicable: TCPL is a packaging converter without a disclosed order book. The measure that matters is sales and volume growth: Q2 FY27 net sales grew 21.83% YoY to Rs 561.01 crore, which management described as a mix of volume and price (no volume percentage was disclosed in the sources read).",
+  "order_book_source_url": "https://www.marketsmojo.com/news/result-analysis/tcpl-packaging-q2-fy27-strong-volume-growth-drives-5773-profit-surge-despite-premium-valuation-4254558",
+  "future_growth": "Management has given no formal revenue or margin guidance. It has said margins can improve further with scale, that it hopes to add a line at Chennai in 2027, and that the battery separator film project (reported as about Rs 125 crore over 18 months for about 70 million sq m a year) could support up to Rs 200 crore of revenue in phase one and Rs 1,000-2,000 crore at full scale in later years. These are management statements and aspirations, not facts. What could stop it: no separator customer is signed, Chinese imports set pricing, India's cell-manufacturing ecosystem may be slow, paperboard, polymer and freight costs can squeeze margins as in Q4 FY26, the Noida and export ramp-ups are behind plan, and debt is already about 2x EBITDA.",
+  "future_growth_source_url": "https://www.multibagg.ai/market-pulse/articles/tcpl-packaging-crosses-quarterly-milestones-concall-cmwc03r6r006m2rpblina472k"
+ },
+ "valuation": {
+  "view": "Expensive",
+  "detail": "Trailing P/E is 31.4x, P/B 5.3x and EV/EBITDA 14.1x at a market cap of about Rs 4,157 crore (StockAnalysis, price of 4 December 2026). MarketsMojo showed 32.9x at results time against an industry average of about 17x, with peers EPL 17.6x, AGI Greenpac 12.2x, Polyplex 18.2x and Uflex 6.1x. A search summary of Wisesheets gave TCPL's own 5-year average P/E as about 18.9x and 10-year median as 15.9x; I did not open that page and its date is unclear. A Substack analyst's own estimate puts the stock at about 24x FY27 earnings, so part of the premium unwinds if H2 FY27 holds. On trailing numbers the stock is well above both its own history and its peers.",
+  "source_url": "https://stockanalysis.com/quote/nse/TCPLPACK/statistics/"
+ },
+ "multibagger_case": {
+  "potential": "Medium",
+  "why": "The ingredients are partly there: a five-year sales CAGR of about 14% and operating-profit CAGR of about 20%, five-year average ROE near 19%, unpledged promoters, a long dividend record, a growing export franchise and a battery-separator option that management says could one day match the size of the current business. But the market cap has already roughly doubled since March 2026 to above Rs 4,100 crore at about 30x earnings, core packaging is a steady rather than explosive market, debt is meaningful, and the battery leg is unproven. A several-fold rise from here would need the separator business to actually work, not just the core to compound. This is a judgement, not a forecast; most such candidates do not get there.",
+  "what_must_go_right": [
+   "Core packaging keeps growing in the mid-to-high teens with EBITDA margin at or above 17%.",
+   "Separator films win qualification and contracts from Indian cell makers and earn acceptable returns against Chinese pricing.",
+   "Chennai and exports scale up, and Noida recovers.",
+   "Debt stays near or below 2x EBITDA while capex is funded largely from cash flow, and working capital improves.",
+   "The valuation multiple does not shrink back to the historical high-teens."
+  ],
+  "what_could_break_it": [
+   "The separator venture absorbs capital for years with no customers or with poor margins.",
+   "Raw-material or freight spikes compress margins, as in Q4 FY26.",
+   "Customer concentration in large FMCG and tobacco clients, or loss of a key account.",
+   "Leverage rising through battery capex and the overseas joint venture.",
+   "De-rating from about 30x toward the historical average even if earnings grow."
+  ]
+ }
+}

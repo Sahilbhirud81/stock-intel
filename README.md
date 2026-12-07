@@ -60,6 +60,9 @@ Run as `.venv\Scripts\python -m stockintel <command>` with `PYTHONPATH=src`.
 | `sync` | Two-way sync with GitHub: commit, pull, push. Refuses while the repo is public |
 
 | `ai-review [SYMBOLS]` | AI analyst view of each holding with web research: action, reasons, results, concall, news with source links |
+| `portfolio-ai-review` | AI review of the whole portfolio: which holdings to buy more, hold, partly sell, reduce or exit, ranked (runs after `ai-review` automatically) |
+| `ask COMPANY [--question "..."]` | Ask the AI about any NSE/BSE company: information, conclusion, order book, future growth, valuation and buy / buy on dips / keep on eye / avoid (or hold / reduce / exit if you own it) |
+| `keep-on-eye` | Timing shortlist from the market scan, each researched by the AI for growth, valuation and a multibagger case. Candidates, not predictions |
 | `dashboard` | Rebuilds the HTML dashboard page `dashboard/dashboard.html` (`--open` to open it) |
 
 Start everything: double-click `Run Application.bat` (rebuilds the HTML dashboard, starts the app and

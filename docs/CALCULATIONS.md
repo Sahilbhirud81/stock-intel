@@ -150,3 +150,23 @@ days: 1.5x or more = heavier on rising days; 0.67x or less = heavier on falling 
 Not a calculation. Claude Code is given the price facts (not your share count or cost) and may search
 the web. Its answer is kept only if the action is one of the eight allowed, and each result, concall
 and news item is kept only if it carries a source link. Confidence defaults to Low if not stated.
+
+## Final view, portfolio review, Ask and Keep on Eye
+
+- **Final view** (per holding): conclusion (opinion), order book and future growth (each kept only with a
+  source link, or stated as "Not applicable: ..." / "Not found").
+- **Valuation**: Cheap / Fair / Expensive / Not found, kept only with a source link. **Multibagger case**:
+  High / Medium / Low / Not enough evidence; any other label becomes "Not enough evidence". It is a judgement.
+- **Portfolio review**: one AI pass over the stored per-holding reviews, with no web access. It may only use
+  holdings that exist and the allowed actions; a holding it misses keeps its own stock-level action; a holding
+  never reviewed gets WAIT. Share counts and cost are not sent.
+- **Ask**: company matched by exact NSE symbol or BSE code, else by all words of the name (most traded
+  first). Owned companies use the holding actions; others use BUY, BUY ON DIPS, KEEP ON EYE, AVOID. A
+  malformed answer is requested once more; a failed answer is never saved.
+- **Keep on Eye shortlist**: status Screened; liquidity Liquid or Moderate; trend "Uptrend" or "Above 200 DMA,
+  mixed"; not owned; price at most 12% above the 50-day average; RSI under 75. Timing points: golden cross in
+  the last 30 trading days 3 (approaching 2); pattern near breakout 3 (breakout 2); rounding-bottom breakout
+  confirmed or retest 3; buying volume bias 1; at or within 5% of the 52-week high 1. At least 3 points; at most
+  2 per industry; ranked by points then technical score; top 12 researched.
+- **Keep on Eye order**: verdict (BUY, BUY ON DIPS, KEEP ON EYE, AVOID), then multibagger case, then
+  valuation, then timing points, then technical score.

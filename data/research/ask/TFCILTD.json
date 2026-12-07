@@ -1,0 +1,183 @@
+{
+ "symbol": "TFCILTD",
+ "company_name": "Tourism Finance Corporation of India Limited",
+ "stock_id": "INE305A01023",
+ "isin": "INE305A01023",
+ "industry": null,
+ "reviewed_on": "2026-12-07",
+ "price_date": "2026-12-04",
+ "close_at_review": 174.6,
+ "technical_score": 79.6,
+ "trend": "Uptrend",
+ "screening_status": "Screened",
+ "owned": false,
+ "question": null,
+ "status": "ok",
+ "action": "AVOID",
+ "confidence": "Medium",
+ "summary": "TFCI is a small, clean, heavily over-capitalised wholesale lender (gross AUM about Rs 2,215 crore, net NPA nil, CRAR 54.7%), but the share price has risen about 150% in a year while the loan book grew about 14-16%. At about 50 times earnings and 5.8 times book for a business earning under 10% return on equity, the price already pays for many years of growth that has not yet been delivered. I would not buy at Rs 175; the business is fine, the price is not.",
+ "thesis": "The case for owning TFCI is a specialist hotel and real-estate project lender with almost no bad loans, very low leverage (debt about 0.8 times equity) and room to grow the book several-fold without raising equity. The case against is stronger today. Loan growth is mid-teens, not explosive. Screener shows ROE at 9.75% and five-year sales growth of 1.37%. The book is 67 borrowers with about 69% in hotels and real estate, so one or two bad accounts would matter. Promoter holding is only 3.85%. The first-half profit jump was inflated by a one-time tax-refund credit in Q1. A lender with these returns normally trades at 1-2.5 times book, not 5.8 times. The rally looks driven more by momentum than by earnings, and the company itself told the exchanges twice in November that it has no undisclosed information behind the move.",
+ "reasons_for": [
+  "Asset quality is clean: gross NPA 0.37% and net NPA nil at September 2026, with 100% provision cover reported.",
+  "Very strong capital: CRAR 54.68% and Tier 1 53.55%, with borrowings about 0.83 times equity (my calculation), so the book can grow for years without diluting shareholders.",
+  "Core earnings are improving: H1 FY27 net interest income rose 23% to Rs 84.23 crore and NIM rose to 6.76% from 6.20%.",
+  "Q2 FY27 profit rose about 33% year on year to Rs 38.6 crore without one-offs, on revenue up about 21%.",
+  "Management, as reported in July 2026, targets Rs 3,000 crore of sanctions and about Rs 2,800 crore AUM by end-FY27, and is diversifying beyond hotels.",
+  "FII holding rose from 2.77% in March 2026 to 9.46% in September 2026.",
+  "The chart is strong: uptrend, price above the 50 and 200 DMA, and heavier volume on rising days."
+ ],
+ "reasons_against": [
+  "Valuation is extreme for a lender: P/E 49.8 and P/B 5.81 against ROE of 9.75% (Screener, 7 Dec 2026). Screener's peer median P/E is 12.2.",
+  "Market cap of about Rs 8,146 crore is roughly 3.7 times the entire gross AUM of Rs 2,215 crore (my calculation).",
+  "The share price is up about 153% in a year while gross loans grew 14% and AUM 16%, so most of the move is re-rating, not earnings.",
+  "Q1 FY27 profit of Rs 61.2 crore included about Rs 34 crore of one-time interest on a tax refund. The sustainable quarterly profit is nearer Rs 39 crore, about 52 times annualised (my calculation).",
+  "The book is concentrated: 67 borrowers, with hotels 40% and real estate 29% of loans, both cyclical project-finance exposures.",
+  "Promoter holding is just 3.85%, down from 17.67% in December 2023, so there is no strong owner with skin in the game.",
+  "Cost of borrowing is high at about 9.5% and funding is mostly bank loans, which limits how cheaply it can compete as it scales.",
+  "RSI is near 70 and the price is 65% above its 200 DMA. The company issued two clarifications on price and volume movement in November 2026."
+ ],
+ "what_would_change_this_view": [
+  "A fall to roughly 2.5-3 times book, about Rs 75-90 on the Rs 30.1 book value shown by Screener (my calculation), with asset quality intact.",
+  "Evidence that AUM is compounding at 25-30% a year, for example reaching the roughly Rs 2,800 crore FY27 target, with net NPA staying near nil.",
+  "ROE moving sustainably to the mid-teens as leverage rises, without one-off income.",
+  "A strong strategic or promoter shareholder taking a meaningful stake, or a clearly disclosed reason for the re-rating.",
+  "On the negative side: any slippage in a large hotel or real-estate account, or a rise in gross NPA above 1%, would confirm staying away."
+ ],
+ "sector_view": "Hotel and real-estate credit demand in India appears healthy, and TFCI's own book shows nil net NPA. No independent sector report was read for this review, so this view rests on the company's numbers and management's reported comments. Wholesale project lending is cyclical and lumpy, and specialist lenders face competition from banks with cheaper funds. Screener's term-lending comparables (PFC, HUDCO, IREDA) trade at single-digit to high-teens P/E, which shows how far TFCI's multiple has moved from the group.",
+ "data_gaps": [
+  "No official transcript of the Q2 FY27 call could be opened. The BSE presentation link returned 403 and the company's presentation and results PDFs did not render as text, so call commentary is not covered and the presentation figures come from a written report of it.",
+  "The exact date of the Q2 FY27 call, and whether one was held, is not confirmed; Screener only lists 'Nov 2026'.",
+  "H1 FY27 sanctions and disbursements were not found, so progress against the Rs 3,000 crore sanction target cannot be checked.",
+  "The FY27 targets come from a July 2026 media report that does not name the manager quoted. No updated or multi-year (FY28-FY29) guidance was found.",
+  "No reliable page was read with the stock's 5- or 10-year average P/B or P/E.",
+  "The CARE (August 2026) and Infomerics (October 2026) rating rationales could not be read, so rating, top-borrower concentration and rating-agency concerns are not covered.",
+  "Pledge data and the current large non-promoter shareholders were not verified.",
+  "Q2 figures are taken from secondary sites (StockWatch, Sahi, Screener), not directly from the exchange filing; revenue differs slightly between sources (Rs 80.18 crore from operations against Rs 81.39 crore total income).",
+  "The reason for the 131% six-month price rise was not found beyond results and momentum."
+ ],
+ "latest_results": {
+  "period": "Q2 FY27 (quarter ended 30 September 2026), standalone",
+  "headline": "Net profit Rs 38.59 crore against Rs 29.07 crore a year earlier; total income Rs 81.39 crore (revenue from operations Rs 80.18 crore). Sequentially profit fell 37% because Q1 carried a one-time tax-refund credit of about Rs 34 crore.",
+  "revenue_growth_yoy": "About +21% to +22% (Rs 80.2-81.4 crore against Rs 66.5 crore)",
+  "profit_growth_yoy": "About +33% (Rs 38.59 crore against Rs 29.07 crore)",
+  "margin_comment": "Net profit margin rose to about 47.4% from 43.7%. Gross NPA was 0.37% (0.41% in June 2026, 0.22% a year earlier), net NPA nil and CRAR 54.68%. H1 FY27 NIM was 6.76%, below the 7.59% reported for Q1.",
+  "source_url": "https://www.stockwatch.live/in/stocks/tourism-finance-corporation-of-india-526650"
+ },
+ "concall": {
+  "quarter": "Q2 / H1 FY27",
+  "date": "2026-11-03 (date of the results and H1 FY27 investor presentation; Screener lists a call in November 2026 but I could not confirm its exact date)",
+  "source_type": "Company presentation or filing (read through a written report of the H1 FY27 presentation; the PDF itself did not render as text and no call transcript could be opened)",
+  "highlights": [
+   "H1 FY27 profit after tax was Rs 99.80 crore, up 67% from Rs 59.62 crore, helped by other income more than tripling to Rs 60.20 crore from Rs 18.94 crore.",
+   "Net interest income was Rs 84.23 crore, up 23%. NIM was 6.76% against 6.20%.",
+   "Gross loans were Rs 2,111.43 crore (up 14%). Gross AUM including project NCDs was Rs 2,214.68 crore (up 16%).",
+   "There were 67 loan borrowers. Loan mix: hotels 40%, real estate 29%, infrastructure and social infrastructure 12%, manufacturing 10%, financial services 9%.",
+   "Gross NPA was 0.37%, net NPA 0%, CRAR 54.68% and Tier 1 53.55%.",
+   "Borrowings were Rs 1,157.73 crore, of which bank borrowings were Rs 976.72 crore. Cost of borrowings was 9.53%.",
+   "Book value per share was Rs 29.84 and tangible net worth Rs 1,381.53 crore."
+  ],
+  "growth_guidance": "The H1 FY27 presentation, as reported, gives no target. Separately, a July 2026 media report says management targets Rs 3,000 crore of sanctions in FY27 (Rs 2,000 crore in FY26) and AUM of about Rs 2,800 crore by end-FY27 (https://www.whalesbook.com/news/English/bankingfinance/TFCI-Targets-indian-rupee3000-Crore-in-Loan-Sanctions-for-FY27/6a66e398d1570ec59e54bdb3).",
+  "margin_guidance": "Not found. Reported H1 FY27 NIM was 6.76% and cost of borrowings 9.53%.",
+  "capex_expansion": "Not a capex business. Per the July 2026 report, management plans Rs 500 crore of new hotel sanctions in smaller cities, Rs 900 crore of residential real-estate lending and an entry into data-centre financing.",
+  "order_book": "Not applicable: a lender. Gross AUM was Rs 2,214.68 crore at 30 September 2026, up 16% year on year.",
+  "key_risk": "Concentrated wholesale book (67 borrowers, about 69% hotels and real estate). The written report notes gross NPA rose from 0.22% a year ago and that other income, which drove H1 profit, has no stated plan to recur.",
+  "key_takeaway": "Core lending is growing at a mid-teens rate with clean asset quality, but the headline 67% H1 profit growth overstates the run-rate because of one-time other income.",
+  "source_url": "https://www.multibagg.ai/market-pulse/articles/tfci-h1fy27-profit-income-mix-ppt-cmw30ba5a000f2co2rfq1218o"
+ },
+ "news": [
+  {
+   "date": "2026-11-27",
+   "type": "Exchange clarification",
+   "headline": "TFCI tells the exchanges it has disclosed all material information and that the price and volume movement is market-driven (a similar clarification was given on 12 Nov 2026)",
+   "impact": "Negative: the rally has no disclosed business trigger, which points to momentum.",
+   "source_name": "StockWatch",
+   "source_url": "https://www.stockwatch.live/in/stocks/tourism-finance-corporation-of-india-526650"
+  },
+  {
+   "date": "2026-11-26",
+   "type": "Price action",
+   "headline": "Stock hits an all-time high of Rs 174.45; P/E 49 and P/BV 6.12, with average ROE of 8.81%",
+   "impact": "Neutral: strong momentum, but the same report flags elevated valuation and below-average quality scores.",
+   "source_name": "MarketsMojo",
+   "source_url": "https://www.marketsmojo.com/news/stocks-in-action/tourism-finance-corporation-of-india-ltd-hits-all-time-high-at-rs17445-4275107"
+  },
+  {
+   "date": "2026-11-05",
+   "type": "Results analysis",
+   "headline": "H1 FY27 profit rose 67% as other income more than tripled; AUM Rs 2,214.68 crore, up 16%",
+   "impact": "Neutral: core NII growth of 23% is good, but headline growth is inflated by non-recurring other income.",
+   "source_name": "Multibagg.ai",
+   "source_url": "https://www.multibagg.ai/market-pulse/articles/tfci-h1fy27-profit-income-mix-ppt-cmw30ba5a000f2co2rfq1218o"
+  },
+  {
+   "date": "2026-11-03",
+   "type": "Quarterly results",
+   "headline": "Q2 net profit Rs 38.6 crore, up 32.65% year on year; revenue Rs 80.2 crore, up 20.6%",
+   "impact": "Positive: steady core growth with nil net NPA.",
+   "source_name": "Sahi",
+   "source_url": "https://www.sahi.com/news/tourism-finance-corp-reports-q2-net-profit-of-38-6-crore-up-32-65-yoy"
+  },
+  {
+   "date": "2026-10-14",
+   "type": "Board change",
+   "headline": "LIC-nominee director Parkash Chand resigns effective 13 Oct 2026; Vandana Sinha (LIC nominee) appointed on 3 Nov 2026",
+   "impact": "Neutral: a routine nominee replacement.",
+   "source_name": "StockWatch",
+   "source_url": "https://www.stockwatch.live/in/stocks/tourism-finance-corporation-of-india-526650"
+  },
+  {
+   "date": "2026-09-30",
+   "type": "Shareholding",
+   "headline": "Promoter holding unchanged at 3.85%; FII holding up to 9.46% from 2.77% in March 2026",
+   "impact": "Neutral: FII buying is supportive, but promoter ownership is very low and fell from 17.67% in December 2023.",
+   "source_name": "Screener",
+   "source_url": "https://www.screener.in/company/526650/"
+  },
+  {
+   "date": "2026-07-27",
+   "type": "Management guidance",
+   "headline": "TFCI targets Rs 3,000 crore of loan sanctions and about Rs 2,800 crore AUM for FY27; plans data-centre financing",
+   "impact": "Positive if delivered; management also flagged a 15-20% rise in construction costs as a risk.",
+   "source_name": "Whalesbook",
+   "source_url": "https://www.whalesbook.com/news/English/bankingfinance/TFCI-Targets-indian-rupee3000-Crore-in-Loan-Sanctions-for-FY27/6a66e398d1570ec59e54bdb3"
+  },
+  {
+   "date": "2026-07-24",
+   "type": "Quarterly results",
+   "headline": "Shares jump over 7% to a record Rs 88.08 as Q1 FY27 profit doubles to Rs 61 crore",
+   "impact": "Neutral: the doubling was driven largely by a one-time tax-refund interest credit of about Rs 34 crore.",
+   "source_name": "Business Today",
+   "source_url": "https://www.businesstoday.in/markets/stocks/story/tfci-shares-jump-over-7-to-hit-record-high-as-q1-profit-doubles-545030-2026-07-24"
+  }
+ ],
+ "final_view": {
+  "conclusion": "Do not buy TFCI at the current price of about Rs 175. The main reason is valuation: about 50 times earnings and 5.8 times book for a lender with under 10% ROE and mid-teens loan growth. The main risk if you buy anyway is a sharp de-rating if momentum fades or a single large hotel or real-estate account slips in a 67-borrower book. Watch whether AUM reaches the roughly Rs 2,800 crore management target by March 2027, whether net NPA stays nil in the Q3 FY27 results, and reconsider only on a much lower price-to-book.",
+  "order_book_as_of": "2026-09-30",
+  "order_book": "Not applicable: TFCI is a lender. The measure that matters is the loan book: gross loans Rs 2,111.43 crore (up 14% year on year) and gross AUM Rs 2,214.68 crore (up 16%). H1 FY27 sanctions and disbursements were not found.",
+  "order_book_source_url": "https://www.multibagg.ai/market-pulse/articles/tfci-h1fy27-profit-income-mix-ppt-cmw30ba5a000f2co2rfq1218o",
+  "future_growth": "Management, as reported by Whalesbook on 27 July 2026, targets FY27 loan sanctions of Rs 3,000 crore (Rs 2,000 crore in FY26) and AUM of about Rs 2,800 crore by end-FY27 (about Rs 2,200 crore a year earlier). That includes Rs 500 crore of hotel sanctions in smaller cities, Rs 900 crore of residential real-estate lending and a planned entry into data-centre financing, with tourism at about 50% of the book. These are management statements, not facts. AUM was Rs 2,215 crore at September 2026, so the target needs about 26% growth in the second half (my calculation). What could stop it: management itself cited a 15-20% rise in construction costs hurting hotel project viability; other risks are slow disbursement against sanctions, a high cost of funds (about 9.5%) and borrower concentration. No guidance beyond FY27 was found.",
+  "future_growth_source_url": "https://www.whalesbook.com/news/English/bankingfinance/TFCI-Targets-indian-rupee3000-Crore-in-Loan-Sanctions-for-FY27/6a66e398d1570ec59e54bdb3"
+ },
+ "valuation": {
+  "view": "Expensive",
+  "detail": "Screener on 7 Dec 2026 shows P/E 49.8, P/B 5.81 (book value Rs 30.1), ROE 9.75%, ROCE 11.1%, dividend yield 0.34% and market cap Rs 8,146 crore. Its peer set (PFC 4.0, HUDCO 6.8, IREDA 17.6) has a median P/E of 12.2, though Screener notes these are not close competitors. MarketsMojo on 26 Nov 2026 shows P/E 49 and P/BV 6.12, and calls the multiples elevated against the stock's own history. I did not read a page with a reliable multi-year average P/B, so the historical comparison rests on that MarketsMojo statement. A lender earning about 10% ROE at nearly 6 times book is expensive on any normal yardstick.",
+  "source_url": "https://www.screener.in/company/526650/"
+ },
+ "multibagger_case": {
+  "potential": "Low",
+  "why": "The ingredients are partly there: a tiny book against India's hotel and real-estate financing need, nil net NPA and capital to grow about 3-4 times without dilution. The price already assumes it, though. The stock is up about 2.5 times in a year and, per MarketsMojo, more than 7 times in three years, and trades at 5.8 times book with sub-10% ROE. Even if AUM tripled over five years and ROE rose to the mid-teens, the multiple would likely shrink toward normal lender levels and absorb much of the gain. Low promoter ownership (3.85%) and a concentrated wholesale book also weaken the case. This is a judgement, not a forecast.",
+  "what_must_go_right": [
+   "AUM compounds at 25% or more for five years with net NPA staying near zero.",
+   "ROE rises to about 15% or more through higher leverage and a lower cost of funds.",
+   "Diversification into real estate, data centres and other sectors does not bring credit losses.",
+   "The market keeps paying a premium multiple, or the entry price is far lower than today."
+  ],
+  "what_could_break_it": [
+   "One or two large hotel or real-estate accounts turning bad in a 67-borrower book.",
+   "A real-estate or hospitality downturn, or construction-cost overruns stalling funded projects.",
+   "Momentum reversing and the multiple falling toward 2-3 times book.",
+   "Growth missing targets because banks and larger NBFCs undercut TFCI's roughly 9.5% cost of funds.",
+   "Governance or ownership changes, given the very low promoter stake."
+  ]
+ }
+}

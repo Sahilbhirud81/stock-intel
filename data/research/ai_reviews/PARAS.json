@@ -6,121 +6,113 @@
  "price_date": "2026-12-04",
  "close_at_review": 1533.5,
  "status": "ok",
- "action": "HOLD",
+ "action": "BOOK PARTIAL PROFIT",
  "confidence": "Medium",
- "summary": "The business is improving: Q2 FY27 consolidated revenue rose about 43% and profit about 47%, led by a near-doubling of the higher-margin optics segment. The share price has run well ahead of this, to roughly 115 times trailing earnings on my rough calculation, and the latest 7% jump came on an Airbus drone partnership that carries no order or contract value. Hold the existing 4% position, but do not add at this price.",
- "thesis": "Paras is a niche supplier of defence and space optics plus defence engineering, and its mix is shifting towards optics, which earned about 44% segment margin in FY26 against about 20% for engineering. Growth, margins and cash flow are all moving the right way, which supports staying invested. The case against adding is the price: the order book was last reported at ₹986 crore (March 2026), only about twice FY26 revenue, with no fresh figure found since, while the valuation already assumes years of fast growth and successful drone, anti-drone and other new ventures.",
+ "summary": "The business is improving: Q2 FY27 revenue rose about 43% and profit about 47%, driven by the high-margin optics segment. But the price has run far ahead of it: the stock has doubled in a year and jumped again on 4 December on an Airbus drone partnership that came with no order or contract value. Trim part of the position into this strength and keep the rest.",
+ "thesis": "Paras is one of the few Indian private suppliers of defence and space optics, and that segment is growing fast at very high margins (about 60% segment margin in Q2 FY27, my calculation from reported figures). The last disclosed order book of ₹986 crore was about 2.1 times FY26 revenue, so there is visibility. The case against owning more at this price is valuation: at ₹1,533.5 the stock trades at roughly 119 times trailing twelve-month EPS of about ₹12.9 (my calculation from FY26 EPS ₹10.93 and H1 EPS ₹6.39 vs ₹4.41). The second segment's profit is also falling, and the order book is small and concentrated in DRDO and BEL.",
  "reasons_for": [
-  "Q2 FY27 consolidated revenue from operations was about ₹151 crore, up about 43% year on year and 18% on the previous quarter.",
-  "Optics and optronic systems revenue rose about 94% to ₹74.65 crore; this is the higher-margin segment.",
-  "EBITDA rose about 50% to about ₹45 crore, with margin up to 29.46% from 28.08% despite reported raw material cost pressure.",
-  "First-half net operating cash inflow was ₹86.44 crore (consolidated), a good sign in a business where cash collection is the usual worry.",
-  "Airbus named Paras its commercial and industrial partner in India for five unmanned aerial systems under a 36-month arrangement, with Paras expected to be prime contractor in future defence and home ministry tenders.",
-  "Steady small order flow from DRDO and BEL: ₹26.59 crore hyperspectral optics order (September 2026) and ₹52.82 crore BEL electro-optics order, both due by September 2027.",
-  "Price trend is intact: the stock is above its 50-day and 200-day averages, and the 50-day has been above the 200-day since May 2026."
+  "Q2 FY27 consolidated revenue from operations was ₹151.12 crore, up 43% YoY; H1 FY27 revenue was ₹279.03 crore, up about 40%.",
+  "Optics and Optronic Systems revenue rose 94% YoY to ₹74.65 crore, with segment profit of ₹45.01 crore against ₹18.65 crore a year earlier.",
+  "EBITDA margin improved to 29.46% from 28.08% a year earlier.",
+  "Confirmed orders kept coming in 2026: ₹80.28 crore from DRDO (April), ₹52.82 crore from BEL (June) and ₹26.59 crore from DRDO (September).",
+  "The Airbus agreement (3 December 2026) makes Paras the exclusive Indian commercial and industrial partner for five drone platforms for 36 months, and prime contractor for future tenders.",
+  "Promoter holding was 53.20% at 30 September 2026.",
+  "Price trend is strong: uptrend, 50 DMA above 200 DMA since May 2026."
  ],
  "reasons_against": [
-  "Valuation is very rich: one source cited a P/E of 112.7 at about ₹1,315 in late September, and my rough calculation at ₹1,533.5 gives about 115 times trailing profit.",
-  "The Airbus agreement is not an order; no purchase order or contract value was disclosed, and revenue depends on winning future government tenders.",
-  "The stock looks overheated in the short term: RSI is 75, it rose 21% in one month, and the 4 December move came on 32 times normal volume.",
-  "Order book visibility is thin: the last figure found is ₹986 crore at March 2026, and one article says the latest publicly reported figure was nearer ₹928 crore.",
-  "Governance flag: shareholders did not approve a related-party resolution for subsidiary Paras Anti-Drone Technologies at the September 2026 AGM, and the company re-tabled it by postal ballot (voting closed 4 December; I did not find the result).",
-  "Revenue depends on a few government and public-sector customers, with milestone-based payments; one article also flags heavy dependence on an affiliate-linked programme, though its wording is ambiguous.",
-  "Quarterly numbers are lumpy: Q1 FY27 revenue fell about 25% and profit about 47% from Q4 FY26, so a single weak quarter could hit a stock priced this high."
+  "Valuation is very stretched: about 119 times trailing EPS on my calculation; INDmoney put it at about 131 times FY26 EPS at the 3 December close, before the latest jump.",
+  "The 4 December surge (up to 14.45% intraday, 32 times normal volume) was on a partnership with no purchase order or contract value; Indian defence tenders can take two to five years.",
+  "Defence Engineering segment profit fell 59% YoY to ₹6.88 crore even though its revenue grew 13.6%; optics now provides roughly 87% of segment profit.",
+  "The last disclosed order book (₹986 crore, March 2026) is about eight months old; individual orders announced since are small (₹26 to 80 crore).",
+  "Customers are concentrated in DRDO, BEL and other government bodies, so procurement delays hit revenue and working capital.",
+  "Trade Brains reports a proposed ₹6,200 crore semiconductor packaging facility through new subsidiaries with no funding plan or timeline given; this is very large against FY26 revenue of ₹476.57 crore.",
+  "RSI of 75 and a price 19% above the 50 DMA point to an overheated short-term move."
  ],
  "what_would_change_this_view": [
-  "More positive: a confirmed, sized drone order under the Airbus arrangement, or an order book update well above ₹986 crore.",
-  "More positive: optics revenue keeps growing at this pace with EBITDA margin holding near 29-30% for the next two quarters.",
-  "More cautious (book partial profit): the position grows well beyond its current 4% weight through further price rises without matching order wins.",
-  "More cautious: Q3 FY27 results show revenue growth slowing sharply, margins falling, or receivables and inventory rising faster than sales.",
-  "More cautious: the related-party resolution is pushed through in a way that raises fresh minority-shareholder concerns, or promoters sell or pledge shares.",
-  "Reduce: the order book shrinks for two consecutive disclosures, or a key DRDO or BEL programme is delayed materially."
+  "More positive: a confirmed, sizeable order under the Airbus partnership, or a fresh order book well above ₹986 crore.",
+  "More positive: Defence Engineering margins recovering while optics growth holds, so earnings grow into the valuation.",
+  "More positive: a price correction towards the 50 DMA with the business trend intact would make adding reasonable again.",
+  "More negative: optics growth slowing, or Q3 FY27 revenue growth falling well below the 30-40% management is reported to be guiding.",
+  "More negative: a large equity raise or debt-funded commitment to the semiconductor project, or any promoter selling or pledging."
  ],
- "sector_view": "From what I read, defence stocks rallied broadly in 2026 and Paras was reported as riding that rally; I did not open a dedicated sector source. Domestic defence, space-optics and drone procurement are clear demand drivers for Paras, but orders depend on government tender timing, and sector valuations leave little room for delays.",
+ "sector_view": "The sources I read show steady government ordering from DRDO and defence PSUs and a policy push for more private-sector defence manufacturing, which supports demand for Paras's optics. Defence stocks carry high valuations and move sharply on announcements, so order timing and execution matter more than headlines. I did not find a dedicated, current sector report, so this view is drawn from company-level coverage only.",
  "data_gaps": [
-  "No Q2 FY27 earnings call transcript, recording or written summary was found; the company's investor page lists none, so there is no sourced management commentary or guidance for the quarter.",
-  "The September 2026 AGM transcript and the Q2 results, postal ballot, credit rating (ICRA) and Krasny divestment filings on the company site could not be read (PDFs did not parse or were too large).",
-  "No order book figure after March 2026 (₹986 crore) was found; the ₹928 crore figure cited by one article is not an official June-end number.",
-  "Current FY27 growth guidance is unconfirmed: older search summaries mention 30-40% for FY27-28, but I did not open a source that states it.",
-  "Profit growth differs by source (47% vs 57% consolidated; 36.7% standalone); I could not check the exchange filing directly.",
-  "Shareholding for September 2026 comes only from unopened search summaries (promoters about 53.2%, FII about 7.48% down from 8.29%, with conflicting figures across sites); no pledge data was found either way.",
-  "The result of the related-party postal ballot that closed on 4 December 2026 was not found.",
-  "The trailing P/E of about 115 is my own rough estimate from FY26 profit, first-half profit and a market cap scaled from a late-October figure; it mixes sources and should be checked.",
-  "The Krasny divestment details and the April 2026 DRDO order of ₹80.28 crore were seen only in search summaries, not on opened pages."
+  "No Q2 FY27 earnings-call transcript or written report of the call was found on the company's investor page, BSE search results, Trendlyne or Quartr, so concall is null and there is no call-based guidance.",
+  "The company's investor presentations (BofA 12 November 2026, Kotak 27 November 2026) are on its site, but the PDF could not be read as text.",
+  "No order book total after 31 March 2026 was found.",
+  "The 30-40% growth guidance comes from a secondary article that does not name the call; margin and capex guidance were not found.",
+  "Net profit growth differs across sources (47%, 48%, 57%) because of different prior-year bases; the exchange filing itself was not opened.",
+  "An Equitymaster article reportedly mentions a QIP of up to ₹300 crore, but the page returned an error and no filing confirming it was found; treat as unconfirmed.",
+  "Promoter pledging: search summaries indicate none as of the FY26 disclosure, but I did not open that page; no 2026 promoter transaction was found.",
+  "The sale of the 47.5% stake in associate Krasny Paras for ₹52.25 lakh (December 2026) appeared only in search summaries and was not opened; it looks immaterial.",
+  "The ₹6,200 crore semiconductor facility figure comes from one secondary article and was not verified against a company filing.",
+  "Q3 FY27 results dates differ between Quartr (22 January 2027) and Investing.com (5 February 2027, from a search summary)."
  ],
  "latest_results": {
   "period": "Q2 FY27 (quarter ended 30 September 2026), consolidated, announced 29 October 2026",
-  "headline": "Revenue from operations about ₹151 crore and net profit attributable to owners ₹30.30 crore; optics segment revenue nearly doubled.",
-  "revenue_growth_yoy": "About +43% (₹151 crore vs ₹106 crore)",
-  "profit_growth_yoy": "About +47% (₹30.30 crore vs ₹20.64 crore, attributable to owners). Angel One reports +57% on a different prior-year base (₹30.56 crore vs ₹14.46 crore); I could not reconcile the two against the filing.",
-  "margin_comment": "EBITDA about ₹45 crore vs ₹30 crore; EBITDA margin 29.46% vs 28.08%, up 138 basis points, despite higher raw material costs. Segment revenue: optics ₹74.65 crore (up 94%), defence engineering ₹76.47 crore (up 13.6%).",
-  "source_url": "https://upstox.com/news/market-news/earnings/paras-defence-q2-results-profit-rises-47-yo-y-to-30-crore-optics-system-revenue-gains-94-despite-cost-pressures/article-202629/"
+  "headline": "Revenue from operations ₹151.12 crore against ₹105.72 crore; profit attributable to owners ₹30.30 crore against ₹20.64 crore; EPS ₹3.76 against ₹2.56.",
+  "revenue_growth_yoy": "+43.09% (H1 FY27: about +40%, ₹279.03 crore against ₹198.91 crore)",
+  "profit_growth_yoy": "About +47% for profit attributable to owners (₹30.30 crore against ₹20.64 crore). Total net profit was ₹30.56 crore; Free Press Journal reports this as +48%, while Quartr's figures (₹19.46 crore base) imply about +57%. H1 net profit ₹51.30 crore, +52%.",
+  "margin_comment": "EBITDA about ₹45 crore, margin 29.46% against 28.08% a year earlier (Upstox). Optics segment margin about 60% against about 49%; Defence Engineering segment margin fell to about 9% from about 25% (calculated from segment figures on Quartr and Free Press Journal).",
+  "source_url": "https://www.freepressjournal.in/business/paras-defence-reports-3056-crore-consolidated-net-profit-revenue-grows-43-in-q2-fy27-eps-at-376"
  },
  "concall": null,
  "news": [
   {
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "type": "Partnership",
-   "headline": "Airbus selects Paras Defence as commercial and industrial partner in India for five unmanned aerial systems (U030 Flexrotor, Capa X, Aliaca, VSR700, U145) under a 36-month arrangement; stock rose as much as 14.45% to ₹1,638.90 on 4 December.",
-   "impact": "Positive for the long-term opportunity, as it brings technology transfer and a prime-contractor role in future tenders; but there is no order or contract value yet, so the near-term earnings impact is nil.",
-   "source_name": "Multibagg AI",
+   "headline": "Shares rise as much as 14.45% to ₹1,638.90 after Airbus names Paras its Indian partner for five unmanned aerial systems under a 36-month agreement",
+   "impact": "Positive for long-term opportunity, but no purchase order or contract value was disclosed; revenue depends on future tenders.",
+   "source_name": "Multibagg.ai",
    "source_url": "https://www.multibagg.ai/market-pulse/articles/paras-defence-airbus-uas-rally-cmx98ciej002y2kqa83m2u07z"
   },
   {
    "date": "2026-12-04",
-   "type": "Partnership",
-   "headline": "HDFC Sky report on the Airbus tie-up notes it does not represent a confirmed defence procurement order and cites a target of up to 60% indigenisation.",
-   "impact": "Neutral: confirms the scope but underlines that the price jump is on expectation, not booked business.",
-   "source_name": "HDFC Sky",
-   "source_url": "https://hdfcsky.com/news/paras-defence-airbus-drone-manufacturing-partnership"
-  },
-  {
-   "date": "2026-12-03",
-   "type": "Divestment",
-   "headline": "Company filings list the divestment of its equity stake in associate Krasny Paras Defence; search summaries of media reports (not opened) put it at the entire 47.50% stake for about ₹52.25 lakh.",
-   "impact": "Neutral: the amount is immaterial; it tidies up a small associate.",
-   "source_name": "Paras Defence investor relations page",
-   "source_url": "https://parasdefence.com/investors"
-  },
-  {
-   "date": "2026-11-03",
-   "type": "Related-party transaction / governance",
-   "headline": "Paras seeks shareholder approval by postal ballot for up to ₹150 crore of transactions with subsidiary Paras Anti-Drone Technologies, after a similar resolution failed to get enough support at the 11 September 2026 AGM; voting ran 5 November to 4 December.",
-   "impact": "Negative to neutral: a rejected related-party resolution being re-tabled is a governance point to watch, though the audit committee says the terms are arm's length and the purpose is funding a subsidiary.",
-   "source_name": "Whalesbook",
-   "source_url": "https://www.whalesbook.com/corporate-news/English/industrial-goodsservices/Paras-Defence-Seeks-Rs-150-Crore-Approval-For-Related-Party-Deals/6ae97e3fc6c6dccbb90fed6d"
+   "type": "Partnership / valuation",
+   "headline": "Airbus deal analysis: exclusive partner for U030 Flexrotor, Capa X, Aliaca, VSR700 and U145, up to 60% indigenisation; stock at about 131 times FY26 earnings",
+   "impact": "Neutral: confirms the strategic value but flags timing, margin, capital and valuation risks.",
+   "source_name": "INDmoney",
+   "source_url": "https://www.indmoney.com/blog/stocks/paras-defence-airbus-partnership"
   },
   {
    "date": "2026-10-29",
    "type": "Results",
-   "headline": "Q2 FY27: total income ₹153.34 crore (up 42%); H1 total income ₹283.19 crore (up 39.1%) and H1 net profit ₹51.30 crore (up 52.1%); H1 net operating cash inflow ₹86.44 crore; equity ₹770.07 crore.",
-   "impact": "Positive: strong growth with cash generation and a solid balance sheet.",
-   "source_name": "Angel One",
-   "source_url": "https://www.angelone.in/news/stocks/paras-defence-space-technologies-share-price-in-focus-after-q2-fy27-earnings-results-total-income-up-42-yoy"
+   "headline": "Q2 FY27: revenue up about 43% to ₹151 crore, profit up about 47% to ₹30.30 crore, optics revenue up 94%",
+   "impact": "Positive: strong growth and a better EBITDA margin, led by optics.",
+   "source_name": "Upstox",
+   "source_url": "https://upstox.com/news/market-news/earnings/paras-defence-q2-results-profit-rises-47-yo-y-to-30-crore-optics-system-revenue-gains-94-despite-cost-pressures/article-202629/"
   },
   {
-   "date": "2026-09-29",
+   "date": "2026-09-28",
    "type": "Order win",
-   "headline": "DRDO order of about ₹26.59 crore (including taxes) for optics and opto-mechanical systems for a hyperspectral mission, delivery by 27 September 2027; article also cites a ₹52.82 crore BEL electro-optics order and an order book of ₹986 crore.",
-   "impact": "Positive but small: it reinforces the space-optics niche, yet is only about 5% of FY26 revenue.",
-   "source_name": "Multibagg AI",
-   "source_url": "https://www.multibagg.ai/market-pulse/articles/paras-defence-drdo-order-financials-cmumcj2lt00082sqb1z3csx7u"
+   "headline": "₹26.59 crore DRDO order for the optics unit of a space-borne hyperspectral mission, delivery by 27 September 2027",
+   "impact": "Positive but small: adds space-optics credentials; about 5% of FY26 revenue.",
+   "source_name": "Business Today",
+   "source_url": "https://www.businesstoday.in/markets/stocks/story/despite-market-crash-paras-defence-shares-gain-on-drdo-order-win-558251-2026-09-28"
   },
   {
    "date": "2026-08-30",
-   "type": "Analysis",
-   "headline": "Q1 FY27 comparison with Astra Microwave: Paras revenue ₹127.91 crore (up 37.3%), PAT ₹20.74 crore; no official June-end order book, with the latest reported figure near ₹928 crore; valuation multiple more than 50% above Astra's.",
-   "impact": "Negative for valuation comfort: it highlights the premium multiple, the need for order replenishment and customer concentration.",
+   "type": "Analysis / expansion",
+   "headline": "Comparison with Astra Microwave after Q1 FY27: order book ₹986 crore at March 2026, no June-end figure released, proposed ₹6,200 crore semiconductor packaging facility",
+   "impact": "Neutral to negative: order visibility is fine, but the valuation premium and a very large unfunded new venture are risks.",
    "source_name": "Trade Brains",
    "source_url": "https://tradebrains.in/indian-markets/paras-defence-vs-astra-microwave-which-defence-electronics-stock-looks-better-after-q1-fy27-12447905"
   },
   {
-   "date": "2026-07-07",
-   "type": "Analysis",
-   "headline": "Order book quality review: FY26 closing order book ₹986 crore, about 2.07 times FY26 revenue of ₹476.57 crore; optics segment margin about 44% vs about 20% for defence engineering.",
-   "impact": "Neutral: it confirms decent visibility and an attractive mix, but flags execution timing, few customers and slow cash collection.",
-   "source_name": "RetireWithRohit",
-   "source_url": "https://retirewithrohit.com/paras-defences-order-book-quality/"
+   "date": "2026-06-02",
+   "type": "Order win",
+   "headline": "₹52.82 crore electro-optics order from Bharat Electronics, to be completed by September 2027",
+   "impact": "Positive: confirmed order in the high-margin optics segment.",
+   "source_name": "Angel One",
+   "source_url": "https://www.angelone.in/news/stocks/paras-defence-share-price-closes-with-gains-of-over-5-after-securing-52-82-crore-order-from-bel"
   }
- ]
+ ],
+ "final_view": {
+  "conclusion": "Book partial profit: sell part of this holding into the current spike and keep the rest. The main reason is that the price (about 119 times trailing earnings, on my calculation) has run far ahead of a business that is growing well but is still small, and the latest jump was on an Airbus partnership with no order attached. The main risk in the remaining holding is that orders arrive slowly or Defence Engineering margins keep falling, which a valuation this high would not forgive. Watch the Q3 FY27 results (Quartr lists 22 January 2027, Investing.com 5 February 2027), any updated order book figure, and whether the Airbus tie-up produces a confirmed order.",
+  "order_book_as_of": "2026-03-31",
+  "order_book": "₹986 crore, about 2.07 times FY26 consolidated revenue of ₹476.57 crore. No later total was found. Confirmed orders since then include ₹52.82 crore from BEL (2 June 2026) and ₹26.59 crore from DRDO (28 September 2026). The Airbus drone partnership is not an order.",
+  "order_book_source_url": "https://tradebrains.in/indian-markets/paras-defence-vs-astra-microwave-which-defence-electronics-stock-looks-better-after-q1-fy27-12447905",
+  "future_growth": "According to INDmoney (page last updated 25 May 2026), management is guiding for 30-40% revenue growth in FY27 and FY28 while maintaining or growing profitability. The page does not name the call or document, and I could not confirm it in a transcript; an older brokerage note seen only in search results cites 40-50%. H1 FY27 revenue growth of about 40% is at the top of the 30-40% range. No sourced margin or capex guidance was found. What could stop it: slow government ordering and approvals, dependence on DRDO and BEL, falling Defence Engineering margins, working-capital strain, and the cost of new ventures (drone manufacturing with Airbus, a proposed semiconductor packaging facility).",
+  "future_growth_source_url": "https://www.indmoney.com/blog/stocks/paras-defence-share-surge-defence-manufacturing-focus"
+ }
 }

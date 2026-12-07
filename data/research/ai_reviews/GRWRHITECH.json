@@ -6,117 +6,137 @@
  "price_date": "2026-12-04",
  "close_at_review": 7504.5,
  "status": "ok",
- "action": "HOLD",
+ "action": "ACCUMULATE ON DIPS",
  "confidence": "Medium",
- "summary": "Garware Hi-Tech Films reported a record Q2 FY27 (revenue up 22%, net profit up 42%) and raised its FY27 EBITDA margin guidance to 27% plus or minus 2%. The business trend is clearly improving, but the stock has nearly doubled in a year and already prices in much of this. At about 2% of the portfolio with a 62% gain, the sensible course is to hold and not add at current prices.",
- "thesis": "This is a speciality films business, not a commodity one: value-added products are 86% of revenue, and it is debt-light with Rs 933 crore of cash and capex funded internally. Growth is supported by the sun control film (SCF) and paint protection film (PPF) lines running at only 73-75% utilisation, a TPU line due in Q3 FY27 and a new SCF line due in H1 FY28. Management targets FY28 revenue above Rs 3,000 crore at an EBITDA margin of at least 28%. The case against adding is concentration and price: one customer is about 30% of revenue, the US is 51% of sales, and exports are 80%. On my own rough arithmetic (market cap of about Rs 17,564 crore from a search summary, against H1 FY27 net profit of Rs 262 crore annualised), the stock trades at roughly 33-34 times earnings. That leaves little margin for a slip in execution or US demand.",
+ "summary": "The business is improving: Q2 FY27 revenue rose 22% and profit 42% to record levels, and management raised its FY27 margin guidance. The price has nearly doubled in a year and sits about 24% above its 200-day average, so add only on pullbacks rather than at the current level. At under 2% of the portfolio the position is not oversized, and there is no business reason to sell.",
+ "thesis": "Garware Hi-Tech is a net-cash speciality films maker (sun control film, paint protection film, industrial films) with 86% of H1 FY27 revenue from value-added products and about 80% from exports. Margins are rising and expansion is funded internally (Rs 933 crore cash at 30 Sep 2026). Two new lines are due: a TPU film line (backward integration for paint protection film) and a Rs 191 crore sun control film line. Against that, the US is about 51% of revenue, one customer is about 30%, and the valuation already assumes continued growth of 20% or more.",
  "reasons_for": [
-  "Q2 FY27 revenue was a record Rs 696 crore, up 22% YoY and 10% QoQ; EBITDA rose 42% to Rs 189 crore and net profit rose 42% to Rs 129 crore.",
-  "H1 FY27 revenue rose 25% to Rs 1,329 crore and net profit rose 50% to Rs 262 crore, with an EBITDA margin of 28.7%.",
-  "Management raised FY27 EBITDA margin guidance by 200 bps to 27% plus or minus 2% and reaffirmed revenue of more than Rs 2,500 crore.",
-  "There is headroom to grow without new capacity: Q2 utilisation was 75% in SCF and 73% in PPF, and management expects about 90-95% by Q1/Q2 next year.",
-  "The TPU line is on track for Q3 FY27, and management expects 150-200 bps of consolidated margin benefit from backward integration.",
-  "A Rs 191 crore SCF line is due in H1 FY28, with management estimating Rs 450-500 crore of revenue potential.",
-  "Architectural films have risen to about 30% of SCF sales, at a run rate of about Rs 400 crore, and top-end products earn 40-45% EBITDA margins per management.",
-  "Cash was Rs 933 crore at 30 September 2026, and about Rs 900 crore of capex over six years was funded internally."
+  "Q2 FY27 consolidated revenue was a record Rs 695.53 crore (+22.09% YoY, +9.86% QoQ) and PAT was Rs 129.44 crore (+41.88% YoY).",
+  "H1 FY27 revenue was Rs 1,328.61 crore (+24.79% YoY) and PAT Rs 262.09 crore (+50.41% YoY).",
+  "Management raised FY27 EBITDA margin guidance to 27% ±2% from 25% ±2% and reaffirmed FY27 revenue above Rs 2,500 crore.",
+  "Management guided FY28 revenue above Rs 3,000 crore with an EBITDA margin of at least 28%.",
+  "There is headroom in existing capacity: Q2 utilisation was about 75% in sun control film and 73% in paint protection film.",
+  "Management said cash was Rs 933 crore at 30 Sep 2026 and that about Rs 900 crore of capex over six years was internally funded.",
+  "The price trend is intact: the stock is above its 50 DMA (7,267) and 200 DMA (6,049), and RSI is neutral at 49.",
+  "On my arithmetic, the price is about 33 times annualised H1 FY27 EPS (Rs 112.81 for the half), which is not extreme against 40–50% profit growth."
  ],
  "reasons_against": [
-  "One customer accounts for about 30% of revenue; management calls this manageable under long-term agreements, but it is a real dependency.",
-  "The US is 51% of revenue and exports are 80%, so US tariff policy, the dollar and US consumer demand matter a great deal.",
-  "Margins fell sequentially: the EBITDA margin was 27.2% in Q2 against 30.3% in Q1 FY27, and EBITDA and net profit were slightly lower QoQ on my calculation from H1 figures.",
-  "Raw material costs rose about 4% and logistics costs rose Rs 9 crore; management put the total cost headwind at about Rs 37 crore.",
-  "Inventory rose to about 58-60 days, which management says is a deliberate raw material buffer.",
-  "Retained US tariff refunds (Rs 11 crore so far, about Rs 16 crore more expected in Q3) are booked against cost of goods sold, so they flatter margins temporarily.",
-  "The stock is up 94% in a year and sits near its 52-week high, and the transcript article itself notes it trades at high valuation multiples.",
-  "Volume has been heavier on falling days over the last 20 sessions, a mild sign of distribution."
+  "The stock is up 94% in one year and 28% in six months, and sits about 24% above its 200 DMA, so much of the good news is priced in.",
+  "Volume has been heavier on falling days over the last 20 sessions, and the stock is about 7% below its 52-week high of 8,079.5.",
+  "EBITDA margin fell to 27.2% in Q2 from 30.3% in Q1 FY27, and PAT dipped to Rs 129.44 crore from Rs 132.65 crore; management cited a cost headwind of about Rs 35–37 crore from raw materials and logistics.",
+  "On my arithmetic, FY27 revenue guidance of above Rs 2,500 crore implies a floor of only about Rs 1,171 crore for H2, below H1's Rs 1,329 crore; the guidance is either conservative or H2 is seasonally softer.",
+  "Concentration is high: the US is about 51% of revenue and one customer about 30%, so US tariff or trade policy changes and that customer are real risks.",
+  "Tariff refunds are lifting reported numbers: about Rs 11 crore has been retained so far and about Rs 16 crore more is expected in Q3, which is not recurring.",
+  "Management said an anti-dumping duty on Chinese imports was recommended by the Commerce Ministry but not applied by the Finance Ministry, so Chinese competition in India remains.",
+  "There was a founder-level leadership change on 1 Dec 2026, and a search listing mentions a minor insider-trading-code violation that I could not verify."
  ],
  "what_would_change_this_view": [
-  "More positive: a meaningful price correction with the business trend intact (for example towards the 200 DMA) would make adding reasonable.",
-  "More positive: the TPU line commissioning on time in Q3 FY27 and the promised 150-200 bps margin gain showing up in reported numbers.",
-  "More positive: PPF and SCF utilisation actually reaching 90% or more, with FY27 revenue clearing Rs 2,500 crore.",
-  "More negative: EBITDA margin falling below the guided band (under 25%) for a quarter or more without a one-off explanation.",
-  "More negative: loss of, or a sharp reduction in orders from, the 30% customer, or a renewed rise in US tariffs on films.",
-  "More negative: delay in the TPU or new SCF line, or inventory days continuing to rise while sales growth slows.",
-  "More negative: any promoter selling or pledging; none was indicated in the search summaries I saw."
+  "More positive: Q3 FY27 EBITDA margin holds at 27% or above without tariff refunds, and the TPU line is commissioned on time.",
+  "More positive: a pullback towards the 200 DMA with results still on track would be a better point to add.",
+  "More negative: revenue growth falls below about 15% YoY, or EBITDA margin drops below the 25% lower end of guidance.",
+  "More negative: a new adverse US tariff action, or loss or sharp reduction of the customer that is about 30% of revenue.",
+  "More negative: the TPU line or the sun control film line (due H1 FY28) is delayed, or FY28 guidance of above Rs 3,000 crore is cut.",
+  "More negative: a sustained close below the 200 DMA together with weaker results; a price fall alone is not enough."
  ],
- "sector_view": "Garware is classified under textiles and materials but behaves more like an export-led speciality consumer and auto-aftermarket business than a commodity polyester film maker. Demand drivers are US and global window film and PPF demand, low PPF penetration in India (about 3% per management) and the shift towards architectural films. The main sector-level risks are US trade policy, crude-linked raw material costs, freight costs and the Middle East slowdown management mentioned.",
+ "sector_view": "Commodity polyester film is cyclical and exposed to Chinese supply; management said a recommended anti-dumping duty on Chinese imports has not been applied. Garware's results are driven by speciality sun control and paint protection films sold mainly in export markets, where it reported rising margins. Its fortunes therefore depend more on US and European automotive and architectural aftermarket demand and on trade policy than on the Indian textiles and materials cycle.",
  "data_gaps": [
-  "I did not open the company's own BSE/NSE filing or investor presentation; results figures come from Free Press Journal and call details from Investing.com and GuruFocus/Yahoo write-ups.",
-  "The last 18,000 characters of the Investing.com transcript were not read, so some Q&A may be missing.",
-  "Shareholding was seen only in search summaries, not on a page I opened: promoter holding about 60.72% and zero pledge for the September 2026 quarter (Trendlyne, Finology). Treat as unverified.",
-  "The market cap of about Rs 17,564 crore and the all-time high of Rs 7,994 on 11 November 2026 also come from search summaries only; the price-to-earnings estimate is my own rough arithmetic, not a published figure.",
-  "I found no company-specific news dated November or December 2026, and no block or bulk deal information.",
-  "A search headline indicated the CFO resigned effective 15 May 2026; I did not open that page and found nothing on a successor.",
-  "No segment-wise YoY growth rates for PPF or SCF were given in the sources I read.",
-  "Sources describe the Rs 129 crore net profit inconsistently (one labels it standalone); I could not confirm consolidated versus standalone without the filing.",
-  "No broker target prices or consensus estimates were reviewed."
+  "The official transcript on BSE returned HTTP 403 and could not be opened; the concall section relies on Investing.com's third-party transcript of the 23 Oct 2026 call. I did not read the investor presentation directly.",
+  "Results figures come from Equity Bulls' report of the company release, not the exchange filing itself.",
+  "The Investing.com transcript also quoted a 'cash profit' of Rs 293 crore (+46%) for the quarter, which does not fit with a PAT of Rs 129 crore; I left it out as unverified.",
+  "Latest shareholding pattern not verified: a search summary said promoter holding was 60.72% with no pledge, but I did not open a source confirming the September 2026 quarter.",
+  "A search listing mentioned a 5 Dec 2026 filing about a 19-share trade through a PMS by Monika Garware, flagged as an insider-trading-code violation; I did not open the filing.",
+  "The leadership change was read on a third-party bulletin, not the exchange filing; search summaries said Dr S. B. Garware becomes Chairman Emeritus and cited advanced age, which I did not open.",
+  "A broker page reportedly lists a face-value change (Rs 10 to Rs 2) with ex-date 30 Nov 2026; I found no confirmation and the price facts show no split adjustment, so treat it as unverified.",
+  "No reliable trailing P/E was found: one article quoted 64.8x in August 2026, which does not match reported EPS. The roughly 33x figure is my own arithmetic on annualised H1 FY27 EPS.",
+  "Current US tariff rates on the company's products and the identity of the roughly 30% customer were not found.",
+  "No broker target prices or consensus estimates were opened."
  ],
  "latest_results": {
-  "period": "Q2 FY27 (quarter ended 30 September 2026), unaudited, announced 22 October 2026",
-  "headline": "Record quarterly revenue of Rs 696 crore; EBITDA Rs 189 crore; net profit Rs 129 crore; cash Rs 933 crore.",
-  "revenue_growth_yoy": "+22% (Rs 696 crore vs Rs 570 crore)",
-  "profit_growth_yoy": "+42% net profit (Rs 129 crore vs Rs 91 crore); profit before tax +44% (Rs 173 crore vs Rs 120 crore)",
-  "margin_comment": "EBITDA margin was 27.2% against 23.4% a year earlier, up about 380 bps. It was lower than Q1 FY27's 30.3%; H1 FY27 margin was 28.7%.",
-  "source_url": "https://www.freepressjournal.in/business/garware-hi-tech-films-q2-profit-surges-to-129-crore-revenue-jumps-22-on-strong-demand"
+  "period": "Q2 FY27 (quarter ended 30 Sep 2026), consolidated, unaudited",
+  "headline": "Record quarterly revenue of Rs 695.53 crore and PAT of Rs 129.44 crore; H1 FY27 revenue Rs 1,328.61 crore and PAT Rs 262.09 crore.",
+  "revenue_growth_yoy": "+22.09% (Rs 695.53 crore vs Rs 569.69 crore); +9.86% QoQ",
+  "profit_growth_yoy": "+41.88% (PAT Rs 129.44 crore vs Rs 91.23 crore); down slightly QoQ from Rs 132.65 crore",
+  "margin_comment": "Per the call transcript, Q2 EBITDA was Rs 189 crore (+42% YoY) at a 27.2% margin, up 377 bps YoY but down from 30.3% in Q1 FY27. H1 EBITDA margin was 28.7%. PAT margin was about 18.6% (derived from the reported figures).",
+  "source_url": "https://www.equitybulls.com/news/377458/garware-hi-tech-films-limited-reports-outstanding-financial-performance-for-q2-a"
  },
  "concall": {
   "quarter": "Q2 FY27",
   "date": "2026-10-23",
+  "source_type": "Written report of the call",
   "highlights": [
-   "Revenue mix by product: SCF 51%, PPF 24%, industrial products 25%; value-added products were 86% of revenue.",
-   "Revenue mix by geography: US 51%, India 20%, Europe 15%, rest of world 12%; exports 80%.",
-   "Q2 utilisation was 75% for SCF and 73% for PPF; management expects about 90-95% by Q1/Q2 next year, though the timing varied within the Q&A.",
-   "TPU line commissioning is on track for Q3 FY27 with a Lubrizol MoU for resin supply and co-development; about 25% of output is for external sale, targeted at Rs 75-100 crore in FY28.",
-   "The Rs 191 crore SCF line is expected in H1 FY28 (around June 2027), adding about 1,200 lakh sq ft of capacity.",
-   "Architectural films are about 30% of SCF sales at a run rate of about Rs 400 crore; management targets Rs 1,000 crore over time.",
-   "India PPF penetration is about 3% against about 20% in the US and China; management claims about 60% PPF market share in India.",
-   "The Garware Home Solutions consumer business has 14 studios, with 50 targeted by December 2027."
+   "Q2 revenue was Rs 696 crore (+22% YoY), EBITDA Rs 189 crore (+42%) at a 27.2% margin, and PAT Rs 129 crore (+42%).",
+   "Q2 product mix was sun control film 51%, paint protection film 24% and industrial products 25%; value-added products were 86% of H1 revenue.",
+   "Exports were about 80% of revenue; by geography the US was 51%, India 20%, the EU 15% and the rest of the world 12%.",
+   "Q2 utilisation was about 75% for sun control film and 73% for paint protection film.",
+   "Architectural films are about 30% of sun control film sales, at a run rate of about Rs 400 crore.",
+   "Tariff refunds: about Rs 31 crore received so far (Rs 20 crore passed to customers, Rs 11 crore retained), with about Rs 30 crore more expected in Q3 (about Rs 16 crore to the books).",
+   "Raw material costs rose about 4% QoQ and logistics costs about Rs 9 crore, a total headwind of about Rs 35–37 crore.",
+   "Cash was Rs 933 crore at 30 Sep 2026; working capital was 29 days."
   ],
-  "guidance": "FY27 EBITDA margin raised to 27% plus or minus 2% (from 25% plus or minus 2%), with revenue of more than Rs 2,500 crore reaffirmed. For FY28, management indicated revenue above Rs 3,000 crore and an EBITDA margin of at least 28%. Revenue potential at full capacity with the new lines is about Rs 3,500 crore, depending on product mix.",
-  "order_book": "Not applicable: this is not an order-book business and none was disclosed. The nearest indicators are utilisation (SCF 75%, PPF 73%) and long-term agreements with the key customer.",
-  "risks_mentioned": "One customer at about 30% of revenue; raw material and logistics cost increases (about Rs 37 crore headwind); crude oil sensitivity; Middle East slowdown and supply-chain risk; inventory raised to 58-60 days; low-margin industrial products division; a Rs 25 lakh Maharashtra Pollution Control Board penalty for a boiler trial violation.",
+  "growth_guidance": "Management reaffirmed FY27 revenue above Rs 2,500 crore and guided FY28 revenue above Rs 3,000 crore. It put revenue potential at full capacity at about Rs 3,500 crore.",
+  "margin_guidance": "Management raised FY27 EBITDA margin guidance to 27% ±2% (from 25% ±2%) and guided at least 28% (28–28.5%) for FY28. An analyst's question referred to 28–31% over FY28–31 from the presentation.",
+  "capex_expansion": "TPU film line: commissioning in Q3 FY27, with FY28 external sales expected at Rs 75–100 crore and a targeted EBITDA margin of about 35%. New sun control film line: Rs 191 crore, commercial production in H1 FY28, about 1,200 lakh sq ft, revenue potential Rs 450–500 crore. Management said paint protection film can add about Rs 250 crore of revenue from current levels.",
+  "order_book": "Not applicable: the company sells films through distributors and channels and does not report an order book. The measures discussed were utilisation (sun control film about 75%, paint protection film about 73%) and revenue growth (+22% YoY in Q2).",
+  "key_risk": "Concentration: the US is about 51% of revenue and one customer about 30%. Other risks named were raw material and logistics cost inflation linked to crude, and geopolitical and Middle East disruption.",
+  "key_takeaway": "Growth and margins are running ahead of the original plan and management raised margin guidance. Q2 margin was lower than Q1, and part of the profit is supported by one-off tariff refunds.",
   "source_url": "https://www.investing.com/news/transcripts/earnings-call-transcript-garware-hitech-films-posts-strong-q2-2027-growth-93CH-4968185"
  },
  "news": [
   {
-   "date": "2026-10-22",
-   "type": "Quarterly results",
-   "headline": "Garware Hi-Tech Films Q2 profit rises to Rs 129 crore, revenue up 22%",
-   "impact": "Positive: record revenue and 42% profit growth, with the margin up about 380 bps YoY.",
-   "source_name": "Free Press Journal",
-   "source_url": "https://www.freepressjournal.in/business/garware-hi-tech-films-q2-profit-surges-to-129-crore-revenue-jumps-22-on-strong-demand"
+   "date": "2026-12-03",
+   "type": "Management change",
+   "headline": "Monika Garware appointed Chairman and Managing Director effective 1 Dec 2026 after Shashikant B. Garware resigned",
+   "impact": "Neutral: this is a succession within the promoter family to a long-serving executive, but it is a founder-level change worth watching.",
+   "source_name": "Dess Digital",
+   "source_url": "https://dess.digital/garware-hi-tech-films-appoints-monika-garware-as-chairman-and-managing-director/"
   },
   {
    "date": "2026-10-23",
-   "type": "Guidance change",
-   "headline": "FY27 EBITDA margin guidance raised to 27% plus or minus 2%; shares rose 3.71% to 6,905.5 after the call",
-   "impact": "Positive: a guidance upgrade mid-year signals management confidence, though the stock reacted immediately and has risen further since.",
-   "source_name": "Investing.com (earnings call transcript)",
+   "type": "Earnings call / guidance",
+   "headline": "Q2 FY27 call: FY27 EBITDA margin guidance raised to 27% ±2%; FY28 revenue guided above Rs 3,000 crore; stock rose 3.71%",
+   "impact": "Positive: a guidance upgrade backed by record revenue, although Q2 margin was below Q1.",
+   "source_name": "Investing.com",
+   "source_url": "https://www.investing.com/news/transcripts/earnings-call-transcript-garware-hitech-films-posts-strong-q2-2027-growth-93CH-4968185"
+  },
+  {
+   "date": "2026-10-23",
+   "type": "Regulatory",
+   "headline": "Rs 25 lakh MPCB penalty related to a boiler modification and trial run, mentioned on the Q2 call",
+   "impact": "Neutral: the amount is immaterial, but it is a compliance lapse.",
+   "source_name": "Investing.com",
    "source_url": "https://www.investing.com/news/transcripts/earnings-call-transcript-garware-hitech-films-posts-strong-q2-2027-growth-93CH-4968185"
   },
   {
    "date": "2026-10-22",
-   "type": "Capacity expansion",
-   "headline": "TPU line commissioning expected in Q3 FY27; Rs 191 crore SCF line to start commercial production in H1 FY28; MoU signed with Lubrizol",
-   "impact": "Positive: backward integration should lower PPF costs and the new SCF line adds growth capacity; execution timing is the risk.",
+   "type": "Results",
+   "headline": "Q2 FY27: revenue Rs 695.53 crore (+22.09% YoY), PAT Rs 129.44 crore (+41.88% YoY)",
+   "impact": "Positive: record quarterly revenue and strong profit growth.",
+   "source_name": "Equity Bulls",
+   "source_url": "https://www.equitybulls.com/news/377458/garware-hi-tech-films-limited-reports-outstanding-financial-performance-for-q2-a"
+  },
+  {
+   "date": "2026-09-23",
+   "type": "Partnership / capacity expansion",
+   "headline": "MoU with Lubrizol for TPU-based films; about Rs 118 crore investment, operational by December 2026; management expects a 150–200 bps EBITDA margin gain",
+   "impact": "Positive: backward integration for paint protection film. It is an MoU and the margin benefit is a management expectation, not a result.",
    "source_name": "Free Press Journal",
-   "source_url": "https://www.freepressjournal.in/business/garware-hi-tech-films-q2-profit-surges-to-129-crore-revenue-jumps-22-on-strong-demand"
+   "source_url": "https://www.freepressjournal.in/business/garware-hi-tech-films-signs-mou-with-lubrizol-new-tpu-film-partnership-targets-innovation-and-200-bps-margin-boost"
   },
   {
-   "date": "2026-10-28",
-   "type": "Regulatory",
-   "headline": "Rs 25 lakh Maharashtra Pollution Control Board penalty for a boiler trial violation, disclosed in call highlights",
-   "impact": "Neutral: the amount is immaterial, but it is a compliance lapse worth noting.",
-   "source_name": "Yahoo Finance (GuruFocus call highlights)",
-   "source_url": "https://finance.yahoo.com/markets/stocks/articles/garware-hi-tech-films-ltd-170105718.html"
-  },
-  {
-   "date": "2026-10-28",
-   "type": "Tariff refunds",
-   "headline": "About Rs 31 crore of US tariff refunds received, with about Rs 30 crore more expected in Q3",
-   "impact": "Neutral: the retained portion supports margins in the near term but is one-off and should not be extrapolated.",
-   "source_name": "Yahoo Finance (GuruFocus call highlights)",
-   "source_url": "https://finance.yahoo.com/markets/stocks/articles/garware-hi-tech-films-ltd-170105718.html"
+   "date": "2026-08-07",
+   "type": "Results",
+   "headline": "Q1 FY27: revenue Rs 633 crore (+28% YoY), EBITDA margin 30.3%, PAT Rs 133 crore (about +60%); guidance left unchanged and the stock fell 5.11%",
+   "impact": "Positive on the numbers. The market reaction showed how sensitive the stock is to guidance and valuation.",
+   "source_name": "Investing.com",
+   "source_url": "https://ca.investing.com/news/company-news/garware-hitech-q1-fy27-slides-record-margins-cautious-outlook-93CH-4786855"
   }
- ]
+ ],
+ "final_view": {
+  "conclusion": "Keep the holding and add only on dips, not at the current price after a 94% one-year rise. The main reason is that the business is improving: H1 FY27 revenue is up 25% and profit up 50%, the company is net cash, and management has raised its FY27 margin guidance and guided FY28 revenue above Rs 3,000 crore. The main risk is concentration, with about half of revenue from the US and about 30% from one customer, at a valuation that leaves little room for a miss. Watch Q3 FY27 results for EBITDA margin excluding tariff refunds, and the commissioning of the TPU line.",
+  "order_book_as_of": "2026-09-30",
+  "order_book": "Not applicable: this is a speciality films manufacturer that does not report an order book. The measures that matter are revenue growth (Q2 FY27 +22.09% YoY; H1 FY27 +24.79% YoY) and capacity utilisation (sun control film about 75%, paint protection film about 73% in Q2 FY27).",
+  "order_book_source_url": "https://www.investing.com/news/transcripts/earnings-call-transcript-garware-hitech-films-posts-strong-q2-2027-growth-93CH-4968185",
+  "future_growth": "Management has guided FY27 revenue above Rs 2,500 crore with an EBITDA margin of 27% ±2%, and FY28 revenue above Rs 3,000 crore with a margin of at least 28%. It expects the TPU film line to be commissioned in Q3 FY27 (Rs 75–100 crore of external sales in FY28) and a Rs 191 crore sun control film line to start in H1 FY28 (revenue potential Rs 450–500 crore). It puts revenue potential at full capacity at about Rs 3,500 crore. These are management statements, not facts. What could stop it: US tariff or trade changes (the US is about 51% of revenue), dependence on one customer for about 30% of revenue, crude-linked raw material and logistics costs, Chinese competition with no anti-dumping duty in force, and delays to the new lines.",
+  "future_growth_source_url": "https://www.investing.com/news/transcripts/earnings-call-transcript-garware-hitech-films-posts-strong-q2-2027-growth-93CH-4968185"
+ }
 }

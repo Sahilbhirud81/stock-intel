@@ -1,0 +1,270 @@
+{
+ "reviewed_on": "2026-12-07",
+ "holdings_reviewed": 31,
+ "holdings_total": 31,
+ "status": "ok",
+ "overall": "This is a 31-stock portfolio tilted to fast-growing small and mid caps. Most of the businesses are reporting strong growth, but many of the prices already reflect it. No holding earns a BUY MORE today: every positive review says to add only on dips, and three of the eight largest positions (GLAND, KMEW, PARAS) carry a book-partial-profit call. The weak end is clear: 12 holdings are below cost, five are in a downtrend, and AVANTEL, ANANTRAJ, VINCOFE, VIMTALABS and TI have the poorest mix of price, balance sheet and delivery risk. The first job is to trim the oversized and overpriced positions and the weakest defence name. New money should then go slowly, on dips, into the reasonably priced holdings with net cash or low valuations: SJS, MAHABANK and GRWRHITECH. Almost every review hinges on the Q3 FY27 results due in January and February 2027, so that season will test most of these calls at once.",
+ "strengths": [
+  "Most holdings are reporting strong growth: for example CPPLUS revenue up about 90%, BHARATSE revenue and profit up about 50%, ACUTAAS growing 40-70% with a 40% EBITDA margin, and MAHABANK profit up 41%.",
+  "Several holdings have net cash or no debt, which lowers the risk of permanent loss: SJS, ACUTAAS, GRWRHITECH, NETWEB, WABAG, CPPLUS, THEJO, GARFIBRES and FINCABLES.",
+  "Confirmed order books give multi-year revenue visibility at MARINE (about 4 times FY26 revenue), ASTRAMICRO (about 4 times), WABAG (about 3.8 times after the Saudi cancellation), QPOWER (about 2.1 times) and KMEW (Rs 1,732.55 crore).",
+  "A few holdings are still reasonably priced against their growth: MAHABANK at about 9 times earnings, M&MFIN near 1.2 times forward adjusted book, BHARATSE at about 26 times and SJS at about 30 times.",
+  "Outside GLAND and KMEW no position is above 7%, and the portfolio is spread across 14 sectors."
+ ],
+ "risks": [
+  "Valuation is the main risk: AVANTEL (about 210 times earnings), PARAS (about 119), DATAPATTNS (about 100), ZENTEC (82), ACUTAAS (78), MARINE (77), RADICO (77), ASTRAMICRO (76), TIMEX (75) and NETWEB (72) leave no room for a weak quarter.",
+  "GLAND at 14.5% is a single-stock risk: a USFDA problem at Dundigal or Cenexi staying unprofitable would hit the whole portfolio.",
+  "Five defence holdings (11.4% together) share the same risk of slow government ordering, back-ended second-half delivery and stretched working capital.",
+  "Three holdings depend on data-centre spending (MARINE with 87% of its backlog, NETWEB, ANANTRAJ), about 12.8% of the portfolio together.",
+  "Cash flow and debt are weak spots at TI (about Rs 2,074 crore net debt, negative H1 operating cash flow, pledged promoter shares, CFO exit, auditor qualification), HSCL, ASTRAMICRO, AVANTEL, MARINE and RAMRAT.",
+  "Promoter and governance flags: a promoter sale of about 3% at MARINE, the open Enforcement Directorate matter at ANANTRAJ, a low and partly pledged promoter stake at VINCOFE, a promoter dispute at FINCABLES and a possible further Fosun stake sale at GLAND.",
+  "Several holdings depend heavily on one customer or market: BHARATSE on the Suzuki group, GRWRHITECH on the US (about 51% of revenue) and one customer (about 30%), ACUTAAS on one pharma franchise, and NETWEB on its top 10 customers (85% of revenue).",
+  "Eight holdings are under 1.5% each: they add monitoring work but cannot move the result much."
+ ],
+ "concentration": "GLAND alone is 14.5% of the portfolio, and the top three (GLAND, KMEW, MARINE) are 29.5%; the top five are about 39%. By sector, Pharma and Healthcare is about 22.2% (mostly GLAND), Electricals and Power Equipment 14.5%, Auto Components 14.3%, Defence and Aerospace 11.4%, Consumer 9.1% and Marine services 8.4%. Financials are only about 2.2%, so the portfolio leans heavily on highly valued industrial, defence and capex-linked names that tend to fall together.",
+ "holdings": [
+  {
+   "symbol": "SJS",
+   "final_action": "ACCUMULATE ON DIPS",
+   "reason": "Unchanged from the analyst call. It has the best mix here: Q2 profit up 34.8%, a 31% EBITDA margin, about Rs 332 crore net cash and roughly 30 times earnings, with room to grow at a 4.4% weight; add gradually because the growth outlook was cut.",
+   "conviction_rank": 1,
+   "from": "Portfolio review"
+  },
+  {
+   "symbol": "MAHABANK",
+   "final_action": "ACCUMULATE ON DIPS",
+   "reason": "Unchanged. About 2% ROA and 41% profit growth at about 9 times earnings, and financials are only about 2.2% of the portfolio; add only on dips after a 25% rise in a month and with a possible equity raise ahead.",
+   "conviction_rank": 2,
+   "from": "Portfolio review"
+  },
+  {
+   "symbol": "GRWRHITECH",
+   "final_action": "ACCUMULATE ON DIPS",
+   "reason": "Unchanged. Net cash, H1 profit up 50% and raised FY27 and FY28 guidance; the 2% weight leaves room, but the US and single-customer concentration means adding only on dips.",
+   "conviction_rank": 3,
+   "from": "Portfolio review"
+  },
+  {
+   "symbol": "BHARATSE",
+   "final_action": "ACCUMULATE ON DIPS",
+   "reason": "Unchanged, but keep the weight near 5% as the review says, since auto components are already 14.3% of the portfolio. Growth of about 50% at about 26 times earnings is fair value; the thin 4.5% margin and Suzuki dependence cap the size.",
+   "conviction_rank": 4,
+   "from": "Portfolio review"
+  },
+  {
+   "symbol": "GLAND",
+   "final_action": "BOOK PARTIAL PROFIT",
+   "reason": "Unchanged. The business is strong (CDMO up 31%, US up 42%), but 14.5% in one stock priced above broker targets is too much; trim it and keep a large core holding.",
+   "conviction_rank": 5,
+   "from": "Portfolio review"
+  },
+  {
+   "symbol": "ACUTAAS",
+   "final_action": "HOLD",
+   "reason": "Unchanged. Raised guidance, a 40% margin and net cash justify staying, but about 78 times earnings and reliance on one pharma franchise rule out adding.",
+   "conviction_rank": 6,
+   "from": "Portfolio review"
+  },
+  {
+   "symbol": "RADICO",
+   "final_action": "ACCUMULATE ON DIPS",
+   "reason": "Unchanged. Premium volumes are up about 36% and profit rose 66%, with raised guidance; at about 77 times earnings add only on meaningful dips, and the 1.2% weight leaves room.",
+   "conviction_rank": 7,
+   "from": "Portfolio review"
+  },
+  {
+   "symbol": "CPPLUS",
+   "final_action": "ACCUMULATE ON DIPS",
+   "reason": "Unchanged. About 90% growth, about 42% market share and no debt; management has warned of lower H2 margins, so wait for dips.",
+   "conviction_rank": 8,
+   "from": "Portfolio review"
+  },
+  {
+   "symbol": "TIMEX",
+   "final_action": "ACCUMULATE ON DIPS",
+   "reason": "Unchanged. Revenue growth of 30-47% and record profit, but about 75 times earnings near a 52-week high means adding only on a real fall.",
+   "conviction_rank": 9,
+   "from": "Portfolio review"
+  },
+  {
+   "symbol": "BELRISE",
+   "final_action": "ACCUMULATE ON DIPS",
+   "reason": "Unchanged. Manufacturing revenue and profit are growing 25% or more, with new programmes from Q1 FY28; the pending promoter-entity merger terms and about 43 times earnings on about 15% return on capital keep it mid-ranked.",
+   "conviction_rank": 10,
+   "from": "Portfolio review"
+  },
+  {
+   "symbol": "QPOWER",
+   "final_action": "HOLD",
+   "reason": "Unchanged. Profit grew 80% and the order book is about twice FY26 sales, but management has already flagged a soft Q3 and the valuation is high; no adding.",
+   "conviction_rank": 11,
+   "from": "Portfolio review"
+  },
+  {
+   "symbol": "NETWEB",
+   "final_action": "HOLD",
+   "reason": "Unchanged. Record results, no debt and Rs 2,629 crore of confirmed orders, but about 72 times earnings and an implied slower second half; it also shares data-centre and AI capex risk with MARINE.",
+   "conviction_rank": 12,
+   "from": "Portfolio review"
+  },
+  {
+   "symbol": "WABAG",
+   "final_action": "HOLD",
+   "reason": "Unchanged. Net cash with a backlog of roughly 3.8 times revenue even after the Yanbu cancellation; wait for new orders that replace it before adding.",
+   "conviction_rank": 13,
+   "from": "Portfolio review"
+  },
+  {
+   "symbol": "KMEW",
+   "final_action": "BOOK PARTIAL PROFIT",
+   "reason": "Unchanged. The business is improving fast, but 8.4% of the portfolio at about 64 times earnings rests on 80% growth guidance that needs a much stronger second half while debt rises; trim and keep a core.",
+   "conviction_rank": 14,
+   "from": "Portfolio review"
+  },
+  {
+   "symbol": "MARINE",
+   "final_action": "HOLD",
+   "reason": "Unchanged, and do not let the 6.6% weight grow. The Rs 3,514 crore backlog is real, but 87% of it is data centres, cash collection is weak, a promoter sold about 3% and the stock is at about 77 times earnings.",
+   "conviction_rank": 15,
+   "from": "Portfolio review"
+  },
+  {
+   "symbol": "ASTRAMICRO",
+   "final_action": "HOLD",
+   "reason": "Unchanged. The order book is the best among the defence holdings at about 4 times revenue, but H1 operating cash flow was negative Rs 146 crore and execution is back-ended.",
+   "conviction_rank": 16,
+   "from": "Portfolio review"
+  },
+  {
+   "symbol": "M&MFIN",
+   "final_action": "HOLD",
+   "reason": "Unchanged. Profit is up 55% and the stock is near 1.2 times forward adjusted book, but it is in a downtrend with rate hikes and drought risk to margins; wait for the Q3 update before adding.",
+   "conviction_rank": 17,
+   "from": "Portfolio review"
+  },
+  {
+   "symbol": "DATAPATTNS",
+   "final_action": "HOLD",
+   "reason": "Unchanged. Confirmed orders nearly doubled to about Rs 1,742 crore, but the second half must deliver about 70% more revenue than last year's at about 100 times earnings.",
+   "conviction_rank": 18,
+   "from": "Portfolio review"
+  },
+  {
+   "symbol": "ZENTEC",
+   "final_action": "HOLD",
+   "reason": "Unchanged. Strong execution and a clean balance sheet, but about 82 times earnings, 379 working capital days and slipping counter-drone orders leave FY28 uncertain.",
+   "conviction_rank": 19,
+   "from": "Portfolio review"
+  },
+  {
+   "symbol": "RAJRATAN",
+   "final_action": "HOLD",
+   "reason": "Changed from ACCUMULATE ON DIPS to HOLD: auto components are already 14.3% of the portfolio and new money there is better used in SJS. The stock is in a downtrend with the margin down to 12.35%, so wait for the Q3 margin before adding.",
+   "conviction_rank": 20,
+   "from": "Portfolio review"
+  },
+  {
+   "symbol": "GARFIBRES",
+   "final_action": "ACCUMULATE ON DIPS",
+   "reason": "Unchanged, but ranked lower because the review is thin: no order book figure, no numeric guidance and an unexplained heavy-volume selling day on 3 December 2026. Check the bulk and block deal data before adding anything.",
+   "conviction_rank": 21,
+   "from": "Portfolio review"
+  },
+  {
+   "symbol": "RAMRAT",
+   "final_action": "HOLD",
+   "reason": "Unchanged. The review is thin, with no numeric guidance found, and profit has been flat for two quarters while debt and working capital rise.",
+   "conviction_rank": 22,
+   "from": "Portfolio review"
+  },
+  {
+   "symbol": "THEJO",
+   "final_action": "HOLD",
+   "reason": "Unchanged. The review is thin: no management guidance and order book figures taken from third-party summaries, and the order book fell about 8% in a quarter at a P/E of 35 or more.",
+   "conviction_rank": 23,
+   "from": "Portfolio review"
+  },
+  {
+   "symbol": "HSCL",
+   "final_action": "HOLD WITH CAUTION",
+   "reason": "Unchanged. Profit is still growing about 30%, but the stock is in a downtrend, first-half operating cash flow was negative, the LFP plant is delayed and capital is going into tyres and sand mining; reduce if Q3 disappoints.",
+   "conviction_rank": 24,
+   "from": "Portfolio review"
+  },
+  {
+   "symbol": "FINCABLES",
+   "final_action": "HOLD WITH CAUTION",
+   "reason": "Unchanged. Debt-free, but a weak December quarter is likely from falling copper and fibre prices, alongside new competition from UltraTech and a promoter dispute.",
+   "conviction_rank": 25,
+   "from": "Portfolio review"
+  },
+  {
+   "symbol": "PARAS",
+   "final_action": "BOOK PARTIAL PROFIT",
+   "reason": "Unchanged. At about 119 times earnings the price has jumped on an Airbus partnership with no order attached, and the growth guidance could not be confirmed in a transcript; it is the largest of five defence holdings, so trim into strength.",
+   "conviction_rank": 26,
+   "from": "Portfolio review"
+  },
+  {
+   "symbol": "TI",
+   "final_action": "HOLD WITH CAUTION",
+   "reason": "Firmed from HOLD to HOLD WITH CAUTION because the review's own risk list is heavy: about Rs 2,074 crore net debt, negative H1 operating cash flow, pledged promoter shares, a CFO exit and an auditor qualification. Do not add until cash flow and debt improve.",
+   "conviction_rank": 27,
+   "from": "Portfolio review"
+  },
+  {
+   "symbol": "VIMTALABS",
+   "final_action": "HOLD WITH CAUTION",
+   "reason": "Unchanged. It is in a downtrend and 21% below cost, growth has slowed to about 10% and the FY28 target was not reaffirmed; cut it if Q3 growth stays in single digits.",
+   "conviction_rank": 28,
+   "from": "Portfolio review"
+  },
+  {
+   "symbol": "VINCOFE",
+   "final_action": "HOLD WITH CAUTION",
+   "reason": "Unchanged. Current operations are good, but the Rs 550 crore plant is late and only partly funded, with up to Rs 325 crore of possible dilution and a low, partly pledged promoter stake.",
+   "conviction_rank": 29,
+   "from": "Portfolio review"
+  },
+  {
+   "symbol": "ANANTRAJ",
+   "final_action": "HOLD WITH CAUTION",
+   "reason": "Unchanged, but one of the first to cut if cash is needed. It is in a downtrend and 25% below cost, the data-centre ramp has slipped, the Enforcement Directorate matter is open, and it adds to the data-centre risk already carried by MARINE and NETWEB.",
+   "conviction_rank": 30,
+   "from": "Portfolio review"
+  },
+  {
+   "symbol": "AVANTEL",
+   "final_action": "REDUCE",
+   "reason": "Changed from HOLD WITH CAUTION to REDUCE for a portfolio reason: it is the weakest of five defence holdings that carry the same government-order risk, at about 210 times earnings with rising debt and weak cash flow. No order book figure dated after the Q2 FY27 results was found, and the freed money is better used in stronger holdings.",
+   "conviction_rank": 31,
+   "from": "Portfolio review"
+  }
+ ],
+ "add_first": [
+  "SJS",
+  "MAHABANK",
+  "GRWRHITECH",
+  "RADICO",
+  "CPPLUS"
+ ],
+ "trim_first": [
+  "AVANTEL",
+  "ANANTRAJ",
+  "PARAS",
+  "KMEW",
+  "GLAND"
+ ],
+ "watch_next": [
+  "GLAND: Q3 FY27 results for Cenexi's profit, the Dundigal USFDA inspection outcome, the Vizag capex announcement and any further Fosun stake sale.",
+  "KMEW: Q3 FY27 dredging revenue and margins, new order wins against the Rs 2,000 crore order book aim, and Safale shipyard progress.",
+  "MARINE: Q3 FY27 receivables, operating cash flow and margin, and any further promoter selling.",
+  "SJS: Q3 FY27 growth against the industry, whether the EBITDA margin stays at 29-30%, and any further promoter selling.",
+  "PARAS: Q3 FY27 results (listed as 22 January or 5 February 2027), an updated order book figure and whether the Airbus tie-up produces a confirmed order.",
+  "AVANTEL: Q3 FY27 results, delivery of the Zetwerk orders by March 2027, and whether borrowings and receivables come down.",
+  "ANANTRAJ: megawatts live against the 63 MW FY27 target, The Estate One launch and pre-sales, clearance for the Ashok Cloud demerger and any development in the Enforcement Directorate matter.",
+  "TI: Q3 FY27 EBITDA margin above 14.3%, positive operating cash flow, Telangana collections and lower net debt.",
+  "VIMTALABS: Q3 FY27 revenue growth back in the mid-teens and whether the FY28 target is restated; cut if growth stays in single digits.",
+  "RAJRATAN: Q3 FY27 EBITDA margin against 12.35% and whether the December price increases went through."
+ ]
+}

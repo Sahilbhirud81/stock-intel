@@ -1,0 +1,180 @@
+{
+ "symbol": "LEMONTREE",
+ "company_name": "Lemon Tree Hotels Limited",
+ "stock_id": "INE970X01018",
+ "isin": "INE970X01018",
+ "industry": "Consumer Services",
+ "reviewed_on": "2026-12-06",
+ "price_date": "2026-12-04",
+ "close_at_review": 124.04,
+ "technical_score": 61.1,
+ "trend": "Uptrend",
+ "screening_status": "Screened",
+ "owned": false,
+ "question": null,
+ "status": "ok",
+ "action": "BUY ON DIPS",
+ "confidence": "Medium",
+ "summary": "Lemon Tree reported its best-ever second quarter (revenue up 18%, PAT up 90%, RevPAR up 18%), is cutting debt, and is splitting into an asset-light brand company and a separately listed hotel owner (Fleur). The stock is still 24% lower than a year ago, so the roughly 37x P/E sits at the low end of its own recent range, but it has run 17% in three months and is about 8% above its 50-day average. The business is worth owning; start small and add in the ₹113–118 zone rather than chasing the breakout.",
+ "thesis": "Lemon Tree is India's largest mid-priced hotel chain, with 130 hotels and 12,131 rooms operating, and a roughly equal number of rooms signed but not yet open. Most new rooms are managed or franchised, so fee income grows without the company putting in capital. A three-year renovation programme that depressed margins is about 80% complete, and management says the spend drops next year. Gross debt is down 11% in a year and no promoter shares are pledged. Against that, hotels are cyclical, corporate demand is soft, the headline profit growth was flattered by one-off items, and the new asset-heavy plan (about ₹3,000 crore of capex over three and a half years) will sit in Fleur, which holders will also own after the demerger.",
+ "reasons_for": [
+  "Q2 FY27 was a record second quarter: revenue ₹363.8 crore (+18%), net EBITDA ₹162.2 crore (+22%), margin 44.6% (+157 bps), RevPAR ₹5,137 (+18%), occupancy 76.1%.",
+  "Gross debt fell 11% to ₹1,429.2 crore and cost of debt fell to 7.44%.",
+  "Renovation is about 80% complete; management says renovation spend drops to 1.2% of revenue next year, adding about 1.5 points to margin.",
+  "Asset-light growth: 8 hotels (523 rooms) opened and 11 (825 rooms) signed in Q2; management reaffirmed about 2,000 gross room openings in FY27.",
+  "Fleur demerger has CCI, exchange and SEBI approvals and is filed with NCLT; Warburg Pincus has committed ₹960 crore for Fleur's growth.",
+  "Promoter holding steady at 22.32% with no shares pledged.",
+  "Chart supports: uptrend, golden cross five sessions ago, higher highs and higher lows, heavier volume on rising days, RSI 57 (not overbought).",
+  "P/E of about 37x is close to the peer median (34.3x) and well below its own FY23–FY25 levels (52–70x) and Indian Hotels (64x)."
+ ],
+ "reasons_against": [
+  "PAT growth of 90% includes a net non-cash exceptional gain of about ₹22 crore (lease reversal less property-tax provision), so underlying profit growth is lower.",
+  "Corporate demand is muted, especially in Gurgaon; the Executive Chairman said he is not sure of a meaningful jump in demand.",
+  "About 530 rooms were de-flagged in H1, so net additions were only about 550 rooms; one written summary estimates about 1,500 net for the year against 2,000 gross.",
+  "FIIs cut their stake from 21.60% to 18.26% and mutual funds from 14.91% to 13.35% between March and September 2026.",
+  "Price-to-book of about 6.5x is roughly double hotel peers (about 3x); one research site rates it 'Very Expensive' with a fair value of ₹95–105.",
+  "A fresh capex cycle of about ₹3,000 crore over three and a half years (Bandra East, Aurika Nehru Place, acquisitions) could push debt back up and lower returns.",
+  "Aurika Nehru Place (about 610 rooms) is delayed to calendar 2031 and still needs Ridge Management Board and tree-felling approvals.",
+  "Promoters own only 22.32%, and the company pays no dividend."
+ ],
+ "what_would_change_this_view": [
+  "Upgrade to BUY at the current price if Q3 FY27 (the peak quarter) shows RevPAR growth in double digits and margin above 47% without one-offs.",
+  "Upgrade if NCLT sanctions the scheme and a firm Fleur listing date is announced.",
+  "Downgrade to KEEP ON EYE if Q3 RevPAR growth slows to low single digits or corporate demand weakens further.",
+  "Downgrade if gross debt starts rising again before the new hotels earn, or if more hotels are de-flagged in H2 despite management saying none are planned.",
+  "Downgrade if the price closes below the 200-day average (about ₹113) on heavy volume, which would undo the breakout."
+ ],
+ "sector_view": "Indian hotels are still in an upcycle on Lemon Tree's own numbers (RevPAR up 18%, occupancy above 76%), and non-corporate demand is offsetting soft corporate travel. Management's caution on corporate and IT-city demand, and GST on rooms priced above ₹7,500, are the sector-level drags I found. I did not read an independent industry report, so this view rests on company commentary and peer multiples only.",
+ "data_gaps": [
+  "The official transcript and the results filing on BSE returned HTTP 403, so concall and results figures come from Investing.com's third-party transcript and a GuruFocus summary, not the filing itself.",
+  "PAT is reported as ₹79.8 crore (+90%) by most sources, but MarketsMojo cites ₹56.65 crore (+63.7%), probably profit attributable to owners after minority interest; I could not confirm this from the filing.",
+  "H1 FY27 figures (revenue ₹710.6 crore, PAT ₹137.1 crore) came from search summaries, not a page I opened.",
+  "An FY28 EBITDA margin target of at least 50% appeared only in a search summary of the Q1 FY27 call; I did not read it on a page and have not relied on it.",
+  "The demerger share-swap ratio (20 Fleur shares per 311 Lemon Tree shares) appeared only in a search summary and is unverified.",
+  "The Bandra East land purchase date (reported as September 2026) is from a search summary; the article returned HTTP 403, so I cite it only from the call.",
+  "Debt figures differ: management's gross debt is ₹1,429.2 crore, Screener shows borrowings of ₹1,838 crore at September 2026 (likely including lease liabilities); not reconciled.",
+  "No five-year average P/E or EV/EBITDA from a single source; history is from Simply Wall St year-end P/Es, and EV/EBITDA varies from about 14x to 18x across providers.",
+  "Value Research's peer page (EV/EBITDA for Chalet, EIH, Leela) returned HTTP 403, so those peer multiples are not used.",
+  "The Q1 FY27 results and call were not read."
+ ],
+ "latest_results": {
+  "period": "Q2 FY27 (quarter ended 30 September 2026)",
+  "headline": "Best-ever second quarter: revenue ₹363.8 crore, net EBITDA ₹162.2 crore, PAT ₹79.8 crore; H1 FY27 PAT ₹137.1 crore per search summaries of the filing.",
+  "revenue_growth_yoy": "+18% (total revenue ₹363.8 crore)",
+  "profit_growth_yoy": "+90% (PAT ₹79.8 crore); includes about ₹22 crore of net non-cash exceptional gains. Cash profit rose 28% to ₹97.2 crore.",
+  "margin_comment": "Net EBITDA margin 44.6%, up 157 bps. Excluding stock appreciation rights and GST costs (3.2% of revenue), management puts like-for-like margin at 47.7%, up 474 bps.",
+  "source_url": "https://www.investing.com/news/transcripts/earnings-call-transcript-lemon-tree-hotels-posts-q2-2026-beat-on-profit-93CH-5018511"
+ },
+ "concall": {
+  "quarter": "Q2 FY27",
+  "date": "2026-11-11 (publication date of the transcript page; the page does not state the call date)",
+  "source_type": "Written report of the call",
+  "highlights": [
+   "I could not open the official transcript on BSE (HTTP 403); this is from Investing.com's third-party transcript, cross-checked with a GuruFocus written summary.",
+   "Gross ARR ₹6,751 (+8%), occupancy 76.1% (+633 bps), RevPAR ₹5,137 (+18%); management called Q2 growth 'far more balanced' between rate and occupancy than Q1.",
+   "Fleur (owned hotels) revenue up 15% to ₹337 crore with a hotel EBITDA margin of 53%.",
+   "Management said FY27 gross openings of about 2,000 rooms are 'absolutely on track', with more than 900 in H2 and no de-flagging planned for Q3 or Q4.",
+   "The CFO said CCI, stock exchange and SEBI approvals are in hand, the scheme was filed with NCLT in October, and the plan is to list Fleur within calendar 2027.",
+   "Warburg Pincus's ₹960 crore is 'on call'; the Chairman said he is 'nearly 100% sure' it will be fully drawn.",
+   "Maldives acquisition is on hold after a rule requiring 40% of revenue in local currency made it unviable.",
+   "The Omaxe arrangement (about 4,000 rooms, 10 projects) needs no Lemon Tree capital; most projects are three to four years from earning fees."
+  ],
+  "growth_guidance": "Management expects H2 to deliver about 55% of FY27 revenue and 60% of EBITDA. It guided about 2,000 gross room openings in FY27 and, per the written summary, 2,500 rooms a year (effectively net) from FY28. The Chairman gave a worked example of ₹500 crore fee income and ₹400 crore EBITDA for the brand company, without a year, and not as formal guidance.",
+  "margin_guidance": "Management said renovation spend falls to 1.2% of revenue next year, lifting margin by about 1.5 points, and expects 80% flow-through 'in the next few years'. No explicit FY28 margin figure was in the text I read.",
+  "capex_expansion": "About ₹3,000 crore over three and a half years if planned acquisitions and new hotels proceed. Renovation capex and opex this year about ₹180–200 crore including the Mumbai buyout (about ₹130 crore). Owned openings: Aurika Shimla (90 rooms) in Q3 FY27, Aurika Shillong (165) in FY28, Aurika Varanasi (47) in FY29, Bandra East (about 172 rooms, land ₹120 crore) in FY30, Aurika Nehru Place (about 610) in calendar 2031.",
+  "order_book": "Not applicable: hotel company. Operating plus signed inventory is 24,061 rooms across 285 hotels, of which 130 hotels (12,131 rooms) are operating.",
+  "key_risk": "Soft corporate demand (management called corporates 'slightly tepid'), plus approval delays on the large Delhi project and a new capex cycle.",
+  "key_takeaway": "Operations are strong and the margin drag from renovation is ending, but management itself is cautious on demand and says the picture will be clearer after Q3.",
+  "source_url": "https://www.investing.com/news/transcripts/earnings-call-transcript-lemon-tree-hotels-posts-q2-2026-beat-on-profit-93CH-5018511"
+ },
+ "news": [
+  {
+   "date": "2026-11-11",
+   "type": "Results / concall",
+   "headline": "Record Q2 FY27: revenue +18%, net EBITDA +22%, PAT +90%; management keeps 2,000-room opening target",
+   "impact": "Positive: strongest second quarter on record with debt down 11%, though PAT includes about ₹22 crore of non-cash one-offs.",
+   "source_name": "Investing.com (call transcript)",
+   "source_url": "https://www.investing.com/news/transcripts/earnings-call-transcript-lemon-tree-hotels-posts-q2-2026-beat-on-profit-93CH-5018511"
+  },
+  {
+   "date": "2026-11-11",
+   "type": "Restructuring",
+   "headline": "Fleur demerger scheme filed with NCLT; CCI, exchange and SEBI approvals in hand; listing planned in calendar 2027",
+   "impact": "Positive: the main regulatory steps before the tribunal are cleared, but timing still depends on NCLT and shareholder votes.",
+   "source_name": "Investing.com (call transcript)",
+   "source_url": "https://www.investing.com/news/transcripts/earnings-call-transcript-lemon-tree-hotels-posts-q2-2026-beat-on-profit-93CH-5018511"
+  },
+  {
+   "date": "2026-11-11",
+   "type": "Operations",
+   "headline": "About 530 rooms de-flagged in H1; Gurgaon leased hotel terminated; Maldives plan shelved",
+   "impact": "Negative: net room growth is lagging the gross target, though management says no further de-flagging is planned for H2.",
+   "source_name": "GuruFocus via Investing.com",
+   "source_url": "https://ca.investing.com/news/company-news/lemon-tree-hotels-ltd-bom541233-q2-2027-earnings-call-highlights-record-q2-performance--4950837"
+  },
+  {
+   "date": "2026-11-06",
+   "type": "Shareholding / valuation",
+   "headline": "FII and mutual fund holdings fall over two quarters; promoter holding steady at 22.32% with no pledge",
+   "impact": "Negative: combined institutional holding fell 4.9 points from March to September 2026; the unpledged promoter stake is a mild positive.",
+   "source_name": "MarketsMojo",
+   "source_url": "https://www.marketsmojo.com/news/result-analysis/lemon-tree-hotels-q2-fy27-strong-profit-surge-masks-valuation-concerns-4254731"
+  },
+  {
+   "date": "2026-11-05",
+   "type": "Restructuring",
+   "headline": "Scheme illustration: public shareholders' effective Fleur interest rises to 57.5%; Lemon Tree's Fleur stake falls to about 41%",
+   "impact": "Neutral: clarifies post-scheme ownership, but the article gives no exchange ratio or timetable.",
+   "source_name": "Multibagg",
+   "source_url": "https://www.multibagg.ai/market-pulse/articles/lemon-tree-fleur-restructuring-ppt-cmw3t5rke00242vmn23edl79m"
+  },
+  {
+   "date": "2026-10-16",
+   "type": "MoU (not a confirmed order)",
+   "headline": "Omaxe signs MoU with Lemon Tree subsidiary Carnation Hotels to operate ten hotels with about 4,000 rooms",
+   "impact": "Positive but unconfirmed: no Lemon Tree capital needed, yet it is only an MoU and timelines run from nine months to five years.",
+   "source_name": "Hotel Management Network",
+   "source_url": "https://www.hotelmanagement-network.com/news/omaxe-taps-lemon-tree-hotels-to-operate-ten-projects-in-india/"
+  },
+  {
+   "date": "2026-07-31",
+   "type": "Project delay / regulatory",
+   "headline": "DDA extends letter of award for Aurika, Nehru Place by a year to 14 August 2027",
+   "impact": "Neutral to negative: the project stays alive, but approvals are still pending and opening has slipped to calendar 2031.",
+   "source_name": "Sahi",
+   "source_url": "https://www.sahi.com/news/lemon-tree-hotels-subsidiary-fleur-hotels-secures-dda-loa-extension-to-august-2027-3996-PE1_COR"
+  }
+ ],
+ "final_view": {
+  "conclusion": "Buy on dips: take a small starter position (about 1–2% of the portfolio) and add only in the ₹113–118 zone, near the 50-day and 200-day averages, up to about 3–4%. The main reason is a record quarter with falling debt and renovation costs about to drop, at a P/E far below the stock's own recent history. The main risk is that weak corporate demand or the new ₹3,000 crore capex plan hurts earnings while the price-to-book is already double that of peers. Watch the Q3 FY27 results (the peak season) and the NCLT decision on the Fleur demerger.",
+  "order_book_as_of": "2026-09-30 (as reported on the call transcript published 2026-11-11)",
+  "order_book": "Not applicable: hotels do not run on an order book. The measures that matter: Q2 FY27 RevPAR ₹5,137 (+18% YoY), occupancy 76.1%, and 24,061 rooms operating or signed across 285 hotels, of which 12,131 rooms in 130 hotels are operating. That leaves about 11,930 signed rooms still to open (my subtraction, not a company figure). The Omaxe MoU for about 4,000 rooms is a memorandum and I have not counted it as confirmed.",
+  "order_book_source_url": "https://www.investing.com/news/transcripts/earnings-call-transcript-lemon-tree-hotels-posts-q2-2026-beat-on-profit-93CH-5018511",
+  "future_growth": "Management has guided about 2,000 gross room openings in FY27 and 2,500 a year from FY28, with H2 FY27 bringing about 55% of annual revenue and 60% of EBITDA. It says renovation spend will fall to 1.2% of revenue next year (about 1.5 points of margin), plans to list Fleur in calendar 2027, and sees about ₹3,000 crore of capex over three and a half years, part-funded by Warburg's ₹960 crore. These are management statements, not facts. What could stop it: muted corporate and IT-city demand, further de-flagging, GST on rooms above ₹7,500, approval delays (Aurika Nehru Place is already pushed to 2031), NCLT timing, and debt rising again.",
+  "future_growth_source_url": "https://ca.investing.com/news/company-news/lemon-tree-hotels-ltd-bom541233-q2-2027-earnings-call-highlights-record-q2-performance--4950837"
+ },
+ "valuation": {
+  "view": "Fair",
+  "detail": "Screener (4 Dec 2026 close): P/E 36.8x, market cap ₹9,827 crore, price about 6.55x book, ROCE 14.1%, ROE 19.2%. Its hotel peer median P/E is 34.3x (Indian Hotels 64.1x, ITC Hotels 41.8x, Royal Orchid 28.4x, Samhi 8.0x). Simply Wall St (same date) shows P/E 38.2x, EV/EBITDA 17.9x, against its own year-end P/E of 35.0x (FY26), 51.7x (FY25) and 69.6x (FY24), a peer average of 41.8x and an industry average of 27.1x. MarketsMojo (6 Nov 2026) shows P/E 35.4x, EV/EBITDA 15.9x and P/BV 6.67x against a peer P/BV near 3.1x, and rates it 'Very Expensive'. So it is cheap against its own history, roughly in line with peers on P/E, and expensive on price-to-book. Providers disagree on EV/EBITDA (about 14x to 18x).",
+  "source_url": "https://www.screener.in/company/LEMONTREE/consolidated/"
+ },
+ "multibagger_case": {
+  "potential": "Medium",
+  "why": "The positive evidence: India's branded mid-market hotel supply is thin, signed rooms roughly equal the operating base, fee income needs little capital, ROE is about 19%, debt is falling and no promoter shares are pledged. The negative evidence: at about ₹9,800 crore market cap and 37x earnings the price already pays for good growth, hotels are cyclical, a ₹3,000 crore capex cycle is starting, and the demerger will split the holding into a high-return brand company and a capital-heavy owner. Several-fold growth over five or more years is possible but far from assured; a doubling is a more reasonable outcome to test against than anything larger. This is a judgement, not a forecast.",
+  "what_must_go_right": [
+   "Net room additions actually reach about 2,500 a year from FY28, as management has guided.",
+   "Fee income compounds faster than costs, so the brand company's margin and returns rise.",
+   "RevPAR keeps growing through a full hotel cycle, including a corporate demand recovery.",
+   "Fleur lists in 2027 and funds its growth from Warburg equity and its own cash flow, without re-leveraging.",
+   "Large projects (Bandra East, Aurika Nehru Place) open on time and earn the 12–13% ROCE management expects."
+  ],
+  "what_could_break_it": [
+   "A hotel downcycle or prolonged weak corporate travel cutting occupancy and room rates.",
+   "New branded supply from competitors capping mid-market room rates.",
+   "Owners de-flagging managed hotels, or signed rooms not converting into openings.",
+   "Capex overruns or approval delays that raise debt and depress returns.",
+   "Demerger delays or terms that leave the listed entities valued lower than today's combined company.",
+   "Continued selling by foreign and mutual fund holders keeping the multiple low."
+  ]
+ }
+}

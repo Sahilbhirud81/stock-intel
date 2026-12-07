@@ -1,9 +1,9 @@
 // Rewritten by Claude during the build. The app's own jobs write job-status.js.
 // progress.html reloads every 5 seconds and reads both files.
 window.PROGRESS = {
-  updated: "2026-12-06 (session 2)",
+  updated: "2026-12-07 (session 3)",
   machine: "This system (H:\\stock-intel)",
-  now: "Every holding now has a chart-rule action and an AI analyst view. Open dashboard\\dashboard.html. Importing screener.in exports would add a check of the financial statements.",
+  now: "New: AI Portfolio Review (buy more / hold / partial sell / reduce / exit for every holding, with conclusion, order book and future growth), Ask the AI about any company, and the Keep on Eye list. Start with Run Application.bat.",
   stages: [
     {
       name: "Stage 1: Foundation and portfolio",
@@ -40,6 +40,10 @@ window.PROGRESS = {
         { t: "Sector and line of business for all 31 holdings", s: "done" },
         { t: "AI analyst view with web research: action, reasons, results, concall, news with source links", s: "done" },
         { t: "AI research notes through Claude Code (no API key)", s: "done" },
+        { t: "Final view for every holding: conclusion, order book, future growth, valuation, multibagger case", s: "done" },
+        { t: "Whole-portfolio AI review: buy more, hold, partial sell, reduce, exit, ranked", s: "done" },
+        { t: "Ask the AI about any NSE/BSE company (app page and ask command)", s: "done" },
+        { t: "Keep on Eye: timing shortlist from the scan, each researched by the AI", s: "done", note: "12 companies; valuation is checked only for the shortlist because whole-market financials are not available" },
         { t: "Concall, results and order-book review of documents you supply", s: "doing", note: "Works on a made-up test document; not yet run on a real one" },
         { t: "Order-book and concall tables in the workbook", s: "done", note: "Filled from documents you review; empty until then" },
         { t: "Automatic download of announcements, results and transcripts", s: "blocked", note: "Exchange website access was blocked by a safety guard; no alternative source" },
@@ -57,7 +61,8 @@ window.PROGRESS = {
         { t: "Docker packaging", s: "done", note: "Tested: image builds, app serves on port 8501, 102 tests pass inside the container" },
         { t: "HTML dashboard page (dashboard\\dashboard.html) and one-click start script", s: "done" },
         { t: "Documentation: calculations and user guide", s: "done" },
-        { t: "Automated tests: 102 passing", s: "done" }
+        { t: "Automated tests: 128 passing", s: "done" },
+        { t: "Run Application.bat and Stop Application.bat", s: "done" }
       ]
     }
   ],
@@ -79,6 +84,9 @@ window.PROGRESS = {
     { time: "session 2", text: "HTML dashboard page built; app and dashboard started." },
     { time: "session 2", text: "Replaced blanket WAIT with chart-rule actions; added crossover and volume signals and sectors for all holdings." },
     { time: "session 2", text: "AI analyst review with web research built and run on the holdings: results, concall reports and news with source links." },
+    { time: "session 3", text: "Run/Stop .bat files added; first-run setup tested on a copy without the Python environment." },
+    { time: "session 3", text: "concalls.in checked: it is an upload-a-PDF tool, not a library. Its fields were built into the AI review instead." },
+    { time: "session 3", text: "All 31 holdings re-reviewed with conclusion, order book and future growth; whole-portfolio review, Ask the AI and Keep on Eye built and run." },
     { time: "session 2", text: "Still optional for you: screener.in exports (adds a financial-statement check) and Telegram/email details for alerts." }
   ]
 };

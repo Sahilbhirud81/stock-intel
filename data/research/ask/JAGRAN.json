@@ -1,0 +1,148 @@
+{
+ "symbol": "JAGRAN",
+ "company_name": "Jagran Prakashan Limited",
+ "stock_id": "INE199G01027",
+ "isin": "INE199G01027",
+ "industry": null,
+ "reviewed_on": "2026-12-07",
+ "price_date": "2026-12-04",
+ "close_at_review": 66.84,
+ "technical_score": 61.3,
+ "trend": "Above 200 DMA, mixed",
+ "screening_status": "Screened",
+ "owned": false,
+ "question": null,
+ "status": "ok",
+ "action": "KEEP ON EYE",
+ "confidence": "Medium",
+ "summary": "Jagran Prakashan is a cash-rich, high-dividend Hindi newspaper business trading below book value, but sales have not grown in a decade and Q2 FY27 profit fell 25% as newsprint costs rose. The promoter family dispute was settled in the Supreme Court on 1 December 2026, yet the same process reportedly removed all seven independent directors and no replacements were found disclosed. The stock is statistically cheap but not cheaper than its print peers, so it is one to watch rather than buy now.",
+ "thesis": "The case for owning it is the balance sheet and the payout: investments of Rs 1,049 crore against a market value of about Rs 1,448 crore, borrowings of only Rs 94 crore, and a Rs 10 per share interim dividend for FY26. The case against is that print is a slow-shrinking business (10-year sales growth of -1% a year), margins are being squeezed by newsprint, and the board has just lost its independent directors at the request of the promoter holding company. Until a credible new board is in place and margins stop falling, the low multiple is a fair price for the risk, not a bargain.",
+ "reasons_for": [
+  "Cash-heavy balance sheet: investments of Rs 1,049 crore at September 2026 against borrowings of Rs 94 crore and a market value of about Rs 1,448 crore (Screener).",
+  "Low multiples: P/E about 8.4 and price-to-book about 0.77 (book value Rs 87.2 per share).",
+  "Large payout: Rs 10 per share interim dividend for FY26 (record date 5 June 2026), with a payout ratio of about 90% per Screener.",
+  "Revenue is still growing modestly: Q2 FY27 revenue up 5.6% and H1 FY27 up 7.1%; digital revenue up 23.6% and now profitable at operating level; radio swung to an operating profit of Rs 6.15 crore.",
+  "The promoter dispute that had hung over the stock since 2023 was settled before the Supreme Court on 1 December 2026; the exiting family groups are being bought out at Rs 82 per underlying Jagran share, above the market price of Rs 66.84.",
+  "Chart is neutral to mildly positive: price is above the 50 and 200 day averages with RSI near 58, though the 50 DMA is still below the 200 DMA."
+ ],
+ "reasons_against": [
+  "Structurally weak growth: sales growth of -1% a year over 10 years and 0% over 3 years; profit growth of -4% a year over 10 years (Screener).",
+  "Profit is falling now: Q2 FY27 net profit down 25% and operating margin down to 11.62% from 14.25%; the core Dainik Jagran margin fell to 16.09% from 23.01% on a 27% rise in raw material prices.",
+  "Governance: the promoter holding company pushed through removal of seven independent directors and one whole-time director; search summaries of company filings say this took effect on 1 December 2026 with no replacements announced. The independent directors had objected in writing.",
+  "The continuing promoter groups must pay Rs 392.56 crore within three months, and how they will fund it is not disclosed. This raises the risk of pledging or of the listed company's cash being used to suit promoter needs.",
+  "Earnings quality: other income of about Rs 95.6 crore supports reported profit (Screener), and the March 2026 quarter profit was only Rs 6 crore after a Rs 39.76 crore impairment.",
+  "Not cheap against peers: DB Corp trades at about 7.8 times earnings and Sandesh at 6.9, so the whole print sector is priced this way.",
+  "Domestic institutions have cut their holding to 3.43% from 10.74% in December 2023; liquidity is only moderate."
+ ],
+ "what_would_change_this_view": [
+  "Would turn more positive: a new board with credible independent directors is appointed and the settlement completes (due about 1 March 2027) without promoter pledging.",
+  "Would turn more positive: Q3 FY27 (festive quarter) shows advertising growth holding and operating margin recovering towards 14% or better as newsprint prices ease.",
+  "Would turn more positive: a clear, written capital return policy (dividend or buyback) for the roughly Rs 1,000 crore of investments.",
+  "Would turn negative (AVOID): loans, guarantees or related-party transactions from the listed company to promoter entities, promoter share pledges, or a cut in the dividend.",
+  "Would turn negative: another quarter of falling print margins with advertising revenue also turning down."
+ ],
+ "sector_view": "Indian regional print media is a mature, slowly shrinking sector: advertising grows in low to mid single digits at best, circulation is flat, and profits swing with newsprint prices, which rose sharply this year. The listed print companies all trade at single-digit P/E multiples (about 3.4 to 8.5 on Screener), so the market treats them as cash-yield stocks, not growth stocks.",
+ "data_gaps": [
+  "No official Q2 FY27 earnings-call transcript was found; a third-party page states none was published. Concall points come from a third-party summary, and the call date (if a call was held) was not found.",
+  "The company's own exchange filings and investor presentation were not opened; results figures come from financial and trade media reports of them.",
+  "The removal of the seven independent directors and one whole-time director taking effect on 1 December 2026, and the absence of replacements, was seen only in search summaries of filings, not on a page I opened.",
+  "Promoter pledge data was not found.",
+  "The company's own historical P/E range was not found.",
+  "Dividend yield is inconsistent between sources (about 10.6% on Screener vs about 15% implied by the reported Rs 10 per share); total FY26 dividend per share was not confirmed.",
+  "No numeric management guidance on revenue, margin or capex was found.",
+  "How the continuing promoter groups will fund the Rs 392.56 crore buyout is not disclosed.",
+  "Exchange4media, Value Research and Indian Printer & Publisher pages returned access errors and could not be read."
+ ],
+ "latest_results": {
+  "period": "Q2 FY27 (quarter ended 30 September 2026), consolidated",
+  "headline": "Revenue rose 5.6% to Rs 493.44 crore but net profit fell 25% to Rs 42.82 crore as raw material costs jumped.",
+  "revenue_growth_yoy": "+5.6% (Rs 493.44 crore vs Rs 467.36 crore); advertising revenue +6.1% to Rs 346.69 crore; circulation revenue Rs 80.25 crore vs Rs 81 crore",
+  "profit_growth_yoy": "-25% (Rs 42.82 crore vs Rs 56.94 crore); profit attributable to owners Rs 41.08 crore vs Rs 58.63 crore",
+  "margin_comment": "Operating profit fell 14% to Rs 57.32 crore and operating margin dropped to 11.62% from 14.25%. Raw material cost rose to Rs 136.37 crore from Rs 107.31 crore; the company cited a 27% rise in raw material prices linked to supply disruptions. Other income fell to Rs 22.52 crore from Rs 30.60 crore (the year-ago quarter included Rs 7.95 crore from a keyman insurance maturity). H1 FY27 revenue was Rs 992.79 crore (+7.1%) and net profit Rs 104.05 crore vs Rs 123.70 crore.",
+  "source_url": "https://bestmediainfo.com/mediainfo/print/jagran-prakashans-q2-net-profit-falls-25-to-rs-4282-crore-as-raw-material-costs-rise-12812995"
+ },
+ "concall": {
+  "quarter": "Q2 FY27",
+  "date": "Not found (the board approved the results on 13 November 2026 per search summaries; no call date was found)",
+  "source_type": "Company presentation or filing (read only through a third-party summary page; that page says no earnings-call transcript was published for this quarter)",
+  "highlights": [
+   "No official transcript was found; the points below come from a third-party summary of the company's results material, not from a call.",
+   "Revenue about Rs 493 crore, up about 6% year on year and down 1.2% on the previous quarter; advertising grew while circulation was slightly lower.",
+   "Operating profit about Rs 57 crore, down about 14%; margin about 11.6% vs 14.2%, attributed mainly to a roughly 27% rise in raw material prices.",
+   "Current borrowings fell to about Rs 16.75 crore from Rs 35.66 crore at March 2026; the page cites group net cash of more than Rs 1,000 crore.",
+   "Management is reported to have stressed cost discipline and to expect circulation stabilisation and radio-digital integration to help revenue."
+  ],
+  "growth_guidance": "No numeric guidance found. The summary page says management expects circulation to stabilise and radio-digital integration to support revenue.",
+  "margin_guidance": "No numeric guidance found; management is reported to be emphasising cost discipline against higher newsprint prices.",
+  "capex_expansion": "Not found",
+  "order_book": "Not applicable: advertising and circulation business",
+  "key_risk": "Newsprint prices: a 27% rise in raw material prices cut the core newspaper margin to 16.09% from 23.01%.",
+  "key_takeaway": "Revenue is growing in mid single digits but profit depends on newsprint costs, and management has given no numbers for the year ahead in any source found.",
+  "source_url": "https://www.arthneeti.com/insights/jagran-prakashan-q2-fy27-earnings"
+ },
+ "news": [
+  {
+   "date": "2026-12-02",
+   "type": "Promoter action / legal",
+   "headline": "Supreme Court records settlement among Gupta family factions and sets aside the NCLAT order of 26 May 2026",
+   "impact": "Positive, because it ends a dispute running since 2023; but Negative on governance, because setting aside the NCLAT order clears the way for the EGM vote to remove seven independent directors and one whole-time director, and the full settlement terms are not public.",
+   "source_name": "LiveLaw Biz",
+   "source_url": "https://www.livelawbiz.com/company-law/supreme-court/supreme-court-disposes-jagran-family-dispute-over-jpl-board-after-settlement-sets-aside-nclat-order-560854"
+  },
+  {
+   "date": "2026-12-02",
+   "type": "Promoter action",
+   "headline": "Two promoter groups to sell 32.36% of holding company JMNIPL for Rs 392.56 crore (Rs 82 per underlying Jagran share); JMNIPL to pay Rs 115 crore dividend by 31 December 2026",
+   "impact": "Neutral to Negative. The Rs 82 reference price is above the market price, but the funding source is not disclosed, payment is due within three months with 12% interest on delays, and four family members will resign from all offices after payment. The listed company's 67.97% holding by JMNIPL does not change.",
+   "source_name": "Multibagg (summary of company disclosure)",
+   "source_url": "https://www.multibagg.ai/market-pulse/articles/jmnipl-promoter-stake-exit-announcement-cmx622d8d00242tp8husxcuh8"
+  },
+  {
+   "date": "2026-11-16",
+   "type": "Results",
+   "headline": "Q2 FY27 net profit falls 25% to Rs 42.82 crore as raw material costs rise",
+   "impact": "Negative, because the margin fell to 11.62% from 14.25% even though revenue grew 5.6%.",
+   "source_name": "BestMediaInfo",
+   "source_url": "https://bestmediainfo.com/mediainfo/print/jagran-prakashans-q2-net-profit-falls-25-to-rs-4282-crore-as-raw-material-costs-rise-12812995"
+  },
+  {
+   "date": "2026-05-28",
+   "type": "Results / dividend",
+   "headline": "FY26 consolidated profit up about 97% to Rs 184.93 crore on revenue of Rs 1,876.22 crore (-0.6%); Rs 10 per share interim dividend, record date 5 June 2026",
+   "impact": "Positive for the cash payout; Neutral on the business, because revenue was flat and the year included a Rs 39.76 crore impairment. Part of the 6-month price fall is likely the stock going ex-dividend (my inference).",
+   "source_name": "Whalesbook",
+   "source_url": "https://www.whalesbook.com/corporate-news/English/media-and-entertainment/Jagran-Prakashan-Approves-indian-rupee10-Interim-Dividend-FY26-Profit-Soars-97percent/6a1859650c0232fe81aa5297"
+  }
+ ],
+ "final_view": {
+  "conclusion": "Do not buy yet; keep it on the watchlist. The main reason is that a low price and a large cash pile are offset by a business that has not grown in ten years, profit that is falling on newsprint costs, and a board that has just lost its independent directors. The main risk is that the cash is used to suit the promoters, who must fund a Rs 392.56 crore family buyout, instead of all shareholders. Watch for the new independent directors, completion of the settlement by about 1 March 2027 without pledging, and the Q3 FY27 results for a margin recovery; if all three are satisfactory, a small position (no more than 2-3% of the portfolio) in the Rs 60-64 zone would be reasonable.",
+  "order_book_as_of": "2026-09-30",
+  "order_book": "Not applicable: the measures that matter are advertising and circulation revenue. In Q2 FY27 advertising revenue grew 6.1% to Rs 346.69 crore (print advertising +4%), circulation revenue was Rs 80.25 crore vs Rs 81 crore, and digital revenue grew 23.6% to Rs 26.81 crore.",
+  "order_book_source_url": "https://bestmediainfo.com/mediainfo/print/jagran-prakashans-q2-net-profit-falls-25-to-rs-4282-crore-as-raw-material-costs-rise-12812995",
+  "future_growth": "No numeric guidance for the next one to three years was found. According to a third-party summary, management expects circulation to stabilise and radio-digital integration to help revenue, with a focus on cost discipline; this is a statement, not a fact. What could stop it: further newsprint price rises, advertisers moving from print to digital, and management distraction or cash diversion linked to the promoter buyout.",
+  "future_growth_source_url": "https://www.arthneeti.com/insights/jagran-prakashan-q2-fy27-earnings"
+ },
+ "valuation": {
+  "view": "Fair",
+  "detail": "P/E 8.45, price-to-book about 0.77 (book value Rs 87.2), ROCE 12.2%, ROE 9.45%, market value Rs 1,448 crore (Screener, 7 December 2026). Peers: DB Corp 7.8, Sandesh 6.9, Hindustan Media 3.4, HT Media 3.7, TV Today 20.8; peer median 6.9. The stock is cheap in absolute terms and against its cash (investments of Rs 1,049 crore), but slightly above the print peer median, and the low multiple reflects a no-growth business. The company's own historical P/E range was not found. Dividend yield is shown as about 10.6% on Screener, while the reported Rs 10 per share dividend implies about 15% at Rs 66.84; this mismatch was not resolved.",
+  "source_url": "https://www.screener.in/company/JAGRAN/consolidated/"
+ },
+ "multibagger_case": {
+  "potential": "Low",
+  "why": "A several-fold rise needs a long growth runway and high returns on capital, and this business has neither: sales have shrunk about 1% a year over ten years, ROE is 9.45%, and print advertising is in structural decline. The balance sheet is clean and the price is low, so returns here are more likely to come from dividends and a possible re-rating than from compounding growth. Governance has also weakened with the removal of the independent directors. This is a judgement, not a forecast.",
+  "what_must_go_right": [
+   "Digital (Rs 26.81 crore a quarter, just turned profitable) grows into a material share of revenue and profit.",
+   "Radio and outdoor keep improving and stop diluting group margins.",
+   "The roughly Rs 1,000 crore of investments is returned to shareholders or deployed at good returns.",
+   "A credible independent board is rebuilt and the promoter settlement completes cleanly.",
+   "Newsprint prices fall back and the core newspaper margin recovers to above 20%."
+  ],
+  "what_could_break_it": [
+   "Print advertising and circulation decline faster as readers and advertisers move to digital.",
+   "Cash is used for promoter-linked transactions or poor acquisitions.",
+   "The settlement fails or is funded by pledging, reopening the family dispute.",
+   "Newsprint prices stay high and margins keep falling.",
+   "The dividend is cut, removing the main reason to hold the stock."
+  ]
+ }
+}

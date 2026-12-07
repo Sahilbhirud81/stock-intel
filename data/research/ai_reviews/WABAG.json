@@ -2,134 +2,160 @@
  "symbol": "WABAG",
  "company_name": "VA Tech Wabag Limited",
  "stock_id": "INE956G01038",
- "reviewed_on": "2026-12-06",
+ "reviewed_on": "2026-12-07",
  "price_date": "2026-12-04",
  "close_at_review": 1842.4,
+ "owned": true,
+ "question": null,
  "status": "ok",
  "action": "HOLD",
  "confidence": "Medium",
- "summary": "Wabag's September 2026 quarter was solid: revenue rose about 20%, profit about 23%, the order book hit a record of about ₹20,207 crore and the company holds net cash above ₹1,000 crore. Eight days after the results, Saudi Arabia cancelled the roughly ₹2,300-2,400 crore Yanbu desalination order, which knocked the stock down and showed how exposed the backlog is to the Middle East. The business is not deteriorating, so holding a 3.4% position is reasonable, but the valuation (about 26-29x earnings) and the Gulf risk argue against adding now.",
- "thesis": "Wabag is a net-cash water treatment and desalination contractor with multi-year revenue visibility. Even after the Yanbu cancellation, the order book is estimated at about ₹17,900 crore, roughly 3.8x FY27 estimated revenue. Management targets 15-20% revenue growth, 13-15% EBITDA margins and a growing share of steadier operations-and-maintenance income. The reasons for caution are that it is a lumpy project business with heavy receivables (about half of total assets), promoters own only about 19%, and roughly 44% of the backlog is international, with 60-70% of that in the Middle East, where tenders are slowing and one large order has now been cancelled twice. It is worth owning at a moderate weight, but not worth chasing at the current valuation until order inflow and cash collection confirm the growth.",
+ "summary": "Wabag's business is still improving: Q2 FY27 revenue rose about 20% and profit about 23%, with net cash above Rs 1,000 crore. But on 14 November 2026 the Saudi Water Authority cancelled the roughly Rs 2,332 crore Yanbu desalination order, the second time this same project has been cancelled, which cut the backlog by about 11%. At about 27.6 times earnings the price is fair rather than cheap, so the case for adding and the case for cutting are balanced.",
+ "thesis": "Own it as an asset-light, net-cash water technology contractor with roughly four years of revenue in its backlog and returns on capital of about 20%. The reason not to add now is that the backlog is lumpy and leans on the Middle East, where one order has just been cancelled and management says Saudi tendering has slowed. The price already assumes management delivers its 15-20% growth target.",
  "reasons_for": [
-  "Q2 FY27 consolidated revenue was ₹1,000.2 crore, up 19.9% YoY, and net profit was ₹104.6 crore, up 23.4% YoY. H1 FY27 revenue rose 20.3% to ₹1,887 crore and PAT rose about 29-30% to ₹195 crore.",
-  "The order book was a record ₹20,207 crore at September 2026 (EPC ₹13,697 crore, O&M ₹6,510 crore). After Yanbu it is estimated at about ₹17,875 crore, still about 3.8x FY27 estimated revenue.",
-  "Net cash is about ₹1,144 crore excluding HAM projects, the 15th straight quarter of positive net cash. Operating cash flow was ₹225 crore (1.1x PAT), ROCE is 20.5% and ROE is 16.3%.",
-  "The CFO indicated FY27 revenue growth could reach the higher end of the 15-20% guidance. Management reiterated the 13-15% EBITDA margin band and expects 'bumper' order intake over the next 12-18 months.",
-  "H1 FY27 order intake was ₹5,191 crore, led by the Kuwait Doha desalination order (first entry into Kuwait, roughly USD 370-400 million) and the Reliance Jamnagar repeat order, plus a 'Large' order in Vienna.",
-  "Management says it only takes projects with full payment security (sovereign guarantees, multilateral funding, letters of credit).",
-  "The price is still above the 200-day average and up about 36% over one year. FII holding rose to 18.75% in September 2026 from 18.26% in June."
+  "Q2 FY27 revenue was Rs 1,000.2 crore, up 19.9% YoY, and PAT was Rs 104.6 crore, up 23.4% YoY; H1 revenue rose 20.3% and H1 PAT about 30%.",
+  "Even after the Yanbu cancellation, the backlog is estimated at about Rs 17,875 crore, roughly 3.8 times FY27 estimated revenue.",
+  "Net cash was above Rs 1,100 crore excluding HAM projects at September 2026, the 15th straight net-cash quarter; promoter pledging is 0%.",
+  "ROCE is about 20.5-21% and ROE about 16%, in line with management's medium-term targets.",
+  "The Yanbu project had not started, so the loss is to the backlog only; Motilal Oswal expects no receivable or P&L hit and kept its Buy rating with a target of Rs 2,529.",
+  "Management said on the call that it expects strong order intake over the next 12-18 months, and written reports say it kept FY27 revenue growth guidance at 18-20% after the cancellation."
  ],
  "reasons_against": [
-  "The Saudi Water Authority cancelled the 300 MLD Yanbu desalination tender (about ₹2,332-2,400 crore), disclosed on 14 November 2026. The same project was also cancelled in December 2024, so this is a repeat event.",
-  "About 44% of the backlog is international, with 60-70% of that in the Middle East. Management acknowledged slower Saudi tenders, shipment delays and commodity price pressure from geopolitical disruption.",
-  "Operating margin excluding other income fell to 12.43% from 13.02% a year ago. Employee costs rose about 30% to ₹98.5 crore, and other income of ₹31.1 crore was about 23% of operating profit.",
-  "Receivables are about ₹3,175 crore, roughly 51% of total assets, and net working capital is 101 days. Cash conversion depends on government and overseas clients paying on time.",
-  "Valuation is not cheap: MarketsMojo cited a trailing P/E of about 29x and price-to-book of 4.5x, and Angel One showed about 25.7x FY27 estimated earnings.",
-  "Execution delays of about six months were flagged on the Bangladesh project and the Indosol project, where only about 900 of 1,000 acres of land are secured.",
-  "Promoter holding is low at 19.03% (down slightly from 19.08%), and mutual fund holding fell to 4.79% from 5.54% in the September quarter.",
-  "The stock is below its 50-day average, down about 7% in three months and about 20% below its 52-week high, so near-term momentum is weak after the cancellation."
+  "The same Yanbu 300 MLD project was cancelled in December 2024 and again in November 2026, which shows that Saudi awards can be reversed.",
+  "The Middle East is 60-70% of the international backlog, and about 44% of the total backlog is international; management said Saudi tenders have slowed and shipments are being rerouted.",
+  "Two orders (Kuwait and Reliance Jamnagar) were nearly 80% of H1 order intake, so inflow is concentrated in a few large awards.",
+  "Operating margin excluding other income slipped to 12.43% from 13.02% a year earlier; employee cost rose about 30% YoY, and other income was about a quarter of operating profit.",
+  "Receivables of about Rs 3,175 crore are roughly half of total assets, and net working capital runs at 101 days.",
+  "Promoter holding is low at about 19%.",
+  "The stock is below its 50-day average and down about 7% in three months, and at about 27.6 times earnings it has no valuation cushion."
  ],
  "what_would_change_this_view": [
-  "More positive: the expected large order wins actually convert (preferred-bidder projects in Saudi Arabia, Kuwait and Ajman, or industrial orders) and replace the Yanbu loss within one or two quarters.",
-  "More positive: EBITDA margin holds at 13.5% or better with employee costs normalising, and receivables fall as a share of assets.",
-  "More negative: any further cancellation or payment delay in the Middle East, or net cash falling meaningfully.",
-  "More negative: FY27 revenue growth slipping below the 15% lower end of guidance, or operating margin falling below the 13% band for two consecutive quarters.",
-  "More negative: a sustained close below the 200-day average (about ₹1,733) together with weak Q3 FY27 results would justify moving to HOLD WITH CAUTION or REDUCE.",
-  "A sharp price rise without matching order inflow would make partial profit-booking reasonable."
+  "More positive: large confirmed orders that replace the Yanbu backlog, especially from outside the Middle East, with EBITDA margin held in the 13-15% band. That would support accumulating on dips.",
+  "More positive: a credible Wriddhi 2.0 five-year plan in May 2027 with net cash intact and working capital days falling.",
+  "More negative: another large cancellation, the Yanbu bank guarantee not being refunded, or Middle East disruption delaying execution and hurting margins.",
+  "More negative: receivables or working capital days rising sharply, net cash shrinking, or FY27 growth falling below the guided 15-20%. That would call for reducing."
  ],
- "sector_view": "Demand for water treatment, desalination and wastewater reuse remains structurally strong in Indian cities, in industry (refining, green energy, and early interest from data centres and semiconductors) and in the Gulf. The management commentary I read still describes a large bid pipeline. The near-term risk is on the Gulf side, where tendering has slowed as governments reassess spending and shipping is disrupted, so order inflow is likely to be lumpy and tilt towards India, industrial clients and Europe for now. The sector's standing weakness is long working-capital cycles with government clients.",
+ "sector_view": "Demand for water treatment looks structurally supportive, based on what the sources report: municipal desalination and reuse projects in India (for example a 400 MLD plant in North Chennai is cited as an opportunity), industrial water needs, and early interest from semiconductor and data-centre facilities. The near-term weak spot is the Middle East, where management said Saudi tendering has slowed as governments reassess spending and shipping is disrupted. Listed Indian water peers trade at roughly 17-28 times earnings, so the sector is not cheaply valued.",
  "data_gaps": [
-  "I did not open the company's own exchange filings (results, investor presentation, Yanbu disclosure) or the full call transcript. Figures come from financial media and aggregator summaries.",
-  "The Yanbu order value differs by source: about ₹2,400 crore (Kotak Neo) and ₹2,332 crore (Angel One). The post-cancellation order book of about ₹17,875 crore is an analyst estimate, not a company figure.",
-  "EBITDA margin for Q2 differs by source (12.43% excluding other income, about 14.4% otherwise). I could not reconcile this against the filing.",
-  "No source I opened gave a current promoter pledge figure. Search snippets from Trendlyne and MarketsMojo showed nil pledge as of March 2026, but I did not open those pages.",
-  "Broker ratings and target prices appeared only in search snippets (for example a Motilal Oswal Buy), not on pages I read, so I have not relied on them.",
-  "The Business Standard page on the Vienna order returned an access error, so the Vienna and Kuwait details come from an aggregator. The Kuwait article's page date (25 August 2026) is inconsistent with the 19 June 2026 event date it describes.",
-  "I found no new order wins or company updates after 14 November 2026, and no news on insider or promoter transactions, block deals, or regulatory actions in the last six months.",
-  "The exact reason for the Yanbu cancellation and whether the project will be re-tendered or compensated is not known."
+  "The official Q2 FY27 transcript (filed with the exchange on 16 November 2026) could not be opened: BSE links returned 403 errors and the GuruFocus transcript is paywalled. Call details come from written reports only.",
+  "The company's own exchange filing on the Yanbu cancellation and the Motilal Oswal PDF could not be read; details are from Kotak Neo, Angel One and Business Upturn.",
+  "The company has not disclosed a restated order book after the cancellation that I could find. Rs 17,875 crore is an analyst estimate; Motilal Oswal cites about Rs 18,000 crore.",
+  "FY27 revenue guidance is reported as 15-20% in one source and 18-20% in another; I could not confirm the exact wording from the transcript.",
+  "The status of the Yanbu bank guarantee refund is from a search summary of the Motilal Oswal note, not from a page I read in full.",
+  "No capex guidance was found.",
+  "No reliable long-term median P/E for the company's own history was found; only year-by-year multiples from one research note.",
+  "The exact values of the Reliance, Vienna and Kuwait orders (Wabag's share) were not disclosed in the pages read; the Vienna order page could not be opened.",
+  "Promoter pledging of 0% is from MarketsMojo; the shareholding filing itself was not read. No news was found on promoter transactions or regulatory issues in the last six months."
  ],
  "latest_results": {
-  "period": "Q2 FY27 (quarter ended September 2026), consolidated",
-  "headline": "Revenue ₹1,000.2 crore and net profit ₹104.6 crore; profit grew faster than revenue, but operating margin excluding other income slipped.",
-  "revenue_growth_yoy": "+19.86% YoY (₹1,000.2 crore vs ₹834.5 crore); +12.79% QoQ",
-  "profit_growth_yoy": "+23.35% YoY (₹104.6 crore); +16.09% QoQ",
-  "margin_comment": "Operating margin excluding other income was 12.43% against 13.02% a year ago, down 59 basis points, with employee costs up about 30%. Net profit margin was 10.45% against 10.16%. Other sources quote an EBITDA of about ₹145 crore (around 14.4%), which appears to include other income; H1 EBITDA margin was reported at 13.8%.",
+  "period": "Q2 FY27 (quarter ended 30 September 2026), consolidated",
+  "headline": "Revenue Rs 1,000.2 crore and PAT Rs 104.6 crore; record order book of Rs 20,207 crore reported before the Yanbu cancellation.",
+  "revenue_growth_yoy": "+19.86% (Rs 1,000.2 crore against Rs 834.5 crore)",
+  "profit_growth_yoy": "+23.35% (PAT Rs 104.6 crore)",
+  "margin_comment": "Operating margin excluding other income was 12.43%, down from 13.02% a year earlier, with employee cost up about 30%. PAT margin was 10.45%, up from 10.16%. Another written report puts Q2 EBITDA at Rs 145 crore (about 14.5%), which appears to include other income. H1 EBITDA margin was 13.8%, inside the guided 13-15% band.",
   "source_url": "https://www.marketsmojo.com/news/result-analysis/va-tech-wabag-q2-fy27-strong-profit-growth-masks-operating-margin-concerns-4254633"
  },
  "concall": {
   "quarter": "Q2 FY27",
   "date": "2026-11-06",
+  "source_type": "Written report of the call",
   "highlights": [
-   "Based on a written summary of the call, not the recording or the full transcript.",
-   "H1 FY27 revenue was ₹1,887 crore, up 20.3%, and H1 PAT was ₹195 crore, up 30%. H1 EBITDA margin was 13.8%, within the guided 13-15% range.",
-   "Net cash is above ₹1,000 crore, the 15th consecutive quarter of positive net cash. ROE is 16.3% and ROCE is 20.5%.",
-   "The Kuwait and Reliance orders made up almost 80% of H1 order intake; the Kuwait contract is roughly USD 400 million.",
-   "Q2 employee expenses were about ₹99 crore because of annual increments, wage code changes and higher performance pay. Analysts pressed on whether this will normalise.",
-   "Middle East disruption is causing shipment delays and commodity pressure, but management said the effect on execution and margins has not been material so far. It is using longer routes and air freight for critical parts.",
-   "Saudi tenders have 'slowed but not stopped'. Kuwait and Ajman are moving, and Saudi projects where Wabag is preferred bidder were expected to progress over the next quarter. The call took place before the Yanbu cancellation was disclosed.",
-   "The Bangladesh World Bank-funded project faces a delay of about six months, though payments are on time. Indosol has about 900 of 1,000 acres of land secured."
+   "Order book was a record Rs 20,207 crore at September 2026, more than four times annual revenue; this was said eight days before the Yanbu cancellation.",
+   "H1 FY27 revenue was Rs 1,887 crore (up 20.3%) and H1 PAT about Rs 195 crore (up about 30%); H1 EBITDA margin was 13.8%.",
+   "Net cash was above Rs 1,000 crore, the 15th consecutive net-cash quarter; ROCE was 20.5% and ROE 16.3%.",
+   "Kuwait and Reliance were the two largest H1 wins, together nearly 80% of H1 order intake.",
+   "The Middle East is 60-70% of the international backlog; management said Saudi tenders have slowed and critical components are being rerouted or air-freighted.",
+   "Management said the Bangladesh project may be delayed about six months and the Indosol project is held up because only about 900 of the 1,000 acres needed are available.",
+   "Management said it only takes projects with payment security such as sovereign guarantees, multilateral funding or letters of credit.",
+   "Q2 employee expenses rose to Rs 99 crore on increments, wage-code changes and performance pay; management said these will stabilise."
   ],
-  "guidance": "EBITDA margin band of 13-15% is expected to hold over five to six years, including commodity inflation. Management expects 'bumper' order intake over the next 12-18 months and targets 20-30% of orders from engineering-procurement contracts. The GuruFocus summary gave no numeric revenue guidance; Kotak Neo and Angel One separately report a 15-20% revenue growth target, with the CFO indicating FY27 could be at the higher end.",
-  "order_book": "Record ₹20,207 crore at end of September 2026, more than 4x annual revenue. Chennai projects are 15-20% of the EPC backlog, and the Middle East is about 60-70% of the international backlog. This figure is before the Yanbu cancellation; Angel One estimates about ₹17,875 crore afterwards.",
-  "risks_mentioned": "Middle East geopolitical disruption (shipment delays, commodity prices, slower Saudi tendering), Middle East concentration in the international backlog, elevated employee costs, the Indosol land shortfall and the Bangladesh project delay.",
+  "growth_guidance": "Management expects strong order intake over the next 12-18 months and aims for preferred-bidder status on a substantial pipeline within one or two quarters (a pipeline is not confirmed orders). A separate written report says the CFO indicated FY27 revenue growth could reach the higher end of the 15-20% guidance.",
+  "margin_guidance": "Management expects EBITDA margin to stay in the 13-15% band over five to six years, and says this allows for commodity inflation because Indian contracts carry escalation clauses and international orders are hedged.",
+  "capex_expansion": "Not found. The business is asset-light and the written reports mention no capex figure. Management said it works with PPP developers as an EPC contractor, not as an investor.",
+  "order_book": "Rs 20,207 crore at 30 September 2026, as stated on the call. It does not reflect the roughly Rs 2,332 crore Yanbu cancellation disclosed on 14 November 2026.",
+  "key_risk": "Middle East concentration: slower Saudi tendering, shipping delays and commodity pressure. Management said it will review its delivery strategy if conditions do not improve within three to six months.",
+  "key_takeaway": "Execution, margins and cash were on track at the time of the call, but the backlog depends on a few large Middle East awards, and the Yanbu cancellation a week later showed that risk is real.",
   "source_url": "https://www.gurufocus.com/news/9186858/va-tech-wabag-ltd-bom533269-q2-2027-earnings-call-highlights-record-rs-20207-crore-order-book-and-rs-1000-crore-net-cash-back-strong-growth-outlook"
  },
  "news": [
   {
-   "date": "2026-12-01",
-   "type": "Research report",
-   "headline": "Angel One report: order book estimated at about ₹17,875 crore after Yanbu cancellation; FY27E revenue ₹4,653 crore and PAT ₹440 crore",
-   "impact": "Neutral: the backlog is still about 3.8x FY27 estimated revenue with net cash of ₹1,144 crore, but the report flags receivables at about 51% of total assets and Middle East concentration.",
-   "source_name": "Angel One",
-   "source_url": "https://www.angelone.in/news/research/va-tech-wabag-research-report-december-1-2026-order-book-financial-performance-and-growth-outlook"
-  },
-  {
-   "date": "2026-11-16",
+   "date": "2026-11-14",
    "type": "Order cancellation",
-   "headline": "Saudi Water Authority cancels 300 MLD Yanbu desalination tender worth about ₹2,400 crore; stock falls about 8-10%",
-   "impact": "Negative: it removes roughly 12% of the reported order book, and it is the second cancellation of the same project (the first was December 2024). The company disclosed it on 14 November 2026 and is seeking clarity from the authority.",
+   "headline": "Saudi Water Authority cancels the 300 MLD Yanbu desalination tender (about SAR 1.019 billion, roughly Rs 2,332-2,400 crore) citing internal reasons; the stock fell about 8-10% on 16 November.",
+   "impact": "Negative: removes about 11% of the reported backlog and is the second cancellation of this same project; no P&L hit because work had not started.",
    "source_name": "Kotak Neo",
    "source_url": "https://www.kotakneo.com/news/stocks/va-tech-wabag-saudi-order-update/"
   },
   {
+   "date": "2026-11-30",
+   "type": "Broker view",
+   "headline": "Motilal Oswal reiterates Buy with a target of Rs 2,529, sees limited impact from the Yanbu cancellation and notes FY27 growth guidance of 18-20% is unchanged.",
+   "impact": "Positive: an established broker treats the cancellation as contained, though this is an opinion and not a result.",
+   "source_name": "Business Upturn",
+   "source_url": "https://businessupturn.com/finance/stock-market/brokerages/va-tech-wabag-shares-motilal-oswal-buy-yanbu-order-cancellation/"
+  },
+  {
    "date": "2026-11-06",
    "type": "Quarterly results",
-   "headline": "Q2 FY27: revenue up 19.9% to ₹1,000.2 crore, net profit up 23.4% to ₹104.6 crore, operating margin down 59 bps",
-   "impact": "Positive: growth is in line with or ahead of guidance, though higher employee costs and reliance on other income softened the quality of the result.",
+   "headline": "Q2 FY27: revenue Rs 1,000.2 crore (up 19.9%), PAT Rs 104.6 crore (up 23.4%); operating margin excluding other income slipped to 12.43%.",
+   "impact": "Positive: growth is ahead of the medium-term target, with a small caution on employee cost and core margin.",
    "source_name": "MarketsMojo",
    "source_url": "https://www.marketsmojo.com/news/result-analysis/va-tech-wabag-q2-fy27-strong-profit-growth-masks-operating-margin-concerns-4254633"
   },
   {
-   "date": "2026-09-30",
-   "type": "Shareholding",
-   "headline": "September 2026 quarter shareholding: promoters 19.03% (from 19.08%), FII 18.75% (from 18.26%), mutual funds 4.79% (from 5.54%)",
-   "impact": "Neutral: promoter holding is low and marginally lower, foreign investors added and mutual funds trimmed. The page gave no pledge figure.",
-   "source_name": "Upstox",
-   "source_url": "https://upstox.com/stocks/va-tech-wabag-ltd-shareholding/"
-  },
-  {
    "date": "2026-09-07",
    "type": "Order win",
-   "headline": "Repeat 'Medium' order from Reliance Industries for an effluent treatment plant at the Jamnagar green energy complex, 13-month execution",
-   "impact": "Positive: a repeat industrial order from a strong domestic client with a short execution cycle. No rupee value was disclosed.",
+   "headline": "Repeat order from Reliance Industries for an effluent treatment plant at the Jamnagar green energy complex, classed as 'Medium', to be executed in 13 months.",
+   "impact": "Positive: a repeat industrial customer in India and a short execution cycle; the rupee value was not disclosed.",
    "source_name": "Business Today",
    "source_url": "https://www.businesstoday.in/markets/stocks/story/va-tech-wabag-wins-repeat-order-from-ril-stock-gains-553536-2026-09-07"
   },
   {
-   "date": "2026-07-01",
-   "type": "Order win",
-   "headline": "'Large' order (USD 30-75 million class) from the City of Vienna for expansion of the Donauinsel Water Works, completion targeted for 2030",
-   "impact": "Positive: it adds European municipal work and diversifies away from the Middle East, though it is small relative to the backlog.",
-   "source_name": "Multibagg (market news)",
-   "source_url": "https://www.multibagg.ai/market-pulse/articles/va-tech-wabag-vienna-order-cmr1otu05mbcbo20jgwufgrdt"
-  },
-  {
    "date": "2026-06-19",
    "type": "Order win",
-   "headline": "'Mega' design-build-operate contract from Kuwait's MEWRE for the 272 MLD Doha SWRO desalination plant Stage II, in a joint venture with HEISCO",
-   "impact": "Positive: the largest H1 order (partner statement cited USD 370.75 million), first entry into Kuwait, with 36 months of EPC plus five years of O&M. It also adds to Middle East concentration.",
-   "source_name": "Multibagg (market news)",
+   "headline": "First order in Kuwait: design-build-operate contract for the 272 MLD Doha SWRO desalination plant Stage II in a joint venture with HEISCO; HEISCO put the total contract at USD 370.75 million, with 36 months of construction and five years of O&M.",
+   "impact": "Positive: a large order in a new country, but it adds to Middle East concentration; Wabag's own share of the value was not precisely disclosed.",
+   "source_name": "Multibagg.ai",
    "source_url": "https://www.multibagg.ai/market-pulse/articles/va-tech-wabag-kuwait-mega-order-cmt83ep4ymp0f0zqg36re3uo2"
+  },
+  {
+   "date": "2026-12-04",
+   "type": "Exchange filing",
+   "headline": "Company intimates a virtual analyst/investor meet on 9 December 2026; on 3 December it allotted 13,586 ESOP shares at Rs 513.",
+   "impact": "Neutral: routine, though the meet may bring an update on the post-Yanbu backlog.",
+   "source_name": "Screener (exchange announcements list)",
+   "source_url": "https://www.screener.in/company/WABAG/consolidated/"
   }
- ]
+ ],
+ "final_view": {
+  "conclusion": "Hold the position at its current 3.4% weight; do not add yet and do not sell on the recent fall. The main reason to stay is a net-cash business growing revenue about 20% with a backlog of roughly 3.8 times annual revenue even after the Saudi cancellation. The main risk is the Middle East-heavy, lumpy order book, where the same Saudi project has now been cancelled twice and tendering has slowed. Watch for confirmed new orders that replace Yanbu, Q3 FY27 margins and working capital, and the Wriddhi 2.0 plan in May 2027.",
+  "order_book_as_of": "2026-09-30 (company figure); post-cancellation estimate as of 2026-12-01",
+  "order_book": "Rs 20,207 crore at 30 September 2026 as disclosed by the company (EPC Rs 13,697 crore, O&M Rs 6,510 crore), about 4.7 times trailing revenue. H1 FY27 order intake was Rs 5,191 crore. After the Rs 2,332 crore Yanbu cancellation on 14 November 2026, the source estimates the backlog at about Rs 17,875 crore, roughly 3.8 times FY27 estimated revenue; this adjusted figure is an analyst estimate, not a company disclosure.",
+  "order_book_source_url": "https://www.angelone.in/news/research/va-tech-wabag-research-report-december-1-2026-order-book-financial-performance-and-growth-outlook",
+  "future_growth": "Management's stated three-to-five-year targets are revenue CAGR of 15-20%, EBITDA margin of 13-15%, ROCE above 20%, ROE above 15% and O&M at about 20% of revenue (18% in H1 FY27). Written reports say management kept FY27 revenue growth guidance at 18-20% after the Yanbu cancellation, and a new five-year plan (Wriddhi 2.0) is due in May 2027. These are management statements, not facts. What could stop it: further Middle East cancellations or slower tendering, delays on a few mega projects (Bangladesh, Indosol), slow collection of receivables of about Rs 3,175 crore, and freight or commodity costs. No capex guidance was found.",
+  "future_growth_source_url": "https://www.angelone.in/news/research/va-tech-wabag-research-report-december-1-2026-order-book-financial-performance-and-growth-outlook"
+ },
+ "valuation": {
+  "view": "Fair",
+  "detail": "Screener shows a trailing P/E of 27.6 at Rs 1,846 on 7 December 2026, with a market cap of about Rs 11,550 crore, book value of Rs 440 per share (about 4.2 times book), ROCE of 21.3% and ROE of 15.9%. Listed water peers on the same page: SFC Enviro 28.5, EMS 25.8, Effwa Infra 21.0, Enviro Infra 17.0; so Wabag sits at the upper end of the group. Against its own history, a separate research note gives P/E of 38.2 on FY25 earnings, 30.5 on FY26 and 25.7 on FY27 estimates, so the multiple is below recent years. I did not find a reliable long-term median P/E.",
+  "source_url": "https://www.screener.in/company/WABAG/consolidated/"
+ },
+ "multibagger_case": {
+  "potential": "Medium",
+  "why": "The positives are a long runway in desalination, water reuse and industrial water, an asset-light model with ROCE of about 20%, net cash and no promoter pledge. Against that, at management's own 15-20% growth target, earnings would take roughly four to five years to double, and a P/E near 28 leaves little room for the multiple to expand. Growth also depends on lumpy government and Middle East awards, and receivables are about half of assets. A several-fold return over five or more years is possible but would need sustained growth at the top of guidance; this is a judgement, not a forecast, and most candidates do not get there.",
+  "what_must_go_right": [
+   "Order inflow keeps replacing and growing the backlog, with less dependence on a few Middle East mega orders.",
+   "Revenue compounds at the upper end of the 15-20% target with EBITDA margin held at 13-15% or better.",
+   "The O&M and engineering-procurement share rises, making earnings steadier and less working-capital heavy.",
+   "Receivables are collected on time so net cash and ROCE above 20% are sustained.",
+   "New areas such as water reuse for semiconductor and data-centre facilities turn from talks into orders."
+  ],
+  "what_could_break_it": [
+   "More cancellations or deferrals of large international orders, as with Yanbu in 2024 and 2026.",
+   "Middle East conflict or supply-chain disruption that delays execution and raises costs.",
+   "Receivables from government clients getting stuck, eroding the net cash position.",
+   "Aggressive bidding that pulls margins back below the guided band.",
+   "Paying too high a price: a de-rating from the current multiple if growth slows."
+  ]
+ }
 }

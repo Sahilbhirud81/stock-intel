@@ -78,7 +78,8 @@ def run_pipeline(sync: bool = True, ai_reviews: bool = True) -> list[dict]:
         ok = sum(r["status"] == "ok" for r in results)
         if ok == 0:
             raise RuntimeError(results[0]["status"])
-        return f"{ok} of {len(results)} holdings reviewed"
+        whole = ai.review_portfolio()
+        return f"{ok} of {len(results)} holdings reviewed; portfolio review: {whole['status']}"
 
     step("Market scan", do_scan)
     if ai_reviews:
